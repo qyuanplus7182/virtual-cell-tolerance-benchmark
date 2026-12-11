@@ -67,7 +67,7 @@
 ```bash
 # 需要 Python 3.14（标准库 compression.zstd）；另需 numpy/scipy。
 set ORBITCELL_KEYS=key1,key2      # 永不提交真实 key
-python download_data.py           # 拉取全部公开原始数据（见 docs/DATA_AVAILABILITY.md）
+python deputy_pipeline/download_data.py  # 拉取全部公开原始数据（见 docs/DATA_AVAILABILITY.md）
 ```
 
 建议从这些文件开始读：`docs/results_master.csv`（每个数字及出处）、
@@ -88,7 +88,7 @@ python download_data.py           # 拉取全部公开原始数据（见 docs/DA
 ## 数据可用性
 
 全部原始数据公开（GEO / Zenodo / GitHub）。直链、大小与 MD5 见
-[docs/DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md)；`download_data.py`
+[docs/DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md)；`deputy_pipeline/download_data.py`
 一键重取。
 
 ## 声明
