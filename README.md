@@ -23,6 +23,14 @@ evaluation itself** as the experiment:
 - **A complete correction history**: five of our own conclusions were falsified
   or revised by stricter checks — each correction is documented below.
 
+> **Standing caveat (pending vendor confirmation)**: the primary predictor
+> (OrbitCell) is a closed-source cloud model; whether its training data
+> include the ground-truth datasets scored against here (e.g., the Parse
+> HumanCytokineDict) is **not yet confirmed by its vendor** (query sent).
+> If they do, ground-truth-based scores (e.g., the T1 scorecard) are
+> *in-sample memorization checks* rather than independent generalization
+> tests — read them as upper bounds on alignment, not validation.
+
 ## Headline findings
 
 | # | Finding | Key numbers |
@@ -47,9 +55,11 @@ evaluation itself** as the experiment:
 
 ```
 ├── README.md / README_zh.md      # this file / 中文说明
+├── requirements.txt              # dependencies (pip install -r requirements.txt)
 ├── docs/
 │   ├── METHODS.md                # full pipeline + caliber definitions + audit checklist
 │   ├── results_master.csv        # single source of truth: every number → product file
+│   ├── SENOLYTIC_LESSONS.md      # transferable evaluation-design lessons (senolytic negative result)
 │   ├── DATA_AVAILABILITY.md      # all source data, direct links + MD5s
 │   ├── COMPLIANCE.md             # vendor-terms audit + per-dataset licensing
 │   ├── 数据许可合规调研.md        # dataset licensing survey (CN, full source hunt)
@@ -71,12 +81,13 @@ evaluation itself** as the experiment:
 ## Quickstart
 
 ```bash
-# Python 3.14 required (uses stdlib compression.zstd); numpy/scipy needed.
+# Python 3.14 required (uses stdlib compression.zstd)
+pip install -r requirements.txt   # numpy / scipy / pandas / anndata / h5py / reportlab / pypdf
 export ORBITCELL_KEYS="key1,key2"   # never commit real keys
 python deputy_pipeline/download_data.py  # fetch all public source data (see docs/DATA_AVAILABILITY.md)
 ```
 
-`docs/results_master.csv` records each number with its original local product path; repo copies live under `results/` (paths prefixed `C:\` or `<local-runtime>` denote local-only originals).
+`docs/results_master.csv` records each number with its in-repo artifact path; the original authoring-workstation path of each artifact is preserved per row in the `original_local_path` column (provenance only). Pipeline scripts take their local input/output roots from `VCTB_LOCAL_*` environment variables (see each script's header block).
 Key result files to start with: `docs/results_master.csv` (every number, with
 its product file), `results/cross_cohort_matrix_v4.json` (cross-cohort matrix,
 direction-corrected), `results/senolytic/` (the explained negative result),

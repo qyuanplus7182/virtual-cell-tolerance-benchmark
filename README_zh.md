@@ -21,6 +21,11 @@
 - **完整修正史**：我们自己的五个结论被更严格的检验证伪或修正——每次修正都在
   下面如实记录。
 
+> **前置保留意见（待供应方确认）**：主力预测模型（OrbitCell）为闭源云端模型；
+> 其训练数据是否包含本研究所对打的真值数据集（如 Parse HumanCytokineDict）
+> **尚待其作者确认**（已提出询问）。若包含，则基于真值的打分（如 T1 计分卡）
+> 性质为<b>样本内记忆检验</b>而非独立泛化检验——应视为对齐上界，而非验证。
+
 ## 核心发现
 
 | # | 发现 | 关键数字 |
@@ -45,9 +50,11 @@
 
 ```
 ├── README.md / README_zh.md      # 本文件 / English
+├── requirements.txt              # 依赖声明（pip install -r requirements.txt）
 ├── docs/
 │   ├── METHODS.md                # 完整管线与口径定义+对拍清单
 │   ├── results_master.csv        # 唯一真源：每个数字→产物文件
+│   ├── SENOLYTIC_LESSONS.md      # senolytic 负结果的可迁移评估设计教训
 │   ├── DATA_AVAILABILITY.md      # 全部原始数据直链+MD5
 │   ├── COMPLIANCE.md             # vendor条款审计+逐数据集许可
 │   ├── 数据许可合规调研.md        # 数据许可调研全文
@@ -67,12 +74,14 @@
 ## 快速上手
 
 ```bash
-# 需要 Python 3.14（标准库 compression.zstd）；另需 numpy/scipy。
+# 需要 Python 3.14（标准库 compression.zstd）
+pip install -r requirements.txt   # numpy / scipy / pandas / anndata / h5py / reportlab / pypdf
 set ORBITCELL_KEYS=key1,key2      # 永不提交真实 key
 python deputy_pipeline/download_data.py  # 拉取全部公开原始数据（见 docs/DATA_AVAILABILITY.md）
 ```
 
-建议从这些文件开始读：`docs/results_master.csv`（每个数字及出处）、
+建议从这些文件开始读：`docs/results_master.csv`（每个数字及仓库内产物路径，
+作者工作站原始路径另存于 original_local_path 列）、
 `results/cross_cohort_matrix_v4.json`（方向修正后的跨队列矩阵）、
 `results/senolytic/`（解释完整的负结果）、`results/il27_trajectory/`
 （轨迹+正对照）。

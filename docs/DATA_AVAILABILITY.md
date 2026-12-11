@@ -45,7 +45,7 @@ GPL 号 <1000 → `GPLnnn`（GPL570 → `GPLnnn/GPL570`），GPL8798 → `GPL8nn
 ## 三、下载器用法
 
 ```bash
-PY="C:/Users/<localuser>/AppData/Local/Programs/Python/Python314/python.exe"
+PY=python   # any Python 3.14 (stdlib compression.zstd)
 "$PY" -I -X utf8 deputy_pipeline/download_data.py --list
 "$PY" -I -X utf8 deputy_pipeline/download_data.py --group core
 "$PY" -I -X utf8 deputy_pipeline/download_data.py --id GSE276742_h5ad
