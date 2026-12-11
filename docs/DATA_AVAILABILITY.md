@@ -55,12 +55,12 @@ PY="C:/Users/<localuser>/AppData/Local/Programs/Python/Python314/python.exe"
 - `--group core|heavy` 分组下载；core=10 条（含 5GB 除外的全部），heavy=GSE276742 h5ad。
 - `--id` 指定单条；`--all` 全部；大小/MD5 校验默认开启，用 `--no-verify` 关闭。
 - 已存在文件默认跳过（只报大小），`--force` 强制重下。
-- 下载到 `D:\zai workplace 1\downloads\`，`--dest` 可改。
+- 下载到 `<downloads-dir>\`，`--dest` 可改。
 
 ## 四、代码可用性
 
 - 本研究全部脚本正本：仓库 `deputy_pipeline/`（含 `CHANGES.md` 变更登记簿）。
-- 归档层：`D:\zai workplace 1\research_scripts\`（41 脚本分类，README 含执行顺序）。
+- 归档层：`<repo>/research_scripts/`（41 脚本分类，README 含执行顺序）。
 - 维护者工作层（只读）：`<local-runtime>\`（oc_wire_upload.py / oc_trajectory.py /
   key 文件 / 产物 JSON 原档）。**key 明文不随包发布**。
 - 依赖：Python ≥3.14（numpy 2.5 / scipy 1.18 / `compression.zstd` 标准库）；
