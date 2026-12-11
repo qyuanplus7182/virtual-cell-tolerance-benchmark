@@ -99,6 +99,14 @@ This work is a **computational hypothesis generator**. Nothing here is medical
 advice; drugs and doses appear only in the context of model predictions. Any
 candidate requires wet-lab validation and ethics review.
 
+## Contact & infringement
+
+If you believe any content in this repository infringes your rights —
+including intellectual property, licensing, or data-use concerns — please
+contact the author **promptly**: open an issue in this repository or reach
+**@qyuanplus7182** on GitHub. Verified concerns will be addressed and, where
+necessary, content removed or replaced without delay.
+
 ## Declaration of generative AI and AI-assisted technologies
 
 Following journal-policy norms — ICMJE ("Chatbots…should not be listed as
