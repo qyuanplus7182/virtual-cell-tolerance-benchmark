@@ -13,7 +13,7 @@ from scipy import stats
 DL = r"C:\cellgemma_runtime\gse224445_copy"
 OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
 BASE = "https://api.orbitcell.cn"
-KEY = open(r"C:\cellgemma_runtime\orbitcell_key.txt",
+KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
 GSM = {0: "GSM7022466", 1: "GSM7022467", 2: "GSM7022468", 3: "GSM7022469"}
 DONOR_MAP = {(0, "SampleTag05_hs"): "BPAR1", (0, "SampleTag06_hs"): "BPAR2",

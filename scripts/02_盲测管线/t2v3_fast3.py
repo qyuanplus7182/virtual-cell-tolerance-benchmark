@@ -12,7 +12,7 @@ from scipy import stats
 OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
 BASE = "https://api.orbitcell.cn"
 KEYS = [k.strip() for k in open(
-    r"C:\cellgemma_runtime\orbitcell_keys.txt",
+    r"orbitcell_keys.txt",
     encoding="utf-8").read().split() if k.strip()]
 
 truth = json.load(open(rf"{OCX}\t2v3_blind_truth.json", encoding="utf-8"))

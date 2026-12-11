@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 
 BASE = "https://api.orbitcell.cn"
-KEY = open(r"C:\cellgemma_runtime\orbitcell_key.txt",
+KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
 OC = r"C:\cellgemma_runtime\orbitcell_crossval"
 

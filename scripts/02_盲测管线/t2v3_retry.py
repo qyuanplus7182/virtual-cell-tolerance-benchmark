@@ -12,7 +12,7 @@ from scipy import stats
 OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
 DICT = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
 BASE = "https://api.orbitcell.cn"
-KEY = open(r"C:\cellgemma_runtime\orbitcell_key.txt",
+KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
 
 truth = json.load(open(rf"{OCX}\t2v3_blind_truth.json", encoding="utf-8"))

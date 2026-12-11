@@ -53,7 +53,7 @@ import numpy as np
 from compression import zstd  # Py3.14 标准库
 
 BASE = "https://api.orbitcell.cn"
-KEY_FILE = r"C:\cellgemma_runtime\orbitcell_keys.txt"
+KEY_FILE = r"orbitcell_keys.txt"
 VOCAB_FILE = r"C:\cellgemma_runtime\orbitcell_crossval\vocab_mrna.json"
 MAGIC = "OCWIRE1"
 MIME = "application/octet-stream"

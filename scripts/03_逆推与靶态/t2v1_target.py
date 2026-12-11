@@ -19,7 +19,7 @@ from scipy import io, stats
 DL = r"D:\zai workplace 1\downloads\GSE217762"
 OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
 BASE = "https://api.orbitcell.cn"
-KEY = open(r"C:\cellgemma_runtime\orbitcell_key.txt",
+KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
 
 

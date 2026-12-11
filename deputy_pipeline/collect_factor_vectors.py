@@ -30,7 +30,7 @@ import urllib.request
 from scipy.stats import spearmanr
 
 BASE = "https://api.orbitcell.cn"
-KEY_FILE = r"C:\cellgemma_runtime\orbitcell_keys.txt"
+KEY_FILE = r"orbitcell_keys.txt"
 SRC = r"C:\cellgemma_runtime\orbitcell_crossval"
 OUT = r"D:\zai workspace 1\research_work\results\factor_vectors"
 os.makedirs(OUT, exist_ok=True)

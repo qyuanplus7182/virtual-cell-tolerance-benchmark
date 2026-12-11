@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 
 BASE = "https://api.orbitcell.cn"
-KEY = open(r"C:\cellgemma_runtime\orbitcell_key.txt",
+KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
 OUT = r"C:\cellgemma_runtime\orbitcell_crossval"
 os.makedirs(OUT, exist_ok=True)

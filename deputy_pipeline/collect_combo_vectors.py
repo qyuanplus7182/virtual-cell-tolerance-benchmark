@@ -18,7 +18,7 @@ import urllib.request
 from scipy.stats import spearmanr
 
 BASE = "https://api.orbitcell.cn"
-KEY_FILE = r"C:\cellgemma_runtime\orbitcell_keys.txt"
+KEY_FILE = r"orbitcell_keys.txt"
 OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
 FV = r"D:\zai workspace 1\research_work\results\factor_vectors"
 DRIFT = r"D:\zai workspace 1\research_work\results\drift_table.json"

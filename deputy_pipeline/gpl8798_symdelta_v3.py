@@ -19,7 +19,7 @@ from scipy import stats
 
 # ── 路径(只读输入; 产物写本目录 results\) ──
 SOFT = "D:/zai workplace 1/downloads/GPL8798_family.soft.gz"
-OCX = "C:/cellgemma_runtime/orbitcell_crossval"
+OCX = "orbitcell_crossval"
 DL570 = "D:/zai workspace 1/downloads/GPL570_annot.gz"
 DL217 = "D:/zai workplace 1/downloads/GSE217762"
 OUT = "D:/zai workspace 1/research_work/results"
