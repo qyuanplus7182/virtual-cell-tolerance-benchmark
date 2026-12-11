@@ -1,0 +1,180 @@
+# Virtual-Cell Benchmarking & Transplant-Tolerance Intervention Screening
+
+**A two-day systematic stress test of virtual-cell AI models — with a ground-truth answer key, blind validation, and a complete correction history.**
+
+[中文说明](README_zh.md) · [Full research report (EN PDF)](reports/Virtual_Cell_Tolerance_Benchmark_Research_Report_v2_EN.pdf) · [研究报告·中文 (PDF)](reports/虚拟细胞耐受筛选研究报告_v2.pdf) · [Plain-language explainer (EN PDF)](reports/Virtual_Cell_Project_Explained_EN.pdf) · [科普版 (中文 PDF)](reports/虚拟细胞研究科普版_中文.pdf)
+
+---
+
+## What this is
+
+We asked two "virtual cell" AI models (OrbitCell cloud API vs. local CellGemma)
+to predict how immune cells respond to cytokines and drugs, then checked every
+prediction against real single-cell ground truth (~9.7M PBMC, 90 cytokine
+perturbations). What makes this project unusual is that we treat the **model
+evaluation itself** as the experiment:
+
+- **Ground-truth scoring** (the answer key): Spearman rank correlation of
+  predictions against the Parse HumanCytokineDict across 24 cell types.
+- **Blind validation**: the direction-of-tolerance signature built from a US
+  cohort was tested against a Korean cohort the model pipelines never saw.
+- **A complete correction history**: five of our own conclusions were falsified
+  or revised by stricter checks — each correction is documented below.
+
+## Headline findings
+
+| # | Finding | Key numbers |
+|---|---------|-------------|
+| 1 | **One model failed a basic sanity check** | CellGemma predicted IL-10 *inverted* vs. ground truth (−0.21); OrbitCell passed (+0.49). CellGemma retired. |
+| 2 | **Tolerance has a cellular recipe** | Tolerant blood = more B/plasma cells + more cytotoxic NK/T cells + fewer alarm-raising monocytes. A "myeloid scavenger program" (F13A1/CD163/MERTK/MARCO/EDNRB) converges across ground truth, clinical literature, and model predictions. |
+| 3 | **Rejection is half a numbers game** | In an 88,940-cell labeled cohort, 49% of the rejection-vs-non-rejection difference is *cell-composition* shift, not within-cell expression (earlier 96%-expression pilot was an artifact of failed monocyte staining). |
+| 4 | **Senolytic prediction fails for a principled reason** | Predictions vs. navitoclax truth: mildly anti-correlated (−0.07~−0.11, n≈2,500). The truth object is mostly a *post-clearance composition shift* — senolytics kill cells, so "who remains" dominates the signal. Perturbation predictors need composition-aware ground truth here. Also: the model predicts anti-apoptotic *compensation* (BCL2L1↑) where truth shows none — systematically, even on healthy baselines. |
+| 5 | **Closed-source cloud backends drift silently** | Same-request repeat is bit-identical (max_diff=0.0), but an unannounced backend update changed main-effect gene amplitudes by ~50% (IFIT3 0.588→0.315) across days. Strong signals survived (IL-10 +0.494→+0.502); weak signals flipped. Version discipline and pre-run positive controls are mandatory. |
+
+## Five self-corrections (all triggered by stricter checks)
+
+| Was | Became | Trigger |
+|-----|--------|---------|
+| "IL-10 lights up a B-cell tolerance program" | Myeloid scavenger program | ground-truth check across 24 cell types |
+| Cross-cohort replication +0.733 (n=27) | +0.307 (n=332) | honest full-gene recomputation |
+| "Contrast-type heterogeneity, axes anti-correlate (−0.421)" | All tolerance axes agree (+0.421) — direction-label bug | platform-mapping acceptance audit |
+| "IL-27 has a ≥120h tolerance window" | Endpoint attractor artifact, retracted | IFNγ positive control |
+| "96% of variance is expression" | 49% composition / 51% expression | clean labeled cohort |
+
+## Repository layout
+
+```
+├── README.md / README_zh.md      # this file / 中文说明
+├── docs/
+│   ├── METHODS.md                # full pipeline + caliber definitions + audit checklist
+│   ├── results_master.csv        # single source of truth: every number → product file
+│   ├── DATA_AVAILABILITY.md      # all source data, direct links + MD5s
+│   ├── W5_reannotation_brief.md  # 8-axis × 88-factor re-annotation brief
+│   └── W5_SELFTEST_BLOCK.md      # backend-drift diagnosis (the story)
+├── scripts/                      # main pipeline (categorized)
+│   ├── 01_真值与打分/            # ground-truth construction & scoring
+│   ├── 02_盲测管线/              # blind-screen pipeline (87+1 cytokines)
+│   ├── 03_逆推与靶态/            # reverse-engineering / target states
+│   ├── 04_模型接口/              # OrbitCell API: binary wire upload, trajectory
+│   └── 05_验收与杂项/            # QC + PDF/report generators
+├── deputy_pipeline/              # batch-execution scripts (collection, scoring, decomposition)
+├── results/                      # curated product JSONs/CSVs (incl. 91 factor vectors)
+└── reports/                      # full research report + bilingual plain-language explainers
+```
+
+## Quickstart
+
+```bash
+# Python 3.14 required (uses stdlib compression.zstd); numpy/scipy needed.
+export ORBITCELL_KEYS="key1,key2"   # never commit real keys
+python download_data.py             # fetch all public source data (see docs/DATA_AVAILABILITY.md)
+```
+
+Key result files to start with: `docs/results_master.csv` (every number, with
+its product file), `results/cross_cohort_matrix_v4.json` (cross-cohort matrix,
+direction-corrected), `results/senolytic/` (the explained negative result),
+`results/il27_trajectory/` (trajectory + positive control).
+
+## Reproducibility discipline (learned the hard way)
+
+1. **Positive control first**: before interpreting any new endpoint/mode, run it
+   on a known-answer perturbation (an IFNγ control caught a late-horizon
+   attractor artifact that we initially misread as biology).
+2. **Determinism has a scope**: same-moment repeats are bit-identical;
+   cross-day backend updates are not. Label every number with the backend date.
+3. **Never mix vector versions**: re-collect and re-checkpoint before
+   re-scoring; determinism is asserted via self-repeat only.
+4. **Key hygiene**: keys live in environment variables (`ORBITCELL_KEYS`) or a
+   local file; no repository file contains them.
+
+## Data availability
+
+All source data are public (GEO / Zenodo / GitHub). See
+[docs/DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md) for direct links,
+sizes, and MD5 checksums. `download_data.py` re-fetches everything.
+
+## Disclaimer
+
+This work is a **computational hypothesis generator**. Nothing here is medical
+advice; drugs and doses appear only in the context of model predictions. Any
+candidate requires wet-lab validation and ethics review.
+
+## Declaration of generative AI and AI-assisted technologies
+
+Following journal-policy norms — ICMJE ("Chatbots…should not be listed as
+authors because they cannot be responsible for the accuracy, integrity, and
+originality of the work"; nondisclosure "may be construed as misconduct"),
+Springer Nature ("human accountability is non-transferable"), Science, and
+the COPE position on AI — **AI systems are not authors**. The sole human
+author of this work is **qyuan**, who designed the study, adjudicated every
+result, and takes full responsibility for all content.
+
+Tools and roles (names, platforms, timeframe; disclosed per Science's
+requirement to name the tool and version):
+
+- **GLM 5.3 Flash** (Zhipu Z.ai, GLM Coding Plan; used 2026-12-10~12):
+  *reasoning and analysis assistance* — experiment-design drafts, metric-
+  caliber drafting, report-authoring assistance. All work orders, calibers,
+  and adjudications were issued and verified by the human author.
+- **Hy4-Flash** (WorkBuddy platform; used 2026-12-10~12): *code and data-
+  processing assistance* — data collection, API batch execution, document
+  drafting. Executed from written work orders; outputs were returned verbatim
+  for verification (registration ledger: `deputy_pipeline/CHANGES.md`; work
+  orders and verbatim outputs are archived in the project logs).
+
+Due to cost constraints and the author's circumstances, this project used a
+deliberately minimal model configuration: GLM 5.3 Flash reasoned and issued
+work orders; Hy4-Flash executed and reported back verbatim for verification.
+
+**Disclosure statement**: both models were used as *tools* under human
+direction and verification; their outputs were checked against public
+ground truth wherever the work is scientific. No AI system is listed as an
+author or contributor, and no AI-generated material is cited as a primary
+source (ICMJE §II.A.4; COPE position 2023-02-13; CRediT taxonomy has no AI
+role — AI use is disclosed here, in free text).
+
+Policy sources: [ICMJE — AI use by authors](https://icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html) ·
+[Springer Nature AI policies](https://www.nature.com/nature-portfolio/editorial-policies/ai) ·
+[Science policy update on generative AI](https://www.science.org/content/blog-post/change-policy-use-generative-ai-and-large-language-models) ·
+[COPE position statement: Authorship and AI tools](https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools)
+
+## Built on OrbitCell
+
+All virtual-cell predictions in this study were produced by **OrbitCell**
+(Zhang Cheng et al., 2026), a proprietary closed-weight model accessed via
+its public academic API (Lightweight Edition, `api.orbitcell.cn`,
+backend-20261210/1211). We comply with the vendor's usage terms: no model was
+trained, distilled, or benchmark-aligned using OrbitCell outputs — every
+prediction was scored against public ground truth; custom baselines use
+OrbitCell's own `input_data` upload interface (official SDK, or the
+equivalent raw-HTTP implementation in `scripts/04_模型接口/oc_wire_upload.py`).
+
+If you use OrbitCell, cite the vendor's technical report:
+
+```bibtex
+@techreport{zhang2026orbitcell,
+  title       = {OrbitCell: A Unified Multi-Omics Cellular World Model},
+  author      = {Zhang, Cheng and Wen, Shuai and Li, Shihong and Chen, Xiaowei and Chen, Runsheng},
+  institution = {Zenodo},
+  year        = {2026},
+  doi         = {10.5281/zenodo.24947912},
+  url         = {https://doi.org/10.5281/zenodo.24947912}
+}
+```
+
+Note on backend drift (Section "Reproducibility discipline"): the
+cross-day drift we quantified was subsequently confirmed by the vendor's own
+public announcement of a major Lightweight-Edition optimization (+20–30%
+zero-shot gains), deployed during our study window.
+
+## How to cite
+
+A `CITATION.cff` is included — GitHub renders a "Cite this repository"
+button from it, and Zenodo reuses it when minting the release DOI. Cite the
+sole human author as **qyuan**, and the evaluated model via the OrbitCell
+BibTeX above.
+
+## License
+
+
+MIT — see [LICENSE](LICENSE).

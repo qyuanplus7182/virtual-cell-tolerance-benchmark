@@ -1,0 +1,72 @@
+{
+ "spec": {
+  "samples": [
+   "GSM5282307",
+   "GSM5282308",
+   "GSM5282309",
+   "GSM5282310"
+  ],
+  "chemistry": "3prime (all)",
+  "baseline": "4 proliferating samples, per-cell CP10k->log1p->group mean, Ensembl-ID columns, v2 double-map",
+  "extra_genes_per_sample": {},
+  "action": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "note": "只算不判; 药理反转归因定性归主会话"
+ },
+ "mapping": {
+  "n_fids": 30860,
+  "by_ensembl": 30860,
+  "by_symbol": 0,
+  "unmapped": 1878
+ },
+ "healthy_BCL2_direction": {
+  "BCL2L1": 0.18042,
+  "BCL2": 0.06757,
+  "BAX": 0.07589,
+  "BAX/BCL2L1": null,
+  "MCL1": null,
+  "BCL2A1": null
+ },
+ "senescent_BCL2_direction_v2": {
+  "OIS_3p_veh__nav": {
+   "BCL2L1": 0.22038,
+   "BCL2": 0.06049,
+   "BAX": 0.05621,
+   "BAX/BCL2L1": null,
+   "MCL1": null,
+   "BCL2A1": null
+  },
+  "OIS_5p_veh__nav": {
+   "BCL2L1": 0.19719,
+   "BCL2": 0.07682,
+   "BAX": 0.09048,
+   "BAX/BCL2L1": null,
+   "MCL1": null,
+   "BCL2A1": null
+  },
+  "DDIS_veh__nav": {
+   "BCL2L1": 0.20391,
+   "BCL2": 0.05492,
+   "BAX": 0.03556,
+   "BAX/BCL2L1": null,
+   "MCL1": null,
+   "BCL2A1": null
+  }
+ },
+ "n_up": 1324,
+ "n_down": 1324,
+ "summary": {
+  "delta_l2": 3.32197,
+  "delta_mean_abs": 0.00913,
+  "delta_max_up": 0.30708,
+  "delta_max_down": -0.29098,
+  "viability_mean": 0.50867
+ }
+}

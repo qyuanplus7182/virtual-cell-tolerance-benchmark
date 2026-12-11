@@ -1,0 +1,68 @@
+{
+ "OIS_3p_veh": {
+  "old_symbol": {
+   "n_input": 56566,
+   "mapped_cols": 31064,
+   "n_fids": 26727,
+   "by_ensembl": 0,
+   "by_symbol": 31064,
+   "unmapped": 25502,
+   "row_coverage_pct": 54.92,
+   "expr_coverage_pct": 90.85
+  },
+  "v2_ensembl": {
+   "n_input": 56566,
+   "mapped_cols": 50156,
+   "n_fids": 50156,
+   "by_ensembl": 50156,
+   "by_symbol": 0,
+   "unmapped": 6410,
+   "row_coverage_pct": 88.67,
+   "expr_coverage_pct": 99.21
+  }
+ },
+ "OIS_5p_veh": {
+  "old_symbol": {
+   "n_input": 32738,
+   "mapped_cols": 19332,
+   "n_fids": 19242,
+   "by_ensembl": 0,
+   "by_symbol": 19332,
+   "unmapped": 13406,
+   "row_coverage_pct": 59.05,
+   "expr_coverage_pct": 92.84
+  },
+  "v2_ensembl": {
+   "n_input": 32738,
+   "mapped_cols": 30860,
+   "n_fids": 30860,
+   "by_ensembl": 30860,
+   "by_symbol": 0,
+   "unmapped": 1878,
+   "row_coverage_pct": 94.26,
+   "expr_coverage_pct": 99.34
+  }
+ },
+ "DDIS_veh": {
+  "old_symbol": {
+   "n_input": 56566,
+   "mapped_cols": 31064,
+   "n_fids": 26727,
+   "by_ensembl": 0,
+   "by_symbol": 31064,
+   "unmapped": 25502,
+   "row_coverage_pct": 54.92,
+   "expr_coverage_pct": 90.6
+  },
+  "v2_ensembl": {
+   "n_input": 56566,
+   "mapped_cols": 50156,
+   "n_fids": 50156,
+   "by_ensembl": 50156,
+   "by_symbol": 0,
+   "unmapped": 6410,
+   "row_coverage_pct": 88.67,
+   "expr_coverage_pct": 99.13
+  }
+ }
+}

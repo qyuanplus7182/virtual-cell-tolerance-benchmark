@@ -1,0 +1,114 @@
+{
+ "GSE217762_Tol-SoC × GSE224445_TOT-BPAR": {
+  "rho": 0.307,
+  "n": 332
+ },
+ "GSE217762_Tol-SoC × GSE22229_TOL-SI": {
+  "rho": -0.173,
+  "n": 17958
+ },
+ "GSE217762_Tol-SoC × GSE22229_HV-SI": {
+  "rho": 0.103,
+  "n": 17958
+ },
+ "GSE217762_Tol-SoC × GSE28842_TOL-NonTOL": {
+  "rho": 0.057,
+  "n": 17958
+ },
+ "GSE217762_Tol-SoC × GSE47755_TOL-STA": {
+  "rho": 0.145,
+  "n": 4381
+ },
+ "GSE217762_Tol-SoC × GSE47755_TOL-CR": {
+  "rho": 0.171,
+  "n": 4381
+ },
+ "GSE217762_Tol-SoC × GSE47755_STA-CR": {
+  "rho": 0.004,
+  "n": 4381
+ },
+ "GSE224445_TOT-BPAR × GSE22229_TOL-SI": {
+  "rho": -0.421,
+  "n": 325
+ },
+ "GSE224445_TOT-BPAR × GSE22229_HV-SI": {
+  "rho": 0.291,
+  "n": 325
+ },
+ "GSE224445_TOT-BPAR × GSE28842_TOL-NonTOL": {
+  "rho": -0.102,
+  "n": 325
+ },
+ "GSE224445_TOT-BPAR × GSE47755_TOL-STA": {
+  "rho": -0.03,
+  "n": 227
+ },
+ "GSE224445_TOT-BPAR × GSE47755_TOL-CR": {
+  "rho": -0.205,
+  "n": 227
+ },
+ "GSE224445_TOT-BPAR × GSE47755_STA-CR": {
+  "rho": -0.262,
+  "n": 227
+ },
+ "GSE22229_TOL-SI × GSE22229_HV-SI": {
+  "rho": -0.563,
+  "n": 22189
+ },
+ "GSE22229_TOL-SI × GSE28842_TOL-NonTOL": {
+  "rho": 0.033,
+  "n": 22189
+ },
+ "GSE22229_TOL-SI × GSE47755_TOL-STA": {
+  "rho": -0.073,
+  "n": 4281
+ },
+ "GSE22229_TOL-SI × GSE47755_TOL-CR": {
+  "rho": 0.04,
+  "n": 4281
+ },
+ "GSE22229_TOL-SI × GSE47755_STA-CR": {
+  "rho": 0.183,
+  "n": 4281
+ },
+ "GSE22229_HV-SI × GSE28842_TOL-NonTOL": {
+  "rho": -0.044,
+  "n": 22189
+ },
+ "GSE22229_HV-SI × GSE47755_TOL-STA": {
+  "rho": -0.035,
+  "n": 4281
+ },
+ "GSE22229_HV-SI × GSE47755_TOL-CR": {
+  "rho": -0.155,
+  "n": 4281
+ },
+ "GSE22229_HV-SI × GSE47755_STA-CR": {
+  "rho": -0.162,
+  "n": 4281
+ },
+ "GSE28842_TOL-NonTOL × GSE47755_TOL-STA": {
+  "rho": 0.005,
+  "n": 4281
+ },
+ "GSE28842_TOL-NonTOL × GSE47755_TOL-CR": {
+  "rho": 0.035,
+  "n": 4281
+ },
+ "GSE28842_TOL-NonTOL × GSE47755_STA-CR": {
+  "rho": 0.041,
+  "n": 4281
+ },
+ "GSE47755_TOL-STA × GSE47755_TOL-CR": {
+  "rho": 0.7,
+  "n": 5697
+ },
+ "GSE47755_TOL-STA × GSE47755_STA-CR": {
+  "rho": -0.538,
+  "n": 5697
+ },
+ "GSE47755_TOL-CR × GSE47755_STA-CR": {
+  "rho": 0.131,
+  "n": 5697
+ }
+}

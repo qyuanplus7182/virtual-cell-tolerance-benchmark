@@ -1,0 +1,18 @@
+# keys & secrets — never commit
+*keys*.txt
+*key*.json
+.env
+# raw source data (re-fetch via download_data.py)
+*.tar
+*.tar.gz
+*.h5ad
+*.mtx
+downloads/
+data/
+# python
+__pycache__/
+*.pyc
+.venv/
+# editor
+Thumbs.db
+desktop.ini

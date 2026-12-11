@@ -1,0 +1,68 @@
+{
+ "OIS_3p_veh": {
+  "min": 1.0,
+  "max": 8393.0,
+  "median": 2.0,
+  "n_negative": 0,
+  "all_integer": true,
+  "n_elements": 5887144,
+  "shape_cells": 1176,
+  "shape_genes": 56566,
+  "platform": "GPL20301 / 10x 3prime v2 (5prime samples use VDJ chemistry)"
+ },
+ "OIS_5p_veh": {
+  "min": 1.0,
+  "max": 5371.0,
+  "median": 2.0,
+  "n_negative": 0,
+  "all_integer": true,
+  "n_elements": 5163511,
+  "shape_cells": 1173,
+  "shape_genes": 32738,
+  "platform": "GPL20301 / 10x 3prime v2 (5prime samples use VDJ chemistry)"
+ },
+ "DDIS_veh": {
+  "min": 1.0,
+  "max": 7554.0,
+  "median": 2.0,
+  "n_negative": 0,
+  "all_integer": true,
+  "n_elements": 2505531,
+  "shape_cells": 492,
+  "shape_genes": 56566,
+  "platform": "GPL20301 / 10x 3prime v2 (5prime samples use VDJ chemistry)"
+ },
+ "OIS_3p_nav": {
+  "min": 1.0,
+  "max": 6881.0,
+  "median": 2.0,
+  "n_negative": 0,
+  "all_integer": true,
+  "n_elements": 2160433,
+  "shape_cells": 437,
+  "shape_genes": 56566,
+  "platform": "GPL20301 / 10x 3prime v2 (5prime samples use VDJ chemistry)"
+ },
+ "OIS_5p_nav": {
+  "min": 1.0,
+  "max": 8487.0,
+  "median": 2.0,
+  "n_negative": 0,
+  "all_integer": true,
+  "n_elements": 2805169,
+  "shape_cells": 578,
+  "shape_genes": 32738,
+  "platform": "GPL20301 / 10x 3prime v2 (5prime samples use VDJ chemistry)"
+ },
+ "DDIS_nav": {
+  "min": 1.0,
+  "max": 13773.0,
+  "median": 2.0,
+  "n_negative": 0,
+  "all_integer": true,
+  "n_elements": 5051730,
+  "shape_cells": 858,
+  "shape_genes": 56566,
+  "platform": "GPL20301 / 10x 3prime v2 (5prime samples use VDJ chemistry)"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "backend": "20261211",
+ "axis_order": [
+  "GSE217762_Tol-SoC",
+  "GSE224445_TOT-BPAR",
+  "GSE22229_TOL-SI",
+  "GSE22229_HV-SI",
+  "GSE28842_TOL-NonTOL",
+  "GSE47755_TOL-STA",
+  "GSE47755_TOL-CR",
+  "GSE47755_STA-CR"
+ ],
+ "axes": {
+  "GSE217762_Tol-SoC": {
+   "n_symbols": 36591,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": 0.526,
+    "MS4A1": 0.927,
+    "GBP1": 0.355,
+    "CXCL9": 0.003
+   }
+  },
+  "GSE224445_TOT-BPAR": {
+   "n_symbols": 346,
+   "source": "v4-corrected",
+   "anchors": {}
+  },
+  "GSE22229_TOL-SI": {
+   "n_symbols": 22189,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": 0.712,
+    "MS4A1": 1.172,
+    "GBP1": -0.042,
+    "CXCL9": -0.061
+   }
+  },
+  "GSE22229_HV-SI": {
+   "n_symbols": 22189,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": 1.211,
+    "MS4A1": 1.648,
+    "GBP1": -0.501,
+    "CXCL9": 0.018
+   }
+  },
+  "GSE28842_TOL-NonTOL": {
+   "n_symbols": 22189,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": -0.018,
+    "MS4A1": -0.063,
+    "GBP1": -0.032,
+    "CXCL9": -0.017
+   }
+  },
+  "GSE47755_TOL-STA": {
+   "n_symbols": 5697,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": 0.66,
+    "MS4A1": 0.433,
+    "IGH@": 0.411,
+    "GBP1": 0.153,
+    "CXCL9": 0.077
+   }
+  },
+  "GSE47755_TOL-CR": {
+   "n_symbols": 5697,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": 0.643,
+    "MS4A1": 0.515,
+    "IGH@": 0.31,
+    "GBP1": 0.057,
+    "CXCL9": 0.092
+   }
+  },
+  "GSE47755_STA-CR": {
+   "n_symbols": 5697,
+   "source": "v4-corrected",
+   "anchors": {
+    "BANK1": -0.016,
+    "MS4A1": 0.082,
+    "IGH@": -0.101,
+    "GBP1": -0.096,
+    "CXCL9": 0.015
+   }
+  }
+ },
+ "n_factors": 88,
+ "missing_factors": []
+}

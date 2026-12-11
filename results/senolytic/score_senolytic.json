@@ -1,0 +1,628 @@
+{
+ "spec": {
+  "truth": "delta = Nav - veh, pseudobulk per-cell CP10k->log1p->group-mean",
+  "pred_vector": "top lists symbol->delta_mean (top_upregulated+top_downregulated)",
+  "spearman": "spearmanr(pred_delta, truth_delta) on shared symbols; n reported",
+  "aux_senescence_symbols": [
+   "CDKN2A",
+   "CDKN1A",
+   "IL6",
+   "CXCL8",
+   "SERPINE1",
+   "MMP3",
+   "TIMP1"
+  ],
+  "aux_bcl_anchor_symbols": [
+   "BCL2",
+   "BCL2L1",
+   "MCL1"
+  ],
+  "note": "只算不判: 阈值/显著性/生物学结论由主会话下达; dq/fisetin 对 navitoclax 特异真值仅作跨药对拍"
+ },
+ "versions": {
+  "old_symbol": {
+   "OIS_3p_veh__nav": {
+    "baseline": "OIS_3p_veh",
+    "condition": "nav",
+    "truth_pair": "OIS_3p",
+    "truth_is_nav_specific": true,
+    "n_pred_genes": 2648,
+    "n_shared": 2648,
+    "spearman_pred_vs_truth": -0.013312215545197147,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": -0.03329,
+      "sign": "down"
+     },
+     "IL6": {
+      "delta": -0.04427,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "SERPINE1": {
+      "delta": 0.30412,
+      "sign": "up"
+     },
+     "MMP3": {
+      "delta": -0.07063,
+      "sign": "down"
+     },
+     "TIMP1": {
+      "delta": -0.16194,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": 0.07752,
+      "sign": "up"
+     },
+     "MCL1": {
+      "delta": 0.06942,
+      "sign": "up"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 4.11034,
+     "delta_mean_abs": 0.01071,
+     "delta_max_up": 0.46491,
+     "delta_max_down": -0.38114,
+     "viability_mean": 0.29595
+    }
+   },
+   "OIS_3p_veh__dq": {
+    "baseline": "OIS_3p_veh",
+    "condition": "dq",
+    "truth_pair": "OIS_3p",
+    "truth_is_nav_specific": false,
+    "n_pred_genes": 2648,
+    "n_shared": 2648,
+    "spearman_pred_vs_truth": -0.06627510835294238,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.08101,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "SERPINE1": {
+      "delta": -0.2101,
+      "sign": "down"
+     },
+     "MMP3": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "TIMP1": {
+      "delta": -0.11493,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "MCL1": {
+      "delta": 0.10946,
+      "sign": "up"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 5.43011,
+     "delta_mean_abs": 0.01467,
+     "delta_max_up": 0.5325,
+     "delta_max_down": -0.52131,
+     "viability_mean": 0.23441
+    }
+   },
+   "OIS_3p_veh__fisetin": {
+    "baseline": "OIS_3p_veh",
+    "condition": "fisetin",
+    "truth_pair": "OIS_3p",
+    "truth_is_nav_specific": false,
+    "n_pred_genes": 2648,
+    "n_shared": 2648,
+    "spearman_pred_vs_truth": -0.009812713239449973,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.08101,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "SERPINE1": {
+      "delta": -0.35175,
+      "sign": "down"
+     },
+     "MMP3": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "TIMP1": {
+      "delta": -0.08513,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": 0.03202,
+      "sign": "up"
+     },
+     "MCL1": {
+      "delta": 0.07277,
+      "sign": "up"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 3.80514,
+     "delta_mean_abs": 0.01058,
+     "delta_max_up": 0.4947,
+     "delta_max_down": -0.41361,
+     "viability_mean": 0.5
+    }
+   },
+   "OIS_5p_veh__nav": {
+    "baseline": "OIS_5p_veh",
+    "condition": "nav",
+    "truth_pair": "OIS_5p",
+    "truth_is_nav_specific": true,
+    "n_pred_genes": 2648,
+    "n_shared": 2648,
+    "spearman_pred_vs_truth": -0.03625367420357169,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": -0.0394,
+      "sign": "down"
+     },
+     "IL6": {
+      "delta": -0.04849,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "SERPINE1": {
+      "delta": 0.25955,
+      "sign": "up"
+     },
+     "MMP3": {
+      "delta": -0.05998,
+      "sign": "down"
+     },
+     "TIMP1": {
+      "delta": -0.15493,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "MCL1": {
+      "delta": 0.06198,
+      "sign": "up"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 3.72891,
+     "delta_mean_abs": 0.01361,
+     "delta_max_up": 0.35674,
+     "delta_max_down": -0.32944,
+     "viability_mean": 0.29595
+    }
+   },
+   "DDIS_veh__nav": {
+    "baseline": "DDIS_veh",
+    "condition": "nav",
+    "truth_pair": "DDIS",
+    "truth_is_nav_specific": true,
+    "n_pred_genes": 2648,
+    "n_shared": 2648,
+    "spearman_pred_vs_truth": -0.0365477669681746,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": -0.03274,
+      "sign": "down"
+     },
+     "IL6": {
+      "delta": -0.04739,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "SERPINE1": {
+      "delta": 0.345,
+      "sign": "up"
+     },
+     "MMP3": {
+      "delta": -0.0634,
+      "sign": "down"
+     },
+     "TIMP1": {
+      "delta": -0.15629,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": 0.08949,
+      "sign": "up"
+     },
+     "MCL1": {
+      "delta": 0.07134,
+      "sign": "up"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 4.28681,
+     "delta_mean_abs": 0.01155,
+     "delta_max_up": 0.56468,
+     "delta_max_down": -0.36669,
+     "viability_mean": 0.29595
+    }
+   }
+  },
+  "v2_ensembl": {
+   "OIS_3p_veh__nav": {
+    "baseline": "OIS_3p_veh",
+    "condition": "nav",
+    "truth_pair": "OIS_3p",
+    "truth_is_nav_specific": true,
+    "n_pred_genes": 2648,
+    "n_shared": 2420,
+    "spearman_pred_vs_truth": -0.0658168650366757,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": 0.03712,
+      "sign": "up"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.02289,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": 0.0664,
+      "sign": "up"
+     },
+     "SERPINE1": {
+      "delta": 0.1949,
+      "sign": "up"
+     },
+     "MMP3": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "TIMP1": {
+      "delta": -0.05429,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": 0.06049,
+      "sign": "up"
+     },
+     "BCL2L1": {
+      "delta": 0.22038,
+      "sign": "up"
+     },
+     "MCL1": {
+      "delta": null,
+      "sign": "not_in_top"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 3.49035,
+     "delta_mean_abs": 0.00641,
+     "delta_max_up": 0.35089,
+     "delta_max_down": -0.37089,
+     "viability_mean": 0.35918
+    }
+   },
+   "OIS_3p_veh__dq": {
+    "baseline": "OIS_3p_veh",
+    "condition": "dq",
+    "truth_pair": "OIS_3p",
+    "truth_is_nav_specific": false,
+    "n_pred_genes": 2648,
+    "n_shared": 2467,
+    "spearman_pred_vs_truth": -0.07106342826495758,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.08101,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": -0.13073,
+      "sign": "down"
+     },
+     "SERPINE1": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "MMP3": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "TIMP1": {
+      "delta": null,
+      "sign": "not_in_top"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": -0.25711,
+      "sign": "down"
+     },
+     "MCL1": {
+      "delta": null,
+      "sign": "not_in_top"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 11.52387,
+     "delta_mean_abs": 0.0174,
+     "delta_max_up": 1.18694,
+     "delta_max_down": -0.84896,
+     "viability_mean": 0.30819
+    }
+   },
+   "OIS_3p_veh__fisetin": {
+    "baseline": "OIS_3p_veh",
+    "condition": "fisetin",
+    "truth_pair": "OIS_3p",
+    "truth_is_nav_specific": false,
+    "n_pred_genes": 2648,
+    "n_shared": 2436,
+    "spearman_pred_vs_truth": -0.08170382964067888,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.05921,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": 0.06792,
+      "sign": "up"
+     },
+     "SERPINE1": {
+      "delta": -0.04034,
+      "sign": "down"
+     },
+     "MMP3": {
+      "delta": 0.02638,
+      "sign": "up"
+     },
+     "TIMP1": {
+      "delta": null,
+      "sign": "not_in_top"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "BCL2L1": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "MCL1": {
+      "delta": 0.0264,
+      "sign": "up"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 2.81925,
+     "delta_mean_abs": 0.00453,
+     "delta_max_up": 0.25817,
+     "delta_max_down": -0.31467,
+     "viability_mean": 0.5
+    }
+   },
+   "OIS_5p_veh__nav": {
+    "baseline": "OIS_5p_veh",
+    "condition": "nav",
+    "truth_pair": "OIS_5p",
+    "truth_is_nav_specific": true,
+    "n_pred_genes": 2648,
+    "n_shared": 2458,
+    "spearman_pred_vs_truth": -0.11178673950991282,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.0207,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": 0.07598,
+      "sign": "up"
+     },
+     "SERPINE1": {
+      "delta": 0.19704,
+      "sign": "up"
+     },
+     "MMP3": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "TIMP1": {
+      "delta": -0.0753,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": 0.07682,
+      "sign": "up"
+     },
+     "BCL2L1": {
+      "delta": 0.19719,
+      "sign": "up"
+     },
+     "MCL1": {
+      "delta": null,
+      "sign": "not_in_top"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 3.30693,
+     "delta_mean_abs": 0.00884,
+     "delta_max_up": 0.31852,
+     "delta_max_down": -0.28375,
+     "viability_mean": 0.47716
+    }
+   },
+   "DDIS_veh__nav": {
+    "baseline": "DDIS_veh",
+    "condition": "nav",
+    "truth_pair": "DDIS",
+    "truth_is_nav_specific": true,
+    "n_pred_genes": 2648,
+    "n_shared": 2425,
+    "spearman_pred_vs_truth": -0.086640141344928,
+    "senescence_markers": {
+     "CDKN2A": {
+      "delta": 0.0371,
+      "sign": "up"
+     },
+     "CDKN1A": {
+      "delta": null,
+      "sign": "not_in_top"
+     },
+     "IL6": {
+      "delta": -0.02312,
+      "sign": "down"
+     },
+     "CXCL8": {
+      "delta": 0.07644,
+      "sign": "up"
+     },
+     "SERPINE1": {
+      "delta": 0.16567,
+      "sign": "up"
+     },
+     "MMP3": {
+      "delta": -0.0217,
+      "sign": "down"
+     },
+     "TIMP1": {
+      "delta": -0.05242,
+      "sign": "down"
+     }
+    },
+    "bcl2_anchor": {
+     "BCL2": {
+      "delta": 0.05492,
+      "sign": "up"
+     },
+     "BCL2L1": {
+      "delta": 0.20391,
+      "sign": "up"
+     },
+     "MCL1": {
+      "delta": null,
+      "sign": "not_in_top"
+     }
+    },
+    "pred_summary": {
+     "delta_l2": 3.45994,
+     "delta_mean_abs": 0.00648,
+     "delta_max_up": 0.26312,
+     "delta_max_down": -0.42664,
+     "viability_mean": 0.36741
+    }
+   }
+  }
+ }
+}

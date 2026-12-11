@@ -1,0 +1,122 @@
+[
+ {
+  "tag": "OIS_3p_veh__nav",
+  "baseline": "OIS_3p_veh",
+  "condition": "nav",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_fids": 50156,
+  "by_ensembl": 50156,
+  "by_symbol": 0,
+  "unmapped": 6410,
+  "n_up": 1324,
+  "n_down": 1324,
+  "spearman_old_vs_new": 0.45282621935943723,
+  "spearman_n": 992,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/v2/pred_OIS_3p_veh__nav.json"
+ },
+ {
+  "tag": "OIS_3p_veh__dq",
+  "baseline": "OIS_3p_veh",
+  "condition": "dq",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Dasatinib",
+    "dose_uM": 2.5
+   },
+   {
+    "type": "drug",
+    "name": "Quercetin",
+    "dose_uM": 50.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_fids": 50156,
+  "by_ensembl": 50156,
+  "by_symbol": 0,
+  "unmapped": 6410,
+  "n_up": 1324,
+  "n_down": 1324,
+  "spearman_old_vs_new": 0.5372525425829666,
+  "spearman_n": 1120,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/v2/pred_OIS_3p_veh__dq.json"
+ },
+ {
+  "tag": "OIS_3p_veh__fisetin",
+  "baseline": "OIS_3p_veh",
+  "condition": "fisetin",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Fisetin",
+    "dose_uM": 50.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_fids": 50156,
+  "by_ensembl": 50156,
+  "by_symbol": 0,
+  "unmapped": 6410,
+  "n_up": 1324,
+  "n_down": 1324,
+  "spearman_old_vs_new": 0.4807756332076682,
+  "spearman_n": 982,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/v2/pred_OIS_3p_veh__fisetin.json"
+ },
+ {
+  "tag": "OIS_5p_veh__nav",
+  "baseline": "OIS_5p_veh",
+  "condition": "nav",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_fids": 30860,
+  "by_ensembl": 30860,
+  "by_symbol": 0,
+  "unmapped": 1878,
+  "n_up": 1324,
+  "n_down": 1324,
+  "spearman_old_vs_new": 0.4150714862756461,
+  "spearman_n": 1031,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/v2/pred_OIS_5p_veh__nav.json"
+ },
+ {
+  "tag": "DDIS_veh__nav",
+  "baseline": "DDIS_veh",
+  "condition": "nav",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_fids": 50156,
+  "by_ensembl": 50156,
+  "by_symbol": 0,
+  "unmapped": 6410,
+  "n_up": 1324,
+  "n_down": 1324,
+  "spearman_old_vs_new": 0.46347755379001504,
+  "spearman_n": 1006,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/v2/pred_DDIS_veh__nav.json"
+ }
+]

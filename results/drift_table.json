@@ -1,0 +1,316 @@
+{
+ "spec": {
+  "backend": "20261211 (今日新后端)",
+  "predict_payload": "hours24/paired_control/timesteps1/sampling0/top1324/full_panel=false/json/compact/pbmc (逐字对齐存档)",
+  "note": "只算不判; T1限定语/headline结论归主会话",
+  "backend_note": "旧=backend-1210存档(组合旧corr由存档full向量重算), 新=backend-20261211重跑"
+ },
+ "factors": {
+  "IL-10": {
+   "old_corr_TOT_BPAR": 0.119,
+   "new_corr_TOT_BPAR": 0.134,
+   "new_n": 104,
+   "vector_max_abs_diff": 0.2443,
+   "vector_n_identical": 502,
+   "vector_n_shared": 1324,
+   "top_movers": [
+    {
+     "gene": "GBP1",
+     "old": -0.372,
+     "new": -0.616
+    },
+    {
+     "gene": "IFIT3",
+     "old": -0.255,
+     "new": -0.485
+    },
+    {
+     "gene": "RSAD2",
+     "old": -0.199,
+     "new": -0.414
+    },
+    {
+     "gene": "PLCL1",
+     "old": 0.069,
+     "new": 0.232
+    },
+    {
+     "gene": "LAP3",
+     "old": -0.053,
+     "new": -0.213
+    },
+    {
+     "gene": "TSHZ2",
+     "old": -0.092,
+     "new": 0.06
+    },
+    {
+     "gene": "FTL",
+     "old": 0.011,
+     "new": -0.136
+    },
+    {
+     "gene": "IFIT1",
+     "old": -0.058,
+     "new": -0.202
+    }
+   ]
+  },
+  "TGF-beta1": {
+   "old_corr_TOT_BPAR": 0.087,
+   "new_corr_TOT_BPAR": -0.031,
+   "new_n": 104,
+   "vector_max_abs_diff": 0.1037,
+   "vector_n_identical": 420,
+   "vector_n_shared": 1324,
+   "top_movers": [
+    {
+     "gene": "ACTB",
+     "old": -0.042,
+     "new": 0.062
+    },
+    {
+     "gene": "LYZ",
+     "old": -0.109,
+     "new": -0.039
+    },
+    {
+     "gene": "GLUL",
+     "old": -0.085,
+     "new": -0.016
+    },
+    {
+     "gene": "FTH1",
+     "old": 0.009,
+     "new": 0.077
+    },
+    {
+     "gene": "RSAD2",
+     "old": 0.127,
+     "new": 0.069
+    },
+    {
+     "gene": "MT2A",
+     "old": -0.016,
+     "new": 0.037
+    },
+    {
+     "gene": "AFF3",
+     "old": 0.053,
+     "new": 0.0
+    },
+    {
+     "gene": "AOAH",
+     "old": 0.09,
+     "new": 0.038
+    }
+   ]
+  },
+  "IFN-gamma": {
+   "old_corr_TOT_BPAR": 0.254,
+   "new_corr_TOT_BPAR": 0.316,
+   "new_n": 104,
+   "vector_max_abs_diff": 0.2727,
+   "vector_n_identical": 495,
+   "vector_n_shared": 1324,
+   "top_movers": [
+    {
+     "gene": "IFIT3",
+     "old": 0.588,
+     "new": 0.315
+    },
+    {
+     "gene": "RSAD2",
+     "old": 0.513,
+     "new": 0.289
+    },
+    {
+     "gene": "GBP1",
+     "old": 0.613,
+     "new": 0.432
+    },
+    {
+     "gene": "LAP3",
+     "old": 0.282,
+     "new": 0.121
+    },
+    {
+     "gene": "WARS1",
+     "old": 0.337,
+     "new": 0.221
+    },
+    {
+     "gene": "FTL",
+     "old": -0.043,
+     "new": -0.156
+    },
+    {
+     "gene": "CXCL10",
+     "old": 0.236,
+     "new": 0.125
+    },
+    {
+     "gene": "IFIT1",
+     "old": 0.178,
+     "new": 0.07
+    }
+   ]
+  },
+  "TGFB1_IL10": {
+   "old_corr_TOT_BPAR_from_archive": 0.041,
+   "old_n": 104,
+   "new_corr_TOT_BPAR": 0.029,
+   "new_n": 104,
+   "note": "组合不在单因子盲筛表; 旧corr=存档full向量同管线重算",
+   "vector_max_abs_diff": 0.5856,
+   "vector_n_identical": 443,
+   "vector_n_shared": 1324,
+   "top_movers": [
+    {
+     "gene": "ACTB",
+     "old": -0.099,
+     "new": 0.487
+    },
+    {
+     "gene": "ARHGAP26",
+     "old": 0.142,
+     "new": -0.425
+    },
+    {
+     "gene": "HIVEP3",
+     "old": -0.131,
+     "new": 0.382
+    },
+    {
+     "gene": "KCNQ5",
+     "old": 0.031,
+     "new": 0.505
+    },
+    {
+     "gene": "SRGN",
+     "old": 0.079,
+     "new": -0.375
+    },
+    {
+     "gene": "ASPH",
+     "old": -0.036,
+     "new": 0.383
+    },
+    {
+     "gene": "GRAMD1B",
+     "old": -0.117,
+     "new": 0.265
+    },
+    {
+     "gene": "TNFSF10",
+     "old": -0.022,
+     "new": -0.384
+    }
+   ]
+  },
+  "TGFB1_IFNG": {
+   "old_corr_TOT_BPAR_from_archive": 0.204,
+   "old_n": 104,
+   "new_corr_TOT_BPAR": 0.161,
+   "new_n": 104,
+   "note": "组合不在单因子盲筛表; 旧corr=存档full向量同管线重算",
+   "vector_max_abs_diff": 0.8464,
+   "vector_n_identical": 333,
+   "vector_n_shared": 1324,
+   "top_movers": [
+    {
+     "gene": "PALM2AKAP2",
+     "old": 0.659,
+     "new": -0.188
+    },
+    {
+     "gene": "IFIT3",
+     "old": 0.089,
+     "new": 0.865
+    },
+    {
+     "gene": "PLCL1",
+     "old": -0.26,
+     "new": 0.38
+    },
+    {
+     "gene": "NUB1",
+     "old": -0.031,
+     "new": 0.603
+    },
+    {
+     "gene": "RSAD2",
+     "old": 0.112,
+     "new": 0.689
+    },
+    {
+     "gene": "CDK6",
+     "old": 0.328,
+     "new": -0.216
+    },
+    {
+     "gene": "GBP1",
+     "old": -0.052,
+     "new": 0.489
+    },
+    {
+     "gene": "IFIT1",
+     "old": -0.06,
+     "new": 0.441
+    }
+   ]
+  },
+  "IFNG_IL10": {
+   "old_corr_TOT_BPAR_from_archive": 0.266,
+   "old_n": 104,
+   "new_corr_TOT_BPAR": 0.111,
+   "new_n": 104,
+   "note": "组合不在单因子盲筛表; 旧corr=存档full向量同管线重算",
+   "vector_max_abs_diff": 1.4296,
+   "vector_n_identical": 286,
+   "vector_n_shared": 1324,
+   "top_movers": [
+    {
+     "gene": "SLC7A11",
+     "old": 1.339,
+     "new": -0.09
+    },
+    {
+     "gene": "PDE4D",
+     "old": 1.17,
+     "new": -0.081
+    },
+    {
+     "gene": "PDE4B",
+     "old": 0.78,
+     "new": -0.239
+    },
+    {
+     "gene": "AOAH",
+     "old": -0.954,
+     "new": 0.047
+    },
+    {
+     "gene": "CTSL",
+     "old": 0.841,
+     "new": -0.033
+    },
+    {
+     "gene": "TRPS1",
+     "old": -0.501,
+     "new": 0.329
+    },
+    {
+     "gene": "PLCL1",
+     "old": -0.321,
+     "new": 0.45
+    },
+    {
+     "gene": "CALR",
+     "old": 0.326,
+     "new": -0.379
+    }
+   ]
+  }
+ }
+}

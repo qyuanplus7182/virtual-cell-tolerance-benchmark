@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or analysis in your work, please cite it as below."
+authors:
+  - alias: qyuan
+    website: "https://github.com/qyuanplus7182"
+    note: "Sole human author; see README 'Model usage & acknowledgements' for the AI-tool disclosure."
+title: "Virtual-Cell Benchmarking & Transplant-Tolerance Intervention Screening"
+keywords:
+  - virtual cell model
+  - single-cell RNA-seq
+  - transplant tolerance
+  - senolytics
+  - model benchmarking
+  - LLM-assisted research
+license: MIT
+type: software
+version: v1.0.0
+date-released: "2026-12-12"
+references:
+  - type: report
+    title: "OrbitCell: A Unified Multi-Omics Cellular World Model"
+    authors:
+      - family-names: Zhang
+        given-names: Cheng
+      - family-names: Wen
+        given-names: Shuai
+      - family-names: Li
+        given-names: Shihong
+      - family-names: Chen
+        given-names: Xiaowei
+      - family-names: Chen
+        given-names: Runsheng
+    institution: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24947912
+    url: https://doi.org/10.5281/zenodo.24947912
+    note: "The proprietary virtual-cell model evaluated in this study, accessed via its public academic API (Lightweight Edition, backend-20261211)."

@@ -1,0 +1,102 @@
+[
+ {
+  "tag": "OIS_3p_veh__nav",
+  "baseline": "OIS_3p_veh",
+  "condition": "nav",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_genes": 26727,
+  "unmapped_genes": 29839,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/pred_OIS_3p_veh__nav.json",
+  "n_up": 1324,
+  "n_down": 1324
+ },
+ {
+  "tag": "OIS_3p_veh__dq",
+  "baseline": "OIS_3p_veh",
+  "condition": "dq",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Dasatinib",
+    "dose_uM": 2.5
+   },
+   {
+    "type": "drug",
+    "name": "Quercetin",
+    "dose_uM": 50.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_genes": 26727,
+  "unmapped_genes": 29839,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/pred_OIS_3p_veh__dq.json",
+  "n_up": 1324,
+  "n_down": 1324
+ },
+ {
+  "tag": "OIS_3p_veh__fisetin",
+  "baseline": "OIS_3p_veh",
+  "condition": "fisetin",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Fisetin",
+    "dose_uM": 50.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_genes": 26727,
+  "unmapped_genes": 29839,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/pred_OIS_3p_veh__fisetin.json",
+  "n_up": 1324,
+  "n_down": 1324
+ },
+ {
+  "tag": "OIS_5p_veh__nav",
+  "baseline": "OIS_5p_veh",
+  "condition": "nav",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_genes": 19242,
+  "unmapped_genes": 13496,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/pred_OIS_5p_veh__nav.json",
+  "n_up": 1324,
+  "n_down": 1324
+ },
+ {
+  "tag": "DDIS_veh__nav",
+  "baseline": "DDIS_veh",
+  "condition": "nav",
+  "actions": [
+   {
+    "type": "drug",
+    "name": "Navitoclax",
+    "dose_uM": 1.0
+   }
+  ],
+  "hours": 72.0,
+  "top_k": 1324,
+  "mapped_genes": 26727,
+  "unmapped_genes": 29839,
+  "out": "D:/zai workspace 1/research_work/results/senolytic/pred_DDIS_veh__nav.json",
+  "n_up": 1324,
+  "n_down": 1324
+ }
+]
