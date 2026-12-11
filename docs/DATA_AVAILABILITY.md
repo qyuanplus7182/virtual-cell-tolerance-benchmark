@@ -1,8 +1,8 @@
 # 数据与代码可用性（DATA AVAILABILITY · v1）
 
-> 撰写：Hy（执行代理）· 2026-12-11 · 供维护者验收后入 GitHub 包
+> 撰写：Hy（执行代理）· 2026-12-11 · 已收录 GitHub 包
 > 原则：**只链接原始来源，不转传数据**。所有直链 2026-12-11 用 HEAD 核验。
-> 下载器：`D:\zai workspace 1\research_work\download_data.py`（已登记 CHANGES）。
+> 下载器：仓库内 `deputy_pipeline/download_data.py`（变更登记见其 CHANGES.md）。
 
 ## 一、数据来源总表
 
@@ -26,7 +26,7 @@ GPL 号 <1000 → `GPLnnn`（GPL570 → `GPLnnn/GPL570`），GPL8798 → `GPL8nn
 | GSE224445_BD_panel | 非 GEO 标准 suppl（BD 面板 fasta 由包内提供） | 46,278 | ✅ | `f4a37065eab4598c3ecc4a1b9c018f28` | 399 基因 panel probe→symbol |
 
 **MD5 说明**：已现算 3 个关键文件（GSE173879 RAW、Parse mini、BD panel）。
-其余大文件未预算 MD5（5GB 需分钟级 IO）；`download_data.py --verify` 会在下载后
+其余大文件未预算 MD5（5GB 需分钟级 IO）；`deputy_pipeline/download_data.py --verify` 会在下载后
 自动算 MD5 并对有记录的条目校验。无 GEO 官方 MD5 可拉取时，本地计算值仅作
 副本一致性校验，不作来源真实性证明。
 
@@ -46,9 +46,9 @@ GPL 号 <1000 → `GPLnnn`（GPL570 → `GPLnnn/GPL570`），GPL8798 → `GPL8nn
 
 ```bash
 PY="C:/Users/<localuser>/AppData/Local/Programs/Python/Python314/python.exe"
-"$PY" -I -X utf8 D:/zai\ workspace\ 1/research_work/download_data.py --list
-"$PY" -I -X utf8 D:/zai\ workspace\ 1/research_work/download_data.py --group core
-"$PY" -I -X utf8 D:/zai\ workspace\ 1/research_work/download_data.py --id GSE276742_h5ad
+"$PY" -I -X utf8 deputy_pipeline/download_data.py --list
+"$PY" -I -X utf8 deputy_pipeline/download_data.py --group core
+"$PY" -I -X utf8 deputy_pipeline/download_data.py --id GSE276742_h5ad
 ```
 
 - `--list` 列全部条目（ID/大小/URL/分组）。
@@ -59,7 +59,7 @@ PY="C:/Users/<localuser>/AppData/Local/Programs/Python/Python314/python.exe"
 
 ## 四、代码可用性
 
-- 本研究全部脚本正本：`D:\zai workspace 1\research_work\`（含 `CHANGES.md` 登记簿）。
+- 本研究全部脚本正本：仓库 `deputy_pipeline/`（含 `CHANGES.md` 变更登记簿）。
 - 归档层：`D:\zai workplace 1\research_scripts\`（41 脚本分类，README 含执行顺序）。
 - 维护者工作层（只读）：`<local-runtime>\`（oc_wire_upload.py / oc_trajectory.py /
   key 文件 / 产物 JSON 原档）。**key 明文不随包发布**。

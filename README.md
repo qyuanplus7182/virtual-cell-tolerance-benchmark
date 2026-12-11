@@ -66,6 +66,8 @@ evaluation itself** as the experiment:
 └── reports/                      # full research report + bilingual plain-language explainers
 ```
 
+> **Counting frames**: the original Parse study describes **90** perturbations; the public dictionary release screened here covers **87**; the **88** re-collected vectors = 87 + TGFβ1; the OrbitCell cytokine catalog carries **91** ligands. Different counting frames, not inconsistencies.
+
 ## Quickstart
 
 ```bash
@@ -197,6 +199,8 @@ A `CITATION.cff` is included — GitHub renders a "Cite this repository"
 button from it, and Zenodo reuses it when minting the release DOI. Cite the
 sole human author as **qyuan**, and the evaluated model via the OrbitCell
 BibTeX above.
+
+**DOI (v1.0.0, frozen archive): [10.5281/zenodo.25099178](https://doi.org/10.5281/zenodo.25099178)**
 
 ## License
 
