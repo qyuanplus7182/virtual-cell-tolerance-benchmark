@@ -66,7 +66,7 @@ evaluation itself** as the experiment:
 └── reports/                      # full research report + bilingual plain-language explainers
 ```
 
-> **Counting frames**: the original Parse study describes **90** perturbations; the public dictionary release screened here covers **87**; the **88** re-collected vectors = 87 + TGFβ1; the OrbitCell cytokine catalog carries **91** ligands. Different counting frames, not inconsistencies.
+> **Counting frames**: the original Parse study describes **90** perturbations; the public dictionary release screened here covers **87**; the **88** re-collected vectors = 87 + TGFβ1; the OrbitCell cytokine catalog carries **91** entries (single cytokines plus a few dual-cytokine combinations). Different counting frames, not inconsistencies.
 
 ## Quickstart
 

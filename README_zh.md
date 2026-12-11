@@ -162,7 +162,7 @@ Springer Nature（"人类责任不可转移"）、Science、COPE 立场声明—
 
 后端漂移注记（见"可复现性纪律"节）：我们量化的跨天漂移，此后被供应方
 自己的公开公告证实——其 Lightweight Edition 大版本优化（零样本性能
-+20–30%）恰在本研究窗口内上线。
++20–30%）恰在本研究窗口内上线（公告见供应方仓库：https://github.com/lanbai212/OrbitCell）。
 
 ## 如何引用
 
