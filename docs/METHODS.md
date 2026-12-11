@@ -73,7 +73,7 @@
   celltype, cytokine, num_donors, ...`（`csv.DictReader` 实测）。
 
 ### 1.2 GSE224445 方向文件（TOT−BPAR / TOT−STA 盲测方向）
-- 数据：`D:\zai workplace 1\downloads\GSE224445\` 四 bead
+- 数据：`<downloads-dir>\GSE224445\` 四 bead
   `GSM702246{6,7,8,9}_Bead{0..3}_Combined_SCMC_DBEC_MolsPerCell.csv.gz`
   + 对应 Sample_Tag_Calls.csv.gz；BD 399 基因免疫面板。
 - 细胞类型：AbSeq 20 种表面标志抗体测序分型；供者标签映射
