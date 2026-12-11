@@ -1,5 +1,7 @@
 # Virtual-Cell Benchmarking & Transplant-Tolerance Intervention Screening
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25099178.svg)](https://doi.org/10.5281/zenodo.25099178)
+
 **A two-day systematic stress test of virtual-cell AI models — with a ground-truth answer key, blind validation, and a complete correction history.**
 
 [中文说明](README_zh.md) · [Full research report (EN PDF)](reports/Virtual_Cell_Tolerance_Benchmark_Research_Report_v2_EN.pdf) · [研究报告·中文 (PDF)](reports/虚拟细胞耐受筛选研究报告_v2.pdf) · [Plain-language explainer (EN PDF)](reports/Virtual_Cell_Project_Explained_EN.pdf) · [科普版 (中文 PDF)](reports/虚拟细胞研究科普版_中文.pdf)

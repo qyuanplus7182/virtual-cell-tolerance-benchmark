@@ -16,6 +16,11 @@ license: MIT
 type: software
 version: v1.0.0
 date-released: "2026-12-12"
+identifiers:
+  - identifier: 10.5281/zenodo.25099178
+    type: doi
+    url: https://doi.org/10.5281/zenodo.25099178
+    description: Zenodo-frozen archive of release v1.0.0.
 references:
   - type: report
     title: "OrbitCell: A Unified Multi-Omics Cellular World Model"
