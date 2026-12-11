@@ -191,7 +191,7 @@ If you use OrbitCell, cite the vendor's technical report:
 Note on backend drift (Section "Reproducibility discipline"): the
 cross-day drift we quantified was subsequently confirmed by the vendor's own
 public announcement of a major Lightweight-Edition optimization (+20–30%
-zero-shot gains), deployed during our study window.
+zero-shot gains), deployed during our study window (announcement in the vendor repository: https://github.com/lanbai212/OrbitCell).
 
 ## How to cite
 
