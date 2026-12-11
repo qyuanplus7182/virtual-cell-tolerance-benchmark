@@ -1,0 +1,303 @@
+{
+ "n_cells": 1,
+ "n_genes": 16459,
+ "hours": 24.0,
+ "reference_mode": "paired_control",
+ "actions": [
+  {
+   "type": "cytokine",
+   "name": "IL-10"
+  }
+ ],
+ "summary": {
+  "delta_l2": 4.61067,
+  "delta_mean_abs": 0.0189,
+  "delta_max_up": 0.54671,
+  "delta_max_down": -0.78383,
+  "viability_mean": 0.33633
+ },
+ "top_upregulated": [
+  {
+   "symbol": "SLC25A3",
+   "ensembl_id": "ENSG00000075415",
+   "basal_mean": 1.5904,
+   "pred_mean": 2.13711,
+   "delta_mean": 0.54671
+  },
+  {
+   "symbol": "PLCB3",
+   "ensembl_id": "ENSG00000149782",
+   "basal_mean": 0.0338,
+   "pred_mean": 0.35169,
+   "delta_mean": 0.31789
+  },
+  {
+   "symbol": "KRT8",
+   "ensembl_id": "ENSG00000170421",
+   "basal_mean": 0.0062,
+   "pred_mean": 0.32121,
+   "delta_mean": 0.31501
+  },
+  {
+   "symbol": "SIPA1L3",
+   "ensembl_id": "ENSG00000105738",
+   "basal_mean": 0.0338,
+   "pred_mean": 0.34555,
+   "delta_mean": 0.31175
+  },
+  {
+   "symbol": "SCD",
+   "ensembl_id": "ENSG00000099194",
+   "basal_mean": 0.0078,
+   "pred_mean": 0.28121,
+   "delta_mean": 0.27341
+  },
+  {
+   "symbol": "RPS16",
+   "ensembl_id": "ENSG00000105193",
+   "basal_mean": 3.6875,
+   "pred_mean": 3.95923,
+   "delta_mean": 0.27173
+  },
+  {
+   "symbol": "MT-ND4",
+   "ensembl_id": "ENSG00000198886",
+   "basal_mean": 3.1149,
+   "pred_mean": 3.37509,
+   "delta_mean": 0.26019
+  },
+  {
+   "symbol": "SLC9A9",
+   "ensembl_id": "ENSG00000181804",
+   "basal_mean": 0.0797,
+   "pred_mean": 0.33102,
+   "delta_mean": 0.25132
+  },
+  {
+   "symbol": "MT-CO2",
+   "ensembl_id": "ENSG00000198712",
+   "basal_mean": 3.4295,
+   "pred_mean": 3.66542,
+   "delta_mean": 0.23592
+  },
+  {
+   "symbol": "UQCRQ",
+   "ensembl_id": "ENSG00000164405",
+   "basal_mean": 0.9594,
+   "pred_mean": 1.1943,
+   "delta_mean": 0.2349
+  },
+  {
+   "symbol": "RAD23A",
+   "ensembl_id": "ENSG00000179262",
+   "basal_mean": 0.7048,
+   "pred_mean": 0.9385,
+   "delta_mean": 0.2337
+  },
+  {
+   "symbol": "CLDN6",
+   "ensembl_id": "ENSG00000184697",
+   "basal_mean": 0.0,
+   "pred_mean": 0.22113,
+   "delta_mean": 0.22113
+  },
+  {
+   "symbol": "HNRNPA1",
+   "ensembl_id": "ENSG00000135486",
+   "basal_mean": 2.8737,
+   "pred_mean": 3.09173,
+   "delta_mean": 0.21803
+  },
+  {
+   "symbol": "KIF1B",
+   "ensembl_id": "ENSG00000054523",
+   "basal_mean": 0.0384,
+   "pred_mean": 0.2555,
+   "delta_mean": 0.2171
+  },
+  {
+   "symbol": "MT-ND2",
+   "ensembl_id": "ENSG00000198763",
+   "basal_mean": 2.8919,
+   "pred_mean": 3.10346,
+   "delta_mean": 0.21156
+  },
+  {
+   "symbol": "MT-ND5",
+   "ensembl_id": "ENSG00000198786",
+   "basal_mean": 1.5553,
+   "pred_mean": 1.76152,
+   "delta_mean": 0.20622
+  },
+  {
+   "symbol": "SPTBN1",
+   "ensembl_id": "ENSG00000115306",
+   "basal_mean": 0.176,
+   "pred_mean": 0.3817,
+   "delta_mean": 0.2057
+  },
+  {
+   "symbol": "DAXX",
+   "ensembl_id": "ENSG00000204209",
+   "basal_mean": 0.2935,
+   "pred_mean": 0.4974,
+   "delta_mean": 0.2039
+  },
+  {
+   "symbol": "NCAPD3",
+   "ensembl_id": "ENSG00000151503",
+   "basal_mean": 0.0414,
+   "pred_mean": 0.24274,
+   "delta_mean": 0.20134
+  },
+  {
+   "symbol": "CD163",
+   "ensembl_id": "ENSG00000177575",
+   "basal_mean": 0.0592,
+   "pred_mean": 0.2587,
+   "delta_mean": 0.1995
+  }
+ ],
+ "top_downregulated": [
+  {
+   "symbol": "NDUFB4",
+   "ensembl_id": "ENSG00000065518",
+   "basal_mean": 0.8711,
+   "pred_mean": 0.08727,
+   "delta_mean": -0.78383
+  },
+  {
+   "symbol": "TMSB4X",
+   "ensembl_id": "ENSG00000205542",
+   "basal_mean": 5.2749,
+   "pred_mean": 4.79349,
+   "delta_mean": -0.48141
+  },
+  {
+   "symbol": "GBP1",
+   "ensembl_id": "ENSG00000117228",
+   "basal_mean": 0.4715,
+   "pred_mean": 0.0,
+   "delta_mean": -0.4715
+  },
+  {
+   "symbol": "IFIT3",
+   "ensembl_id": "ENSG00000119917",
+   "basal_mean": 0.4676,
+   "pred_mean": 0.0,
+   "delta_mean": -0.4676
+  },
+  {
+   "symbol": "HMGN1",
+   "ensembl_id": "ENSG00000205581",
+   "basal_mean": 1.5721,
+   "pred_mean": 1.12842,
+   "delta_mean": -0.44368
+  },
+  {
+   "symbol": "HLA-B",
+   "ensembl_id": "ENSG00000234745",
+   "basal_mean": 3.0786,
+   "pred_mean": 2.64775,
+   "delta_mean": -0.43085
+  },
+  {
+   "symbol": "CD74",
+   "ensembl_id": "ENSG00000019582",
+   "basal_mean": 3.6114,
+   "pred_mean": 3.18185,
+   "delta_mean": -0.42955
+  },
+  {
+   "symbol": "IFI6",
+   "ensembl_id": "ENSG00000126709",
+   "basal_mean": 1.5926,
+   "pred_mean": 1.18201,
+   "delta_mean": -0.41059
+  },
+  {
+   "symbol": "HLA-C",
+   "ensembl_id": "ENSG00000204525",
+   "basal_mean": 3.592,
+   "pred_mean": 3.19549,
+   "delta_mean": -0.39651
+  },
+  {
+   "symbol": "MARCKSL1",
+   "ensembl_id": "ENSG00000175130",
+   "basal_mean": 0.7375,
+   "pred_mean": 0.35659,
+   "delta_mean": -0.38091
+  },
+  {
+   "symbol": "TUBB",
+   "ensembl_id": "ENSG00000196230",
+   "basal_mean": 1.0759,
+   "pred_mean": 0.69637,
+   "delta_mean": -0.37953
+  },
+  {
+   "symbol": "ISG15",
+   "ensembl_id": "ENSG00000187608",
+   "basal_mean": 1.8002,
+   "pred_mean": 1.45003,
+   "delta_mean": -0.35017
+  },
+  {
+   "symbol": "TNFSF10",
+   "ensembl_id": "ENSG00000121858",
+   "basal_mean": 0.9308,
+   "pred_mean": 0.58203,
+   "delta_mean": -0.34877
+  },
+  {
+   "symbol": "PTRHD1",
+   "ensembl_id": "ENSG00000184924",
+   "basal_mean": 0.5211,
+   "pred_mean": 0.18729,
+   "delta_mean": -0.33381
+  },
+  {
+   "symbol": "MT2A",
+   "ensembl_id": "ENSG00000125148",
+   "basal_mean": 1.3107,
+   "pred_mean": 0.98763,
+   "delta_mean": -0.32307
+  },
+  {
+   "symbol": "TMSB10",
+   "ensembl_id": "ENSG00000034510",
+   "basal_mean": 4.0839,
+   "pred_mean": 3.76243,
+   "delta_mean": -0.32147
+  },
+  {
+   "symbol": "PKM",
+   "ensembl_id": "ENSG00000067225",
+   "basal_mean": 1.3704,
+   "pred_mean": 1.05293,
+   "delta_mean": -0.31747
+  },
+  {
+   "symbol": "SLC2A3",
+   "ensembl_id": "ENSG00000059804",
+   "basal_mean": 0.9364,
+   "pred_mean": 0.63973,
+   "delta_mean": -0.29667
+  },
+  {
+   "symbol": "LDHA",
+   "ensembl_id": "ENSG00000134333",
+   "basal_mean": 1.5414,
+   "pred_mean": 1.24561,
+   "delta_mean": -0.29579
+  },
+  {
+   "symbol": "TUBA1A",
+   "ensembl_id": "ENSG00000167552",
+   "basal_mean": 1.533,
+   "pred_mean": 1.23837,
+   "delta_mean": -0.29463
+  }
+ ]
+}

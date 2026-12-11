@@ -1,0 +1,218 @@
+{
+ "candidate_space": "cytokines",
+ "max_combo": 1,
+ "n_genes_aligned": 1324,
+ "n_candidates_evaluated": 91,
+ "candidates": [
+  {
+   "rank": 1,
+   "name": "IL-26",
+   "type": "cytokine",
+   "score": -3.66282,
+   "viability": 0.52683
+  },
+  {
+   "rank": 2,
+   "name": "APRIL",
+   "type": "cytokine",
+   "score": -3.77521,
+   "viability": 0.45423
+  },
+  {
+   "rank": 3,
+   "name": "IL-27",
+   "type": "cytokine",
+   "score": -3.92551,
+   "viability": 0.52245
+  },
+  {
+   "rank": 4,
+   "name": "IL-24",
+   "type": "cytokine",
+   "score": -3.94371,
+   "viability": 0.50976
+  },
+  {
+   "rank": 5,
+   "name": "HGF",
+   "type": "cytokine",
+   "score": -4.00155,
+   "viability": 0.47268
+  },
+  {
+   "rank": 6,
+   "name": "VEGF",
+   "type": "cytokine",
+   "score": -4.03536,
+   "viability": 0.52196
+  },
+  {
+   "rank": 7,
+   "name": "LPS_TLR4",
+   "type": "cytokine",
+   "score": -4.05578,
+   "viability": 0.50488
+  },
+  {
+   "rank": 8,
+   "name": "IL-17B",
+   "type": "cytokine",
+   "score": -4.11312,
+   "viability": 0.49805
+  },
+  {
+   "rank": 9,
+   "name": "IL-16",
+   "type": "cytokine",
+   "score": -4.13261,
+   "viability": 0.48926
+  },
+  {
+   "rank": 10,
+   "name": "TNF-alpha",
+   "type": "cytokine",
+   "score": -4.13976,
+   "viability": 0.48243
+  },
+  {
+   "rank": 11,
+   "name": "CT-1",
+   "type": "cytokine",
+   "score": -4.16982,
+   "viability": 0.50781
+  },
+  {
+   "rank": 12,
+   "name": "TGF-beta1",
+   "type": "cytokine",
+   "score": -4.18632,
+   "viability": 0.49024
+  },
+  {
+   "rank": 13,
+   "name": "SCF",
+   "type": "cytokine",
+   "score": -4.2033,
+   "viability": 0.48926
+  },
+  {
+   "rank": 14,
+   "name": "IL-19",
+   "type": "cytokine",
+   "score": -4.21305,
+   "viability": 0.50976
+  },
+  {
+   "rank": 15,
+   "name": "IL-35",
+   "type": "cytokine",
+   "score": -4.24743,
+   "viability": 0.49609
+  },
+  {
+   "rank": 16,
+   "name": "EPO",
+   "type": "cytokine",
+   "score": -4.31652,
+   "viability": 0.5
+  },
+  {
+   "rank": 17,
+   "name": "IL-17A",
+   "type": "cytokine",
+   "score": -4.33392,
+   "viability": 0.46102
+  },
+  {
+   "rank": 18,
+   "name": "LIGHT",
+   "type": "cytokine",
+   "score": -4.33565,
+   "viability": 0.49512
+  },
+  {
+   "rank": 19,
+   "name": "TL1A",
+   "type": "cytokine",
+   "score": -4.33604,
+   "viability": 0.50684
+  },
+  {
+   "rank": 20,
+   "name": "LT-alpha1-beta2",
+   "type": "cytokine",
+   "score": -4.34643,
+   "viability": 0.50293
+  },
+  {
+   "rank": 21,
+   "name": "ADSF",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 22,
+   "name": "IL-17E",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 23,
+   "name": "IL-36Ra",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 24,
+   "name": "IL-8",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 25,
+   "name": "LT-alpha2-beta1",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 26,
+   "name": "OX40L",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 27,
+   "name": "RANKL",
+   "type": "cytokine",
+   "score": -4.34731,
+   "viability": 0.48633
+  },
+  {
+   "rank": 28,
+   "name": "CD40L",
+   "type": "cytokine",
+   "score": -4.34744,
+   "viability": 0.50879
+  },
+  {
+   "rank": 29,
+   "name": "IFN-lambda2",
+   "type": "cytokine",
+   "score": -4.3483,
+   "viability": 0.47171
+  },
+  {
+   "rank": 30,
+   "name": "IL-21",
+   "type": "cytokine",
+   "score": -4.35627,
+   "viability": 0.46782
+  }
+ ]
+}

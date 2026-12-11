@@ -47,6 +47,8 @@
 │   ├── METHODS.md                # 完整管线与口径定义+对拍清单
 │   ├── results_master.csv        # 唯一真源：每个数字→产物文件
 │   ├── DATA_AVAILABILITY.md      # 全部原始数据直链+MD5
+│   ├── COMPLIANCE.md             # vendor条款审计+逐数据集许可
+│   ├── 数据许可合规调研.md        # 数据许可调研全文
 │   ├── W5_reannotation_brief.md  # 8轴×88因子重注简报
 │   └── W5_SELFTEST_BLOCK.md      # 后端漂移诊断报告
 ├── scripts/                      # 主管线（分类归档）

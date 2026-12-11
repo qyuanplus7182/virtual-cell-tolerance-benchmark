@@ -1,6 +1,6 @@
 # W5 上线自检失败 · 后端向量漂移诊断（2026-12-11）
 
-> 状态：**暂停 88 发采集，等主会话裁决**。脚本 `collect_factor_vectors.py --selftest` 已就绪并跑过。
+> 状态：**暂停 88 发采集，等维护者裁决**。脚本 `collect_factor_vectors.py --selftest` 已就绪并跑过。
 > 未烧预算（仅自检 3 发 + 诊断 3 发 ≈ 6 发），无 checkpoint 污染。
 
 ## 一、裁决包硬要求 vs 实测
@@ -45,7 +45,7 @@
 | ③ v4 轴 8×88 矩阵带 n | ✅ 轴向量已确认可构建（GPL570 annot 今日已下载） |
 | ④ IFNG_full 复算自检作上线验证 | ⚠️ 存档复算 PASS，但新 predict 自检 FAIL——自检应明确用存档还是新调用 |
 
-## 四、请主会话裁决（三选一或指示）
+## 四、请维护者裁决（三选一或指示）
 
 - **方案 A**（推荐先确认）：承认后端漂移，W5 改用**今日新向量**建 8×88 矩阵，
   "确定性对拍"从"vs 旧值 1e-6"改为"新向量 self-repeat 逐位一致"；
@@ -56,11 +56,11 @@
 
 我倾向 A：新向量内部完全自洽（可 self-repeat 验证），且"模型版本漂移"本身就是
 值得写进报告的发现；旧值 1e-6 对拍的前提（后端不变）已被证伪。
-但**定性归主会话**，我暂停在此不硬烧 88 发。
+但**定性归维护者**，我暂停在此不硬烧 88 发。
 
 ## 五、附：关键证据命令与产物
 
 - 自检脚本：`research_work\collect_factor_vectors.py --selftest`
 - 诊断内联脚本输出见本节表格；原始向量当前未落盘（自检 FAIL 分支未写盘）。
-- 旧值来源：`C:\cellgemma_runtime\orbitcell_crossval\t2v3_blindscreen.json`
+- 旧值来源：`<local-runtime>\orbitcell_crossval\t2v3_blindscreen.json`
 - 存档 full 向量：`...\IFNG_full.json`（GBP1 delta 0.61329）

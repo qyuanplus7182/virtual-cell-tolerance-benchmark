@@ -1,6 +1,6 @@
-# 方法学总纲（METHODS · 草稿 v1）
+# 方法学总纲（METHODS · v1）
 
-> 撰写：Hy（副 agent）· 2026-12-11 · 供主会话验收后入 GitHub 包
+> 撰写：Hy（执行代理）· 2026-12-11 · 供维护者验收后入 GitHub 包
 > 纪律：每条口径均与本机已存脚本／JSON 实际实现对拍；凡对拍不到的写「未找到」，不凭记忆补。
 > 文末附「对拍清单」，逐条列出口径 → 代码文件:行 / 产物 JSON。
 
@@ -41,7 +41,7 @@
 - 影响与处置：所有新产物版本标注 `backend-20261211`；旧盲筛结论加
   `as-of backend-1210` 限定；步 0 检验 headline 因子——IL-10 稳（+0.494→+0.502，
   T1「OC 胜 CG」无恙），TGFβ1 翻转（+0.087→−0.031）；见 `results\drift_table.json`。
-- **漂移的科学注记（主会话定性，2026-12-11 W5 收官）**：
+- **漂移的科学注记（维护者定性，2026-12-11 W5 收官）**：
   1. **幅度与秩相关可反向移动**——IFNγ 主效基因幅度被砍半（IFIT3 0.588→0.315、
      GBP1 0.613→0.432）但秩相关**反升**（corr_TOT_BPAR 0.254→0.316）：整体表达强度
      缩小不改变（甚至改善）跨基因排序一致性。因此"漂移=全面变差"是错误直觉。
@@ -62,7 +62,7 @@
 
 ### 1.1 Parse mini 字典（87/90 口径）
 - 数据源：`theislab/HumanCytokineDict` 的 mini CSV 本地副本
-  `C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv`（77.9 MB）。
+  `<local-runtime>\parse_truth\human_cytokine_dict_mini.csv`（77.9 MB）。
 - 实测对拍：371,424 行；`cytokine` 列唯一值 **87** 种；`celltype` 列 24 种；
   `contrast` 列为空字符串。
 - 87/90 的含义：原数据集描述为 **90 种**细胞因子，本研究使用的 mini 版本
@@ -121,7 +121,7 @@
   （`score_arm_v2.py:TOL_ARM_V2`，面板 10/11 命中；本项目公共真值+临床文献+
   模型三方收敛方向）。
   - 历史注记：早期 7 基因耐受臂 `{IL10, SOCS3, CD274, IL21, LAG3, MAF,
-    FCGR2B}` 在 OC 1324 面板仅 CD274 命中（1/7），其「48h 翻转」经主会话
+    FCGR2B}` 在 OC 1324 面板仅 CD274 命中（1/7），其「48h 翻转」经维护者
     v2 臂复核为 CD274 单点伪影，已弃用于窗口判定（`score_il27_trajectory.py`
     保留该口径作 legacy 对照）。
 - 臂均值 = 面板内基因 delta 的算术均值，报实际入算基因数。
@@ -164,11 +164,11 @@
   `{hours, time_steps:2, top_k_dynamic:15, return_full_panel:true,
    response_format:"wire", compact_wire:true, actions, preset_name:"pbmc"}`。
 - hours 范围 0–240；wire → `decode_matrix_wire` → matrix[n_tp, n_genes]；
-  delta = 各时点行 − 0h 行（`C:\cellgemma_runtime\oc_trajectory.py`）。
+  delta = 各时点行 − 0h 行（`<local-runtime>\oc_trajectory.py`）。
 - IL-27 三发 + IFNG 正对照：`results\il27_trajectory\*.json`，9 时点×1324 基因。
 
 ### 3.3 三 key 轮换
-- key 文件 `C:\cellgemma_runtime\orbitcell_keys.txt`（3 把，脚本自读，
+- key 文件 `<local-runtime>\orbitcell_keys.txt`（3 把，脚本自读，
   明文不进任何交付物）。key1 日配额已烧尽，现用 key2/key3。
 - `oc_trajectory.traj_forecast` 用 `list(keys)[-2:]` 取末两把；
   `predict_upload` 用 `random.shuffle(order)` 后 `order*2` 两圈。
@@ -205,7 +205,7 @@
 6. **OOD 边界**：senolytic 药物轴在 OOD 衰老基线失败，主因=真值对象错位
    （组成位移，任务 F），叠加药理方向反转；映射覆盖度为次要方法学注记。
    W4b 健康基线对照显示 BCL2L1/BCL2 在健康态亦 ↑（+0.180/+0.068），
-   提示反转系统性（定性归主会话）。
+   提示反转系统性（定性归维护者）。
 
 ---
 

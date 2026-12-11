@@ -1,0 +1,42 @@
+{
+ "GSE217762_Tol-SoC × GSE224445_TOT-BPAR": {
+  "rho": 0.307,
+  "n": 332
+ },
+ "GSE217762_Tol-SoC × GSE22229_TOL-SI": {
+  "rho": -0.173,
+  "n": 17958
+ },
+ "GSE217762_Tol-SoC × GSE22229_HV-SI": {
+  "rho": 0.103,
+  "n": 17958
+ },
+ "GSE217762_Tol-SoC × GSE28842_TOL-NonTOL": {
+  "rho": 0.057,
+  "n": 17958
+ },
+ "GSE224445_TOT-BPAR × GSE22229_TOL-SI": {
+  "rho": -0.421,
+  "n": 325
+ },
+ "GSE224445_TOT-BPAR × GSE22229_HV-SI": {
+  "rho": 0.291,
+  "n": 325
+ },
+ "GSE224445_TOT-BPAR × GSE28842_TOL-NonTOL": {
+  "rho": -0.102,
+  "n": 325
+ },
+ "GSE22229_TOL-SI × GSE22229_HV-SI": {
+  "rho": -0.563,
+  "n": 22189
+ },
+ "GSE22229_TOL-SI × GSE28842_TOL-NonTOL": {
+  "rho": 0.033,
+  "n": 22189
+ },
+ "GSE22229_HV-SI × GSE28842_TOL-NonTOL": {
+  "rho": -0.044,
+  "n": 22189
+ }
+}

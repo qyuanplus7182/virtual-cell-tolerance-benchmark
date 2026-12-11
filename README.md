@@ -26,9 +26,9 @@ evaluation itself** as the experiment:
 | # | Finding | Key numbers |
 |---|---------|-------------|
 | 1 | **One model failed a basic sanity check** | CellGemma predicted IL-10 *inverted* vs. ground truth (−0.21); OrbitCell passed (+0.49). CellGemma retired. |
-| 2 | **Tolerance has a cellular recipe** | Tolerant blood = more B/plasma cells + more cytotoxic NK/T cells + fewer alarm-raising monocytes. A "myeloid scavenger program" (F13A1/CD163/MERTK/MARCO/EDNRB) converges across ground truth, clinical literature, and model predictions. |
+| 2 | **Tolerance has a cellular recipe** | Tolerant blood = more B/plasma cells + more cytotoxic NK/T cells + fewer alarm-raising monocytes. A "myeloid scavenger program" (core: F13A1/CD163/MERTK/MARCO/EDNRB; 11-gene scoring arm adds HMOX1/IL1R2/CR1/AOAH/CD5L/MRC1) converges across ground truth, clinical literature, and model predictions. |
 | 3 | **Rejection is half a numbers game** | In an 88,940-cell labeled cohort, 49% of the rejection-vs-non-rejection difference is *cell-composition* shift, not within-cell expression (earlier 96%-expression pilot was an artifact of failed monocyte staining). |
-| 4 | **Senolytic prediction fails for a principled reason** | Predictions vs. navitoclax truth: mildly anti-correlated (−0.07~−0.11, n≈2,500). The truth object is mostly a *post-clearance composition shift* — senolytics kill cells, so "who remains" dominates the signal. Perturbation predictors need composition-aware ground truth here. Also: the model predicts anti-apoptotic *compensation* (BCL2L1↑) where truth shows none — systematically, even on healthy baselines. |
+| 4 | **Senolytic prediction fails for a principled reason** | Predictions vs. navitoclax truth: mildly anti-correlated (v2 mapping: −0.066 / −0.112 / −0.087 across the three pairs, n≈2,500). The truth object is mostly a *post-clearance composition shift* — senolytics kill cells, so "who remains" dominates the signal. Perturbation predictors need composition-aware ground truth here. Also: the model predicts anti-apoptotic *compensation* (BCL2L1↑) where truth shows none — systematically, even on healthy baselines. |
 | 5 | **Closed-source cloud backends drift silently** | Same-request repeat is bit-identical (max_diff=0.0), but an unannounced backend update changed main-effect gene amplitudes by ~50% (IFIT3 0.588→0.315) across days. Strong signals survived (IL-10 +0.494→+0.502); weak signals flipped. Version discipline and pre-run positive controls are mandatory. |
 
 ## Five self-corrections (all triggered by stricter checks)
@@ -49,6 +49,8 @@ evaluation itself** as the experiment:
 │   ├── METHODS.md                # full pipeline + caliber definitions + audit checklist
 │   ├── results_master.csv        # single source of truth: every number → product file
 │   ├── DATA_AVAILABILITY.md      # all source data, direct links + MD5s
+│   ├── COMPLIANCE.md             # vendor-terms audit + per-dataset licensing
+│   ├── 数据许可合规调研.md        # dataset licensing survey (CN, full source hunt)
 │   ├── W5_reannotation_brief.md  # 8-axis × 88-factor re-annotation brief
 │   └── W5_SELFTEST_BLOCK.md      # backend-drift diagnosis (the story)
 ├── scripts/                      # main pipeline (categorized)
@@ -67,9 +69,10 @@ evaluation itself** as the experiment:
 ```bash
 # Python 3.14 required (uses stdlib compression.zstd); numpy/scipy needed.
 export ORBITCELL_KEYS="key1,key2"   # never commit real keys
-python download_data.py             # fetch all public source data (see docs/DATA_AVAILABILITY.md)
+python deputy_pipeline/download_data.py  # fetch all public source data (see docs/DATA_AVAILABILITY.md)
 ```
 
+`docs/results_master.csv` records each number with its original local product path; repo copies live under `results/` (paths prefixed `C:\` or `<local-runtime>` denote local-only originals).
 Key result files to start with: `docs/results_master.csv` (every number, with
 its product file), `results/cross_cohort_matrix_v4.json` (cross-cohort matrix,
 direction-corrected), `results/senolytic/` (the explained negative result),

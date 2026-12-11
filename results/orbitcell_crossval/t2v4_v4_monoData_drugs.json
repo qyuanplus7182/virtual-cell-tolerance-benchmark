@@ -1,0 +1,218 @@
+{
+ "candidate_space": "drugs",
+ "max_combo": 1,
+ "n_genes_aligned": 1324,
+ "n_candidates_evaluated": 392,
+ "candidates": [
+  {
+   "rank": 1,
+   "name": "Bestatin",
+   "type": "drug",
+   "score": -5.19354,
+   "viability": 0.51757
+  },
+  {
+   "rank": 2,
+   "name": "Entecavir (monohydrate)",
+   "type": "drug",
+   "score": -5.20309,
+   "viability": 0.53024
+  },
+  {
+   "rank": 3,
+   "name": "Tetracycline (hydrochloride)",
+   "type": "drug",
+   "score": -5.23712,
+   "viability": 0.52293
+  },
+  {
+   "rank": 4,
+   "name": "Dasatinib",
+   "type": "drug",
+   "score": -5.28744,
+   "viability": 0.5166
+  },
+  {
+   "rank": 5,
+   "name": "Tanespimycin",
+   "type": "drug",
+   "score": -5.30588,
+   "viability": 0.51708
+  },
+  {
+   "rank": 6,
+   "name": "Simotinib",
+   "type": "drug",
+   "score": -5.30963,
+   "viability": 0.50098
+  },
+  {
+   "rank": 7,
+   "name": "Cediranib",
+   "type": "drug",
+   "score": -5.3099,
+   "viability": 0.5166
+  },
+  {
+   "rank": 8,
+   "name": "Curcumin",
+   "type": "drug",
+   "score": -5.31146,
+   "viability": 0.5166
+  },
+  {
+   "rank": 9,
+   "name": "Carmofur",
+   "type": "drug",
+   "score": -5.31223,
+   "viability": 0.51708
+  },
+  {
+   "rank": 10,
+   "name": "Danusertib",
+   "type": "drug",
+   "score": -5.3285,
+   "viability": 0.51757
+  },
+  {
+   "rank": 11,
+   "name": "Sorafenib",
+   "type": "drug",
+   "score": -5.33145,
+   "viability": 0.51708
+  },
+  {
+   "rank": 12,
+   "name": "Verapamil",
+   "type": "drug",
+   "score": -5.33153,
+   "viability": 0.51367
+  },
+  {
+   "rank": 13,
+   "name": "Alvespimycin",
+   "type": "drug",
+   "score": -5.33284,
+   "viability": 0.51708
+  },
+  {
+   "rank": 14,
+   "name": "Pirarubicin",
+   "type": "drug",
+   "score": -5.3347,
+   "viability": 0.51708
+  },
+  {
+   "rank": 15,
+   "name": "SRT2104",
+   "type": "drug",
+   "score": -5.33804,
+   "viability": 0.51708
+  },
+  {
+   "rank": 16,
+   "name": "SRT3025",
+   "type": "drug",
+   "score": -5.34093,
+   "viability": 0.5166
+  },
+  {
+   "rank": 17,
+   "name": "SRT1720",
+   "type": "drug",
+   "score": -5.34629,
+   "viability": 0.5166
+  },
+  {
+   "rank": 18,
+   "name": "Dorzolamide (hydrochloride)",
+   "type": "drug",
+   "score": -5.36026,
+   "viability": 0.49707
+  },
+  {
+   "rank": 19,
+   "name": "Imiquimod (maleate)",
+   "type": "drug",
+   "score": -5.36375,
+   "viability": 0.51562
+  },
+  {
+   "rank": 20,
+   "name": "Apalutamide",
+   "type": "drug",
+   "score": -5.3797,
+   "viability": 0.50976
+  },
+  {
+   "rank": 21,
+   "name": "PCI-34051",
+   "type": "drug",
+   "score": -5.38163,
+   "viability": 0.5166
+  },
+  {
+   "rank": 22,
+   "name": "Berbamine",
+   "type": "drug",
+   "score": -5.38488,
+   "viability": 0.51464
+  },
+  {
+   "rank": 23,
+   "name": "Quinidine (15% dihydroquinidine)",
+   "type": "drug",
+   "score": -5.3897,
+   "viability": 0.51855
+  },
+  {
+   "rank": 24,
+   "name": "Docetaxel (Trihydrate)",
+   "type": "drug",
+   "score": -5.39906,
+   "viability": 0.46005
+  },
+  {
+   "rank": 25,
+   "name": "Sivelestat (sodium tetrahydrate)",
+   "type": "drug",
+   "score": -5.40251,
+   "viability": 0.53995
+  },
+  {
+   "rank": 26,
+   "name": "Regorafenib",
+   "type": "drug",
+   "score": -5.45037,
+   "viability": 0.53656
+  },
+  {
+   "rank": 27,
+   "name": "Fostamatinib (disodium hexahydrate)",
+   "type": "drug",
+   "score": -5.45353,
+   "viability": 0.54432
+  },
+  {
+   "rank": 28,
+   "name": "Givinostat",
+   "type": "drug",
+   "score": -5.45989,
+   "viability": 0.51708
+  },
+  {
+   "rank": 29,
+   "name": "Macitentan",
+   "type": "drug",
+   "score": -5.48684,
+   "viability": 0.52829
+  },
+  {
+   "rank": 30,
+   "name": "5-Fluorouracil",
+   "type": "drug",
+   "score": -5.4939,
+   "viability": 0.51806
+  }
+ ]
+}

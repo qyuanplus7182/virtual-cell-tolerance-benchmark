@@ -1,6 +1,6 @@
-# 数据与代码可用性（DATA AVAILABILITY · 草稿 v1）
+# 数据与代码可用性（DATA AVAILABILITY · v1）
 
-> 撰写：Hy（副 agent）· 2026-12-11 · 供主会话验收后入 GitHub 包
+> 撰写：Hy（执行代理）· 2026-12-11 · 供维护者验收后入 GitHub 包
 > 原则：**只链接原始来源，不转传数据**。所有直链 2026-12-11 用 HEAD 核验。
 > 下载器：`D:\zai workspace 1\research_work\download_data.py`（已登记 CHANGES）。
 
@@ -61,7 +61,7 @@ PY="C:/Users/<localuser>/AppData/Local/Programs/Python/Python314/python.exe"
 
 - 本研究全部脚本正本：`D:\zai workspace 1\research_work\`（含 `CHANGES.md` 登记簿）。
 - 归档层：`D:\zai workplace 1\research_scripts\`（41 脚本分类，README 含执行顺序）。
-- 主会话工作层（只读）：`C:\cellgemma_runtime\`（oc_wire_upload.py / oc_trajectory.py /
+- 维护者工作层（只读）：`<local-runtime>\`（oc_wire_upload.py / oc_trajectory.py /
   key 文件 / 产物 JSON 原档）。**key 明文不随包发布**。
 - 依赖：Python ≥3.14（numpy 2.5 / scipy 1.18 / `compression.zstd` 标准库）；
   h5py/anndata（E2 分解）；无 GPU。

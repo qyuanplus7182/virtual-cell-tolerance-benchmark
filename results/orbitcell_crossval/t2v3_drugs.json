@@ -1,0 +1,218 @@
+{
+ "candidate_space": "drugs",
+ "max_combo": 1,
+ "n_genes_aligned": 1324,
+ "n_candidates_evaluated": 392,
+ "candidates": [
+  {
+   "rank": 1,
+   "name": "Bestatin",
+   "type": "drug",
+   "score": -5.34122,
+   "viability": 0.51074
+  },
+  {
+   "rank": 2,
+   "name": "Simotinib",
+   "type": "drug",
+   "score": -5.40211,
+   "viability": 0.50098
+  },
+  {
+   "rank": 3,
+   "name": "Entecavir (monohydrate)",
+   "type": "drug",
+   "score": -5.47667,
+   "viability": 0.53024
+  },
+  {
+   "rank": 4,
+   "name": "Dimethyl fumarate",
+   "type": "drug",
+   "score": -5.53503,
+   "viability": 0.53656
+  },
+  {
+   "rank": 5,
+   "name": "Cilostazol",
+   "type": "drug",
+   "score": -5.54042,
+   "viability": 0.5
+  },
+  {
+   "rank": 6,
+   "name": "Tetracycline (hydrochloride)",
+   "type": "drug",
+   "score": -5.54878,
+   "viability": 0.52293
+  },
+  {
+   "rank": 7,
+   "name": "Hydroxyurea",
+   "type": "drug",
+   "score": -5.56028,
+   "viability": 0.50684
+  },
+  {
+   "rank": 8,
+   "name": "Dorzolamide (hydrochloride)",
+   "type": "drug",
+   "score": -5.56342,
+   "viability": 0.49707
+  },
+  {
+   "rank": 9,
+   "name": "Imiquimod (maleate)",
+   "type": "drug",
+   "score": -5.56451,
+   "viability": 0.51562
+  },
+  {
+   "rank": 10,
+   "name": "Regorafenib",
+   "type": "drug",
+   "score": -5.57849,
+   "viability": 0.5278
+  },
+  {
+   "rank": 11,
+   "name": "Ribociclib",
+   "type": "drug",
+   "score": -5.58011,
+   "viability": 0.53413
+  },
+  {
+   "rank": 12,
+   "name": "Benztropine (mesylate)",
+   "type": "drug",
+   "score": -5.58176,
+   "viability": 0.51074
+  },
+  {
+   "rank": 13,
+   "name": "Niclosamide (olamine)",
+   "type": "drug",
+   "score": -5.58518,
+   "viability": 0.53218
+  },
+  {
+   "rank": 14,
+   "name": "Plicamycin",
+   "type": "drug",
+   "score": -5.58958,
+   "viability": 0.56314
+  },
+  {
+   "rank": 15,
+   "name": "Berbamine",
+   "type": "drug",
+   "score": -5.59351,
+   "viability": 0.51464
+  },
+  {
+   "rank": 16,
+   "name": "Apalutamide",
+   "type": "drug",
+   "score": -5.59739,
+   "viability": 0.50976
+  },
+  {
+   "rank": 17,
+   "name": "Rucaparib (phosphate)",
+   "type": "drug",
+   "score": -5.6,
+   "viability": 0.47561
+  },
+  {
+   "rank": 18,
+   "name": "Verapamil",
+   "type": "drug",
+   "score": -5.61695,
+   "viability": 0.49414
+  },
+  {
+   "rank": 19,
+   "name": "Dasatinib",
+   "type": "drug",
+   "score": -5.62572,
+   "viability": 0.5166
+  },
+  {
+   "rank": 20,
+   "name": "Abiraterone acetate",
+   "type": "drug",
+   "score": -5.63255,
+   "viability": 0.52001
+  },
+  {
+   "rank": 21,
+   "name": "Fluvoxamine",
+   "type": "drug",
+   "score": -5.64043,
+   "viability": 0.54771
+  },
+  {
+   "rank": 22,
+   "name": "Curcumin",
+   "type": "drug",
+   "score": -5.64147,
+   "viability": 0.5166
+  },
+  {
+   "rank": 23,
+   "name": "Brimonidine",
+   "type": "drug",
+   "score": -5.64171,
+   "viability": 0.4834
+  },
+  {
+   "rank": 24,
+   "name": "Tanespimycin",
+   "type": "drug",
+   "score": -5.64189,
+   "viability": 0.51708
+  },
+  {
+   "rank": 25,
+   "name": "Roxadustat",
+   "type": "drug",
+   "score": -5.64226,
+   "viability": 0.48536
+  },
+  {
+   "rank": 26,
+   "name": "Pexidartinib (hydrochloride)",
+   "type": "drug",
+   "score": -5.64528,
+   "viability": 0.52245
+  },
+  {
+   "rank": 27,
+   "name": "Cediranib",
+   "type": "drug",
+   "score": -5.64925,
+   "viability": 0.5166
+  },
+  {
+   "rank": 28,
+   "name": "SRT2104",
+   "type": "drug",
+   "score": -5.65158,
+   "viability": 0.51708
+  },
+  {
+   "rank": 29,
+   "name": "Pirarubicin",
+   "type": "drug",
+   "score": -5.65453,
+   "viability": 0.51708
+  },
+  {
+   "rank": 30,
+   "name": "Sorafenib",
+   "type": "drug",
+   "score": -5.65726,
+   "viability": 0.51708
+  }
+ ]
+}

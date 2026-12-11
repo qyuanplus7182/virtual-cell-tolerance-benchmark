@@ -1,0 +1,218 @@
+{
+ "candidate_space": "drugs",
+ "max_combo": 1,
+ "n_genes_aligned": 1324,
+ "n_candidates_evaluated": 392,
+ "candidates": [
+  {
+   "rank": 1,
+   "name": "Altretamine",
+   "type": "drug",
+   "score": -5.4715,
+   "viability": 0.54238
+  },
+  {
+   "rank": 2,
+   "name": "Phenytoin (sodium)",
+   "type": "drug",
+   "score": -5.48483,
+   "viability": 0.49707
+  },
+  {
+   "rank": 3,
+   "name": "Dimethyl fumarate",
+   "type": "drug",
+   "score": -5.50936,
+   "viability": 0.53753
+  },
+  {
+   "rank": 4,
+   "name": "Tolmetin",
+   "type": "drug",
+   "score": -5.52837,
+   "viability": 0.53995
+  },
+  {
+   "rank": 5,
+   "name": "Glycyrrhizic acid",
+   "type": "drug",
+   "score": -5.53551,
+   "viability": 0.46393
+  },
+  {
+   "rank": 6,
+   "name": "Rimonabant (Hydrochloride)",
+   "type": "drug",
+   "score": -5.55303,
+   "viability": 0.55351
+  },
+  {
+   "rank": 7,
+   "name": "Sonidegib",
+   "type": "drug",
+   "score": -5.5741,
+   "viability": 0.50293
+  },
+  {
+   "rank": 8,
+   "name": "LY2090314",
+   "type": "drug",
+   "score": -5.58144,
+   "viability": 0.55736
+  },
+  {
+   "rank": 9,
+   "name": "Pexidartinib (hydrochloride)",
+   "type": "drug",
+   "score": -5.60168,
+   "viability": 0.52245
+  },
+  {
+   "rank": 10,
+   "name": "Drospirenone",
+   "type": "drug",
+   "score": -5.60441,
+   "viability": 0.54625
+  },
+  {
+   "rank": 11,
+   "name": "Ribociclib",
+   "type": "drug",
+   "score": -5.60926,
+   "viability": 0.53656
+  },
+  {
+   "rank": 12,
+   "name": "Simotinib",
+   "type": "drug",
+   "score": -5.61001,
+   "viability": 0.47658
+  },
+  {
+   "rank": 13,
+   "name": "Posaconazole",
+   "type": "drug",
+   "score": -5.61599,
+   "viability": 0.6023
+  },
+  {
+   "rank": 14,
+   "name": "Dabrafenib",
+   "type": "drug",
+   "score": -5.63276,
+   "viability": 0.57607
+  },
+  {
+   "rank": 15,
+   "name": "Rifaximin",
+   "type": "drug",
+   "score": -5.64259,
+   "viability": 0.55302
+  },
+  {
+   "rank": 16,
+   "name": "Eplerenone",
+   "type": "drug",
+   "score": -5.64301,
+   "viability": 0.54044
+  },
+  {
+   "rank": 17,
+   "name": "Tucatinib",
+   "type": "drug",
+   "score": -5.6454,
+   "viability": 0.54189
+  },
+  {
+   "rank": 18,
+   "name": "Cobimetinib",
+   "type": "drug",
+   "score": -5.64663,
+   "viability": 0.47268
+  },
+  {
+   "rank": 19,
+   "name": "Fluvoxamine",
+   "type": "drug",
+   "score": -5.66573,
+   "viability": 0.50488
+  },
+  {
+   "rank": 20,
+   "name": "Macitentan",
+   "type": "drug",
+   "score": -5.66786,
+   "viability": 0.53947
+  },
+  {
+   "rank": 21,
+   "name": "Monocrotaline",
+   "type": "drug",
+   "score": -5.66821,
+   "viability": 0.5448
+  },
+  {
+   "rank": 22,
+   "name": "Clofarabine",
+   "type": "drug",
+   "score": -5.68,
+   "viability": 0.53558
+  },
+  {
+   "rank": 23,
+   "name": "Auranofin",
+   "type": "drug",
+   "score": -5.68095,
+   "viability": 0.46782
+  },
+  {
+   "rank": 24,
+   "name": "Diphenhydramine",
+   "type": "drug",
+   "score": -5.68251,
+   "viability": 0.52439
+  },
+  {
+   "rank": 25,
+   "name": "Cytarabine (hydrochloride)",
+   "type": "drug",
+   "score": -5.68564,
+   "viability": 0.53947
+  },
+  {
+   "rank": 26,
+   "name": "Bisoprolol (hemifumarate)",
+   "type": "drug",
+   "score": -5.68572,
+   "viability": 0.46782
+  },
+  {
+   "rank": 27,
+   "name": "Nevirapine",
+   "type": "drug",
+   "score": -5.68675,
+   "viability": 0.5278
+  },
+  {
+   "rank": 28,
+   "name": "Erlotinib",
+   "type": "drug",
+   "score": -5.68676,
+   "viability": 0.53267
+  },
+  {
+   "rank": 29,
+   "name": "Lucanthone",
+   "type": "drug",
+   "score": -5.69232,
+   "viability": 0.47853
+  },
+  {
+   "rank": 30,
+   "name": "Pentagastrin",
+   "type": "drug",
+   "score": -5.69395,
+   "viability": 0.52293
+  }
+ ]
+}

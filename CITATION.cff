@@ -3,7 +3,7 @@ message: "If you use this software or analysis in your work, please cite it as b
 authors:
   - alias: qyuan
     website: "https://github.com/qyuanplus7182"
-    note: "Sole human author; see README 'Model usage & acknowledgements' for the AI-tool disclosure."
+    note: "Sole human author; see README 'Declaration of generative AI and AI-assisted technologies' for the AI-tool disclosure."
 title: "Virtual-Cell Benchmarking & Transplant-Tolerance Intervention Screening"
 keywords:
   - virtual cell model
