@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """
 oc_wire_upload.py — OrbitCell 自定义基线(wire)上传模块 · 主会话实现(2026-12-10深夜)
 ================================================================================
@@ -54,7 +60,7 @@ from compression import zstd  # Py3.14 标准库
 
 BASE = "https://api.orbitcell.cn"
 KEY_FILE = r"orbitcell_keys.txt"
-VOCAB_FILE = r"C:\cellgemma_runtime\orbitcell_crossval\vocab_mrna.json"
+VOCAB_FILE = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval/vocab_mrna.json")
 MAGIC = "OCWIRE1"
 MIME = "application/octet-stream"
 UA = "oc-wire-upload/1.0 (research)"

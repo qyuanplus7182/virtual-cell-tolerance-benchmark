@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """判别实验: OrbitCell IFNG 单药(pbmc预设) — 看它单药下抬不抬ISG。"""
 import json
 import os
@@ -9,7 +15,7 @@ import urllib.request
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
-OUT = r"C:\cellgemma_runtime\orbitcell_crossval"
+OUT = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 payload = {
     "actions": [{"type": "cytokine", "name": "IFN-gamma"}],

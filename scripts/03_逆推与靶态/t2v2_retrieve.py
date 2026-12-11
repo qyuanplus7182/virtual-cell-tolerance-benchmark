@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """T2-v2 retrieval: 靶v4(单核分辨·数据驱动239基因) → OrbitCell逆推。
 对照: 同时跑参考靶v2(清扫内型复合靶)看两靶的推荐是否一致。
 """
@@ -10,7 +17,7 @@ import urllib.request
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 T4 = json.load(open(rf"{OCX}\t2v4_target.json", encoding="utf-8"))
 T2REF = {"F13A1": 2.0, "CD163": 1.5, "MERTK": 1.5, "MARCO": 1.5,

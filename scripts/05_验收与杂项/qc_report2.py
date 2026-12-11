@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """报告质检: 页数/文本抽样/关键数字在位。"""
-import sys
+import os
 
-sys.path.insert(0, (r"C:\Users\<localuser>\.zcode\cli\plugins\cache\zcode-plugins-official"
-                    r"\pdf\0.2.11\skills\pdf\scripts"))
 from pypdf import PdfReader
 
-P = r"D:\zai workplace 1\虚拟细胞耐受筛选研究报告.pdf"
+# QC target: override via VCTB_REPORT_PDF or edit this default.
+P = os.environ.get("VCTB_REPORT_PDF",
+                   os.path.join("reports", "虚拟细胞耐受筛选研究报告_v2.pdf"))
 r = PdfReader(P)
 n = len(r.pages)
 print("pages:", n)

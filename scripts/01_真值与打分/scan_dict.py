@@ -1,9 +1,16 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """枚举字典里的 cytokine / celltype / contrast 取值, 定位 IFN-gamma 与 IL-10。"""
 import csv
 import collections
 
-P = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
+P = os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv")
 cyto = collections.Counter()
 ctype = collections.Counter()
 contrast = collections.Counter()

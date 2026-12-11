@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """科普解释版 PDF 生成(中文+英文): 高中+大学基础生物知识讲清楚本研究。"""
 import os
 
@@ -13,18 +19,31 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (KeepTogether, Paragraph, SimpleDocTemplate,
                                 Spacer, Table, TableStyle)
 
-SKILL_SCRIPTS = (r"C:\Users\<localuser>\.zcode\cli\plugins\cache\zcode-plugins-official"
-                 r"\pdf\0.2.11\skills\pdf\scripts")
 import sys
-sys.path.insert(0, SKILL_SCRIPTS)
-from pdf import install_font_fallback
 
-pdfmetrics.registerFont(TTFont("SimHei", r"C:\Windows\Fonts\simhei.ttf"))
-pdfmetrics.registerFont(TTFont("Times New Roman", r"C:\Windows\Fonts\times.ttf"))
+# Font-fallback helper lives only in the authoring environment; skip if absent.
+try:
+    from pdf import install_font_fallback  # noqa: F401
+    _INSTALL_FONT_FALLBACK = install_font_fallback
+except ImportError:
+    _INSTALL_FONT_FALLBACK = None
+
+# Fonts resolve from VCTB_FONTS_DIR (default: %WINDIR%\Fonts on Windows).
+FONTS_DIR = os.environ.get(
+    "VCTB_FONTS_DIR",
+    os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts"))
+for _name, _fname in (("SimHei", "simhei.ttf"),
+                      ("Times New Roman", "times.ttf")):
+    _fpath = os.path.join(FONTS_DIR, _fname)
+    if os.path.exists(_fpath):
+        pdfmetrics.registerFont(TTFont(_name, _fpath))
+    else:
+        print(f"[font-missing] {_fpath} — set VCTB_FONTS_DIR so text renders.")
 registerFontFamily("SimHei", normal="SimHei", bold="SimHei")
 registerFontFamily("Times New Roman", normal="Times New Roman",
                    bold="Times New Roman")
-install_font_fallback()
+if _INSTALL_FONT_FALLBACK:
+    _INSTALL_FONT_FALLBACK()
 
 STRIPE = colors.HexColor("#f0f4f1")
 HEADER_FILL = colors.HexColor("#2c5f4f")
@@ -236,7 +255,7 @@ def build_cn():
         "配套文件：正式研究报告（中）、方法学文档（METHODS.md）、结果总表"
         "（results_master.csv）。研究日期 2026-12-10/11。", bodyc))
 
-    OUT = r"D:\zai workplace 1\虚拟细胞研究科普版_中文.pdf"
+    OUT = os.path.join(LOCAL_WORKPLACE, "虚拟细胞研究科普版_中文.pdf")
     doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=MARGIN,
                             rightMargin=MARGIN, topMargin=2 * cm,
                             bottomMargin=2 * cm,
@@ -407,7 +426,7 @@ def build_en():
         "predictions. Companion files: full research report (Chinese), "
         "METHODS.md, results_master.csv. December 10\u201311, 2026.", bodye))
 
-    OUT = r"D:\zai workplace 1\Virtual_Cell_Project_Explained_EN.pdf"
+    OUT = os.path.join(LOCAL_WORKPLACE, "Virtual_Cell_Project_Explained_EN.pdf")
     doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=MARGIN,
                             rightMargin=MARGIN, topMargin=2 * cm,
                             bottomMargin=2 * cm,

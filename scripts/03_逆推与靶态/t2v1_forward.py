@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """T2-v1 forward检验(修正对齐): 各条件模型预测delta vs 真实耐受方向Tol−SoC。"""
 import gzip
 import json
@@ -6,8 +14,8 @@ import json
 import numpy as np
 from scipy import io, stats
 
-DL = r"D:\zai workplace 1\downloads\GSE217762"
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+DL = os.path.join(LOCAL_WORKPLACE, "downloads/GSE217762")
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 GSM = {"HC": "GSM6725862", "SoC": "GSM6725863", "Tol": "GSM6725864"}
 
 def pb(tag):

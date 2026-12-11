@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """T2-v3 盲测管线:
 A. GSE224445(Bae2023, 4TOT/4STA/4BPAR, BD免疫面板399基因)供者级伪bulk
    → TOT−BPAR / TOT−STA 盲测方向
@@ -16,9 +24,9 @@ import urllib.request
 import numpy as np
 from scipy import stats
 
-DL = r"D:\zai workplace 1\downloads\GSE224445"
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
-DICT = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
+DL = os.path.join(LOCAL_WORKPLACE, "downloads/GSE224445")
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+DICT = os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv")
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
@@ -34,7 +42,7 @@ DONOR_MAP = {(0, "SampleTag05_hs"): "BPAR1", (0, "SampleTag06_hs"): "BPAR2",
              (3, "SampleTag09_hs"): "TOT4"}
 
 # BD面板fasta: >符号|登录号|... → 登录号→符号映射
-FA = r"D:\zai workplace 1\downloads\GSE224445_BD_panel.fasta.gz"
+FA = os.path.join(LOCAL_WORKPLACE, "downloads/GSE224445_BD_panel.fasta.gz")
 ACC2SYM = {}
 with gzip.open(FA, "rt", encoding="utf-8", errors="replace") as f:
     for ln in f:
@@ -119,7 +127,7 @@ print("  TOT−BPAR DN12: " + ", ".join(
 # ---- B. 跨队列复现(内联重建GSE217762靶) ----
 print("\n== B. 跨队列复现(GSE217762靶 vs GSE224445盲测方向) ==")
 from scipy import io as scio
-DL2 = r"D:\zai workplace 1\downloads\GSE217762"
+DL2 = os.path.join(LOCAL_WORKPLACE, "downloads/GSE217762")
 GSM2 = {"HC": "GSM6725862", "SoC": "GSM6725863", "Tol": "GSM6725864"}
 
 

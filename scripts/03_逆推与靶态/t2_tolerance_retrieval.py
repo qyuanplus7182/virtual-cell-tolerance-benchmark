@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """T2: 移植耐受干预排序 (v0)。
 靶态 = B细胞操作耐受(Brouard BOT: TCL1A/MS4A1/CD79B/FCRLA↑)
       + Treg臂(LGALS1/IL2RA/CTLA4/FOXP3↑, Azim2023 LGALS1=1.54)
@@ -15,7 +22,7 @@ import urllib.request
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
-OC = r"C:\cellgemma_runtime\orbitcell_crossval"
+OC = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 # ---- 0. 面板成员检查 ----
 panel = set()
@@ -70,7 +77,7 @@ for space, depth in [("cytokines", 91), ("drugs", 392)]:
     print(f"  {dt:.1f}s")
     for row in res.get("candidates", [])[:15]:
         print(f"  #{row['rank']:2d} {row['name']:24s} score={row['score']:.4f}")
-    path = rf"C:\cellgemma_runtime\t2_{space}.json"
+    path = os.path.join(LOCAL_RUNTIME, f"t2_{space}.json")
     json.dump(res, open(path, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     print("  saved:", path)
@@ -115,7 +122,7 @@ try:
         for row in res.get("candidates", [])[:15]:
             print(f"  #{row['rank']:2d} {row['name']:24s} "
                   f"score={row['score']:.4f}")
-        json.dump(res, open(r"C:\cellgemma_runtime\t2_crispri.json",
+        json.dump(res, open(os.path.join(LOCAL_RUNTIME, "t2_crispri.json"),
                             "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
         print("  saved: t2_crispri.json")

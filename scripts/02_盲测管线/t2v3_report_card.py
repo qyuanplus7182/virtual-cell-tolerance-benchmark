@@ -1,11 +1,18 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """T2-v3 成绩单: 逆推引擎排名(基于GSE217762靶) vs 盲筛相关性排名(基于
 GSE224445)的一致性 —— 逆推引擎好不好用,用没见过的队列判卷。"""
 import json
 
 from scipy import stats
 
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 ret = json.load(open(rf"{OCX}\t2v3_cytokines.json", encoding="utf-8"))
 ret_rank = {c["name"]: c["rank"] for c in ret.get("candidates", [])}

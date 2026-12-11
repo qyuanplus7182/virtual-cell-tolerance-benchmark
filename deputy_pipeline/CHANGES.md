@@ -4,7 +4,7 @@
 - 副agent拥有与主会话同级的**脚本写权限**
 - 所有**新建或修改**的脚本一律放在本目录(research_work\), 并在下方登记:
   日期 | 文件 | 新建/修改 | 改了什么 | 为什么
-- C:\cellgemma_runtime\ 工作层与 D:\research_scripts\ 归档层为**主会话
+- <local-runtime>\ 工作层与 <local-archive>\ 归档层为**主会话
   管辖**, 副agent只读不写(需要改动时: 复制到本目录改, 并登记)
 - 主会话可随时读取本目录审查; 未登记的变更视为未授权
 
@@ -30,3 +30,4 @@
 | 2026-12-11 | drift_step0.py | 新建 | 步0漂移定量:今日后端重预测IL-10/TGFB1(参数逐字对齐存档),IL-10走t1_scorecard管线vs Parse真值(旧+0.494),TGFB1走t2v3盲筛管线vs GSE224445 TOT-BPAR(旧0.087),与存档full重算+旧值对拍;输出results\drift_table.json | 裁决包W5方向A+C步0:检验headline因子跨后端是否稳,决定是否给T1加as-of backend-1210限定;2发API;只算不判 |
 | 2026-12-11 | build_reannotation.py | 新建 | W5因子×轴重标注:读factor_vectors今日新后端向量,复刻v4映射(GPL8798 SOFT/GPL570 annot/GSE217762)构8轴真值向量(方向修正),算Spearman矩阵(8轴×88因子各带n)→reannotation_87factors.csv+reannotation_axes.json;6存档因子旧vs新corr+向量top movers补入drift_table.json;标backend-20261211 | 裁决包W5方向A:后端漂移后用今日新向量建矩阵;无API;只算不判,榜首洗牌判定归主会话 |
 | 2026-12-11 | collect_combo_vectors.py | 新建 | W5收官最后3发:组合因子TGFB1_IL10/TGFB1_IFNG/IFNG_IL10今日后端重预测(双cytokine action参数逐字照存档),向量落factor_vectors\,旧corr从存档full同管线重算补入drift_table三行(组合不在单因子盲筛表) | 裁决包W5收官:补齐6存档因子漂移表最后3行;研究侧最后3发API;只算不判 |
+| 2026-12-12 | 全仓(主会话直改) | 修改 | 外部评审修复包: ①新增requirements.txt(7依赖)+中英README快速上手改引; ②docs/results_master.csv产物路径列改仓库相对路径+新增original_local_path provenance列; ③46个脚本的工作站绝对路径全部参数化为os.path.join(VCTB_LOCAL_*环境变量)模式, gen_report三件套对pdf-skill字体兜底的断import改为可选降级, qc_report2改读reports/, results/parse_truth/scorecard.json补齐; ④中英README'这是什么'节加OrbitCell训练数据in-sample风险前置声明; ⑤新增docs/SENOLYTIC_LESSONS.md(3条可迁移评估设计原则, 双语) | 外部AI评审4条建议全部核实采纳+自主发现2条(scorecard.json缺档/gen_report断import); 全仓59脚本编译校验0败; 盘符残留扫描=0 |

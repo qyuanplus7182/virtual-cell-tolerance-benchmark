@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """T2-v2: 重构靶态(真值+Tamura背书的髓系清扫耐受程序)后重新反推。
 靶向量v2 = 髓系清扫耐受(EDNRB/F13A1/CD163/MERTK/MARCO/HMOX1/IL1R2↑,
            CLEC12A↓) + B调节幸存臂(MS4A1/BANK1/IL2RA/FOXP3↑)
@@ -13,7 +20,7 @@ import urllib.request
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
-OC = r"C:\cellgemma_runtime\orbitcell_crossval"
+OC = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 panel = {e["symbol"] for e in json.load(
     open(OC + r"\IFNG_full.json", encoding="utf-8"))["top_upregulated"]}
@@ -81,7 +88,7 @@ for space, depth in [("cytokines", 91), ("drugs", 392)]:
             print(f"     {w:18s} -> #{rank_map[hit[0]]} {hit[0]}")
         else:
             print(f"     {w:18s} -> 未进top{len(cands)}")
-    json.dump(res, open(rf"C:\cellgemma_runtime\t2v2_{space}.json",
+    json.dump(res, open(os.path.join(LOCAL_RUNTIME, f"t2v2_{space}.json"),
                         "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # crispri 同步 (depth<128)
@@ -97,6 +104,6 @@ if res:
               "PRKCD", "BTK", "CD40"]:
         hit = [n for n in rank_map if n.upper() == w.upper()]
         print(f"     {w:8s} -> {'#'+str(rank_map[hit[0]]) if hit else '未进top'}")
-    json.dump(res, open(r"C:\cellgemma_runtime\t2v2_crispri.json", "w",
+    json.dump(res, open(os.path.join(LOCAL_RUNTIME, "t2v2_crispri.json"), "w",
                         encoding="utf-8"), ensure_ascii=False, indent=1)
 print("\nT2-v2 完成")

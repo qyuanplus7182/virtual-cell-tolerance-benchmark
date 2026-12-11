@@ -1,9 +1,16 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_WORKSPACE = os.environ.get("VCTB_LOCAL_WORKSPACE", "./local_workspace")
+
 """IL-27时序臂计分v2: 耐受臂改用本项目三方收敛的髓系清扫程序(面板覆盖好)。
 只读归档JSON, 轻计算。输出各时点臂均值+臂差+翻转结构。"""
 import io, json, statistics
 
-R = r"D:\zai workspace 1\research_work\results\il27_trajectory"
+R = os.path.join(LOCAL_WORKSPACE, "research_work/results/il27_trajectory")
 STAT1_ARM = ["CXCL9", "CXCL10", "CXCL11", "GBP1", "IFIT3", "CD74", "HLA-DRA"]
 TOL_ARM_V2 = ["F13A1", "CD163", "MERTK", "MARCO", "EDNRB", "HMOX1",
               "IL1R2", "CR1", "AOAH", "CD5L", "MRC1"]

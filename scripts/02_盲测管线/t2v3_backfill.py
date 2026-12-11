@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """后台慢速批跑: 补齐盲筛剩余全部细胞因子(60s间隔, 429退避120s),
 每成功一个立即写盘, 跑完输出最终排名。"""
 import csv
@@ -10,8 +17,8 @@ import urllib.request
 import numpy as np
 from scipy import stats
 
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
-LOG = r"C:\cellgemma_runtime\t2v3_backfill_log.txt"
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+LOG = os.path.join(LOCAL_RUNTIME, "t2v3_backfill_log.txt")
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
@@ -22,7 +29,7 @@ ts = truth["tot_sta_full"]
 screen = json.load(open(rf"{OCX}\t2v3_blindscreen.json", encoding="utf-8"))
 
 cytos = set()
-with open(r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv",
+with open(os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv"),
           encoding="utf-8", errors="replace") as f:
     for row in csv.DictReader(f):
         cytos.add(row["cytokine"])

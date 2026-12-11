@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """测试 OrbitCell top_k=1324 全面板: 若接受则拿到完整基因级delta向量。"""
 import json
 import time
@@ -35,7 +42,7 @@ for name, actions in JOBS:
             res = json.loads(r.read().decode("utf-8", "replace"))
         n_up = len(res.get("top_upregulated", []))
         n_dn = len(res.get("top_downregulated", []))
-        path = rf"C:\cellgemma_runtime\orbitcell_crossval\{name}.json"
+        path = os.path.join(LOCAL_RUNTIME, f"orbitcell_crossval/{name}.json")
         json.dump(res, open(path, "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
         print(f"{name}: HTTP {r.status} {time.time()-t0:.1f}s  "

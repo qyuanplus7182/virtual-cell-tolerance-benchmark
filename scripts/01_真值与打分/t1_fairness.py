@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """公平性补丁: CellGemma 只在它自己列出的DEG基因上对真值打分。
 CG输出=排名列表(无数值), 指标:
   ①方向命中率: CG列出的up基因中, 真值也up / 真值down / 真值无信号(幽灵)的比例
@@ -11,8 +19,8 @@ import json
 
 import numpy as np
 
-DICT = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
-CG_DIR = r"D:\zai workplace 1\cellgemma\results"
+DICT = os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv")
+CG_DIR = os.path.join(LOCAL_WORKPLACE, "cellgemma/results")
 CGJ = {"IFNG": "20261208_180447_parse.json",
        "IL10": "20261208_181904_parse.json"}
 
@@ -86,7 +94,7 @@ for cond, fn in CGJ.items():
     CG[cond] = {g: float(v) for g, v in zip(z["genes"], z["predicted_lfc"])}
 OC = {}
 for cond, fn in [("IFNG", "IFNG_full.json"), ("IL10", "IL10_full.json")]:
-    d = json.load(open(r"C:\cellgemma_runtime\orbitcell_crossval\\" + fn,
+    d = json.load(open(os.path.join(LOCAL_RUNTIME, "orbitcell_crossval/") + fn,
                        encoding="utf-8"))
     OC[cond] = {e["symbol"]: float(e["delta_mean"])
                 for e in d["top_upregulated"]}

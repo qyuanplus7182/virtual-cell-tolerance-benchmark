@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """T2-v3 补跑v2: 读C盘副本, 全346基因真值, 核心缺失项30s慢速。"""
 import csv
 import gzip
@@ -10,8 +18,8 @@ import urllib.request
 import numpy as np
 from scipy import stats
 
-DL = r"C:\cellgemma_runtime\gse224445_copy"
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+DL = os.path.join(LOCAL_RUNTIME, "gse224445_copy")
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
@@ -23,7 +31,7 @@ DONOR_MAP = {(0, "SampleTag05_hs"): "BPAR1", (0, "SampleTag06_hs"): "BPAR2",
              (2, "SampleTag05_hs"): "BPAR3", (2, "SampleTag06_hs"): "BPAR4",
              (2, "SampleTag07_hs"): "STA3", (2, "SampleTag08_hs"): "STA4",
              (3, "SampleTag09_hs"): "TOT4"}
-FA = r"D:\zai workplace 1\downloads\GSE224445_BD_panel.fasta.gz"
+FA = os.path.join(LOCAL_WORKPLACE, "downloads/GSE224445_BD_panel.fasta.gz")
 ACC2SYM = {}
 with gzip.open(FA, "rt", encoding="utf-8", errors="replace") as f:
     for ln in f:
@@ -83,7 +91,7 @@ print(f"真值重建: {len(tot_bpar_full)} 基因(全部)")
 
 screen = json.load(open(rf"{OCX}\t2v3_blindscreen.json", encoding="utf-8"))
 cytos = set()
-with open(r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv",
+with open(os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv"),
           encoding="utf-8", errors="replace") as f:
     for row in csv.DictReader(f):
         cytos.add(row["cytokine"])

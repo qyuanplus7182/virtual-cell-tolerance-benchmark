@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKSPACE = os.environ.get("VCTB_LOCAL_WORKSPACE", "./local_workspace")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 r"""
 build_reannotation.py — W5 因子×轴重标注矩阵 + 漂移表(2026-12-11)
 ==================================================================
@@ -19,12 +27,12 @@ import numpy as np
 from scipy import io as scio
 from scipy.stats import spearmanr
 
-SOFT = r"D:\zai workplace 1\downloads\GPL8798_family.soft.gz"
-ANNOT570 = r"D:\zai workplace 1\downloads\GPL570.annot.gz"  # 今日下载
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
-DL217 = r"D:\zai workplace 1\downloads\GSE217762"
-FV = r"D:\zai workspace 1\research_work\results\factor_vectors"
-OUT = r"D:\zai workspace 1\research_work\results"
+SOFT = os.path.join(LOCAL_WORKPLACE, "downloads/GPL8798_family.soft.gz")
+ANNOT570 = os.path.join(LOCAL_WORKPLACE, "downloads/GPL570.annot.gz")  # 今日下载
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+DL217 = os.path.join(LOCAL_WORKPLACE, "downloads/GSE217762")
+FV = os.path.join(LOCAL_WORKSPACE, "research_work/results/factor_vectors")
+OUT = os.path.join(LOCAL_WORKSPACE, "research_work/results")
 
 
 def parse_symbol_table(path, keyset):

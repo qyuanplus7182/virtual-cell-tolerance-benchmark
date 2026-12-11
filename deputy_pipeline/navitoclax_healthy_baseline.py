@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 r"""
 navitoclax_healthy_baseline.py — W4b 健康基线 navitoclax 方向对照(2026-12-11)
 ============================================================================
@@ -22,7 +28,7 @@ import tarfile
 import numpy as np
 from scipy import io as scio
 
-spec = importlib.util.spec_from_file_location("ocw", r"C:\cellgemma_runtime\oc_wire_upload.py")
+spec = importlib.util.spec_from_file_location("ocw", os.path.join(LOCAL_RUNTIME, "oc_wire_upload.py"))
 ocw = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ocw)
 

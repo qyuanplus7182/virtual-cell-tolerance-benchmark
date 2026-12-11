@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """T2-v3 盲筛补跑: 429限流的46个细胞因子, 5秒间隔慢速+退火重试。"""
 import csv
 import json
@@ -9,8 +16,8 @@ import urllib.request
 import numpy as np
 from scipy import stats
 
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
-DICT = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+DICT = os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv")
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()

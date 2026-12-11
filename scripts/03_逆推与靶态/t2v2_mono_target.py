@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """T2-v2: 细胞类型分辨靶态。
 1. GSE217762 三样本各自圈单核细胞(CD14&LYZ&S100A8高, CD3D/MS4A1/CD79A/NKG7低)
 2. 伪bulk → Tol_mono − SoC_mono = 单核细胞内的真实耐受方向
@@ -11,8 +19,8 @@ import json
 import numpy as np
 from scipy import io
 
-DL = r"D:\zai workplace 1\downloads\GSE217762"
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+DL = os.path.join(LOCAL_WORKPLACE, "downloads/GSE217762")
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 GSM = {"HC": "GSM6725862", "SoC": "GSM6725863", "Tol": "GSM6725864"}
 
 

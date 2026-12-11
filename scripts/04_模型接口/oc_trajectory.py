@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 r"""
 oc_trajectory.py — OrbitCell trajectory/forecast 时序驱动 · 主会话实现(2026-12-11)
 ================================================================================
@@ -25,7 +32,7 @@ import sys
 import urllib.error
 import urllib.request
 
-sys.path.insert(0, r"C:\cellgemma_runtime")
+sys.path.insert(0, LOCAL_RUNTIME)
 from compression import zstd  # noqa: F401  (decode_matrix_wire 内部用)
 import oc_wire_upload as ow
 

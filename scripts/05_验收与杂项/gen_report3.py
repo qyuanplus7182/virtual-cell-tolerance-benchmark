@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """虚拟细胞模型交叉评测与移植耐受筛选研究报告 v2 — 2026-12-10/11 两日全量更新。"""
 import os
 import sys
@@ -14,17 +20,31 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (KeepTogether, Paragraph, SimpleDocTemplate,
                                 Spacer, Table, TableStyle)
 
-SKILL_SCRIPTS = (r"C:\Users\<localuser>\.zcode\cli\plugins\cache\zcode-plugins-official"
-                 r"\pdf\0.2.11\skills\pdf\scripts")
-sys.path.insert(0, SKILL_SCRIPTS)
-from pdf import install_font_fallback
+import sys
 
-pdfmetrics.registerFont(TTFont("SimHei", r"C:\Windows\Fonts\simhei.ttf"))
-pdfmetrics.registerFont(TTFont("Times New Roman", r"C:\Windows\Fonts\times.ttf"))
+# Font-fallback helper lives only in the authoring environment; skip if absent.
+try:
+    from pdf import install_font_fallback  # noqa: F401
+    _INSTALL_FONT_FALLBACK = install_font_fallback
+except ImportError:
+    _INSTALL_FONT_FALLBACK = None
+
+# Fonts resolve from VCTB_FONTS_DIR (default: %WINDIR%\Fonts on Windows).
+FONTS_DIR = os.environ.get(
+    "VCTB_FONTS_DIR",
+    os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts"))
+for _name, _fname in (("SimHei", "simhei.ttf"),
+                      ("Times New Roman", "times.ttf")):
+    _fpath = os.path.join(FONTS_DIR, _fname)
+    if os.path.exists(_fpath):
+        pdfmetrics.registerFont(TTFont(_name, _fpath))
+    else:
+        print(f"[font-missing] {_fpath} — set VCTB_FONTS_DIR so text renders.")
 registerFontFamily("SimHei", normal="SimHei", bold="SimHei")
 registerFontFamily("Times New Roman", normal="Times New Roman",
                    bold="Times New Roman")
-install_font_fallback()
+if _INSTALL_FONT_FALLBACK:
+    _INSTALL_FONT_FALLBACK()
 
 PAGE_BG = colors.HexColor("#f6f7f7")
 TABLE_STRIPE = colors.HexColor("#f0f1f1")
@@ -435,7 +455,7 @@ story.append(Paragraph(
     "全部数据为公开数据集 · 纯研究用途，不可临床 · 配套文件：METHODS.md、"
     "results_master.csv、科普版（中/英）", cap))
 
-OUT = r"D:\zai workplace 1\虚拟细胞耐受筛选研究报告_v2.pdf"
+OUT = os.path.join(LOCAL_WORKPLACE, "虚拟细胞耐受筛选研究报告_v2.pdf")
 doc = SimpleDocTemplate(
     OUT, pagesize=A4, leftMargin=MARGIN, rightMargin=MARGIN,
     topMargin=2.0 * cm, bottomMargin=2.0 * cm,

@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKSPACE = os.environ.get("VCTB_LOCAL_WORKSPACE", "./local_workspace")
+
 r"""
 collect_combo_vectors.py — 研究侧最后3发: 组合因子今日后端重跑(2026-12-11)
 ==========================================================================
@@ -19,9 +26,9 @@ from scipy.stats import spearmanr
 
 BASE = "https://api.orbitcell.cn"
 KEY_FILE = r"orbitcell_keys.txt"
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
-FV = r"D:\zai workspace 1\research_work\results\factor_vectors"
-DRIFT = r"D:\zai workspace 1\research_work\results\drift_table.json"
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+FV = os.path.join(LOCAL_WORKSPACE, "research_work/results/factor_vectors")
+DRIFT = os.path.join(LOCAL_WORKSPACE, "research_work/results/drift_table.json")
 keys = [ln.strip() for ln in io.open(KEY_FILE, encoding="utf-8") if ln.strip()][1:]
 
 COMBOS = {

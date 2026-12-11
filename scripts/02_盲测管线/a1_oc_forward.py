@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """A1(OC版): TGFB1参与的组合 forward 验证 + 非加性(交互)分析。
 条件: TGFB1单药 / TGFB1+IL10 / TGFB1+IFNG(新跑3条, 各~2秒)
 已有: IL10_full / IFNG_full。
@@ -13,7 +20,7 @@ import urllib.request
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
-OC = r"C:\cellgemma_runtime\orbitcell_crossval"
+OC = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 NEW = [("TGFB1", [{"type": "cytokine", "name": "TGF-beta1"}]),
        ("TGFB1_IL10", [{"type": "cytokine", "name": "TGF-beta1"},

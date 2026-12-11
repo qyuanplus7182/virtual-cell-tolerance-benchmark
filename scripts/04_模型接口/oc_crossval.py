@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """OrbitCell 交叉验证: 在 pbmc 预设上重跑 CellGemma 最后两个实验。
 ① IL10 单药(耐受样) ② IFN-gamma+IL-10 组合(攻击+耐受同给)
 预设模式零上传, return_full_panel=false 拿轻量 JSON(top上下调榜)。
@@ -12,7 +18,7 @@ import urllib.request
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
-OUT = r"C:\cellgemma_runtime\orbitcell_crossval"
+OUT = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 os.makedirs(OUT, exist_ok=True)
 
 TOPK = 50

@@ -1,9 +1,16 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """检查 Tamura Nectin-2+ 单核细胞签名基因在 OrbitCell 面板中的成员资格。"""
 import gzip
 import json
 
-raw = open(r"C:\cellgemma_runtime\orbitcell_crossval\vocab_mrna.json", "rb").read()
+raw = open(os.path.join(LOCAL_RUNTIME, "orbitcell_crossval/vocab_mrna.json"), "rb").read()
 if raw[:4] == b"\x28\xb5\x2f\xfd":
     from compression import zstd
     raw = zstd.decompress(raw)

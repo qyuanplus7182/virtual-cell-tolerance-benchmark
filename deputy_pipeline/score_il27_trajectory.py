@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_WORKSPACE = os.environ.get("VCTB_LOCAL_WORKSPACE", "./local_workspace")
+
 r"""
 score_il27_trajectory.py — IL-27 时序窗计分(2026-12-11) · 只算不判
 ================================================================
@@ -23,7 +29,7 @@ import os
 
 from scipy.stats import spearmanr
 
-RES = r"D:\zai workspace 1\research_work\results\il27_trajectory"
+RES = os.path.join(LOCAL_WORKSPACE, "research_work/results/il27_trajectory")
 OUT = os.path.join(RES, "score_il27.json")
 
 STAT1_ARM = ["CXCL9", "CXCL10", "CXCL11", "GBP1", "GBP5", "IRF1",

@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """三key急速轮换补筛: 4s间隔round-robin, 429即换key, 全429才退60s。"""
 import csv
 import json
@@ -9,7 +16,7 @@ import urllib.request
 import numpy as np
 from scipy import stats
 
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 BASE = "https://api.orbitcell.cn"
 KEYS = [k.strip() for k in open(
     r"orbitcell_keys.txt",
@@ -20,7 +27,7 @@ tb = truth["tot_bpar_full"]
 ts = truth["tot_sta_full"]
 screen = json.load(open(rf"{OCX}\t2v3_blindscreen.json", encoding="utf-8"))
 cytos = set()
-with open(r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv",
+with open(os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv"),
           encoding="utf-8", errors="replace") as f:
     for row in csv.DictReader(f):
         cytos.add(row["cytokine"])

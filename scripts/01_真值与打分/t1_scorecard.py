@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """T1 计分卡: Parse 90细胞因子字典真值 vs CellGemma vs OrbitCell。
 参照物:
   A. 字典单药真值(IFN-gamma / IL-10, 24h, 24细胞类型 log_fc) — 整体+关键细胞类型
@@ -11,10 +19,10 @@ import collections
 import numpy as np
 from scipy import stats
 
-DICT = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
-CG_DIR = r"D:\zai workplace 1\cellgemma\results"
-OC_DIR = r"C:\cellgemma_runtime\orbitcell_crossval"
-OUT = r"C:\cellgemma_runtime\parse_truth\scorecard.json"
+DICT = os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv")
+CG_DIR = os.path.join(LOCAL_WORKPLACE, "cellgemma/results")
+OC_DIR = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+OUT = os.path.join(LOCAL_RUNTIME, "parse_truth/scorecard.json")
 
 CG_FILES = {"IFNG": "20261208_180447_parse.npz",
             "IL10": "20261208_181904_parse.npz",

@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKSPACE = os.environ.get("VCTB_LOCAL_WORKSPACE", "./local_workspace")
+
 r"""
 collect_factor_vectors.py — W5 逐因子预测向量 checkpoint 采集(2026-12-11)
 ==========================================================================
@@ -31,8 +38,8 @@ from scipy.stats import spearmanr
 
 BASE = "https://api.orbitcell.cn"
 KEY_FILE = r"orbitcell_keys.txt"
-SRC = r"C:\cellgemma_runtime\orbitcell_crossval"
-OUT = r"D:\zai workspace 1\research_work\results\factor_vectors"
+SRC = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+OUT = os.path.join(LOCAL_WORKSPACE, "research_work/results/factor_vectors")
 os.makedirs(OUT, exist_ok=True)
 
 BLIND = json.load(io.open(SRC + r"\t2v3_blindscreen.json", encoding="utf-8"))

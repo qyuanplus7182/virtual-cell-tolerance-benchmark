@@ -1,10 +1,13 @@
 # -*- coding: utf-8 -*-
 """向项目memory追加第三单验收段落。"""
 import io
+import os
 
-P = (r"C:\Users\<localuser>\.zcode\cli\memories\projects"
-     r"\zai-workplace-1-981afdbb629582ee\memory"
-     r"\cellgemma-life-sci-project.md")
+P = os.path.join(os.environ.get("VCTB_LOCAL_USERHOME",
+                 os.path.expanduser("~")),
+                 ".zcode/cli/memories/projects/"
+                 "zai-workplace-1-981afdbb629582ee/memory/"
+                 "cellgemma-life-sci-project.md")
 d = io.open(P, encoding="utf-8").read()
 anchor = "IL-27双面性/TGFB1稳/DMF A级/乌苯美司双刃)。"
 para = (

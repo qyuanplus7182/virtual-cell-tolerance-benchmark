@@ -1,7 +1,13 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """A 预测: senolytic 盲测(主会话书面规格 2026-12-10 深夜).
 
-复用 C:\cellgemma_runtime\oc_wire_upload.py 的 wire 编码/predict_upload,
+复用 LOCAL_RUNTIME/oc_wire_upload.py,
 但补两处规格差异(原 CLI 不支持):
   1) action 带 dose_uM: {"type":"drug","name":"Navitoclax","dose_uM":1.0}
   2) 只用 key2/key3(key1 日配额烧尽), 跳过第一个 key
@@ -20,7 +26,7 @@ import os
 import sys
 
 # 加载主会话的 wire 模块(只读, 不修改)
-spec = importlib.util.spec_from_file_location("ocw", r"C:\cellgemma_runtime\oc_wire_upload.py")
+spec = importlib.util.spec_from_file_location("ocw", os.path.join(LOCAL_RUNTIME, "oc_wire_upload.py"))
 ocw = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ocw)
 

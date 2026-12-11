@@ -1,4 +1,10 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 r"""
 download_data.py — 研究原始数据分步下载器(2026-12-11) · W3 可用性包
 ====================================================================
@@ -10,7 +16,8 @@ download_data.py — 研究原始数据分步下载器(2026-12-11) · W3 可用�
   python314\python.exe -I -X utf8 download_data.py --group core  # 下载核心集
   python314\python.exe -I -X utf8 download_data.py --id GSE173879 # 下载单条
   python314\python.exe -I -X utf8 download_data.py --all --verify # 全部+校验大小
-默认下载到 D:\zai workplace 1\downloads\, 可用 --dest 改。
+默认下载到 LOCAL_WORKSPACE/downloads（env VCTB_LOCAL_WORKSPACE，缺省
+./local_workspace），可用 --dest 改。
 curl 需带 --ssl-no-revoke(schannel 吊销离线报错); 本脚本用 urllib+unverified ctx 绕过。
 """
 import argparse
@@ -23,7 +30,7 @@ import urllib.request
 
 CTX = ssl._create_unverified_context()
 UA = {"User-Agent": "research-data-availability/1.0"}
-DEFAULT_DEST = r"D:\zai workplace 1\downloads"
+DEFAULT_DEST = os.path.join(LOCAL_WORKPLACE, "downloads")
 
 # id -> (url, 期望字节, 本地相对路径, MD5或None, 分组, 说明)
 DATA = {

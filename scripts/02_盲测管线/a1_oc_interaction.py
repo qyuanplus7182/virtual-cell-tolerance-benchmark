@@ -1,11 +1,18 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+
 """A1-OC 交互分析(数据已存盘, 纯分析): 交互项 = combo − (TGFB1 + partner)。"""
 import json
 
 import numpy as np
 from scipy import stats
 
-OC = r"C:\cellgemma_runtime\orbitcell_crossval"
+OC = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 
 def vec(name):
     d = json.load(open(rf"{OC}\{name}_full.json", encoding="utf-8"))

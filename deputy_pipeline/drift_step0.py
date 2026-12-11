@@ -1,4 +1,11 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKSPACE = os.environ.get("VCTB_LOCAL_WORKSPACE", "./local_workspace")
+
 r"""
 drift_step0.py — 步0 漂移定量(2026-12-11): 今日后端重预测 IL-10/TGFB1 并对拍旧值
 ================================================================================
@@ -23,9 +30,9 @@ from scipy.stats import spearmanr
 
 BASE = "https://api.orbitcell.cn"
 KEY_FILE = r"orbitcell_keys.txt"
-SRC = r"C:\cellgemma_runtime\orbitcell_crossval"
-DICT = r"C:\cellgemma_runtime\parse_truth\human_cytokine_dict_mini.csv"
-OUT = r"D:\zai workspace 1\research_work\results\drift_table.json"
+SRC = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
+DICT = os.path.join(LOCAL_RUNTIME, "parse_truth/human_cytokine_dict_mini.csv")
+OUT = os.path.join(LOCAL_WORKSPACE, "research_work/results/drift_table.json")
 keys = [ln.strip() for ln in io.open(KEY_FILE, encoding="utf-8") if ln.strip()][1:]  # key2/3
 
 
@@ -96,7 +103,7 @@ rho_new, n_new = spear(il10_new, truth_il10)
 arch = json.load(io.open(SRC + r"\IL10_full.json", encoding="utf-8"))
 il10_old = {e["symbol"]: float(e["delta_mean"]) for e in arch["top_upregulated"]}
 rho_old, n_old = spear(il10_old, truth_il10)
-old_sc = json.load(io.open(r"C:\cellgemma_runtime\parse_truth\scorecard.json", encoding="utf-8"))
+old_sc = json.load(io.open(os.path.join(LOCAL_RUNTIME, "parse_truth/scorecard.json"), encoding="utf-8"))
 sc_old = old_sc["scorecard"]["IL10@all"]["OrbitCell"]["spearman"]
 report["factors"]["IL-10"] = {
     "pipeline": "t1_scorecard vs Parse truth (all)",

@@ -1,4 +1,12 @@
 # -*- coding: utf-8 -*-
+
+# --- portable path configuration (2026-12-12) ---
+# Workstation absolute paths were parameterized; set these env vars
+# to re-run against local originals. Defaults are neutral placeholders.
+import os
+LOCAL_RUNTIME = os.environ.get("VCTB_LOCAL_RUNTIME", "./local_runtime")
+LOCAL_WORKPLACE = os.environ.get("VCTB_LOCAL_WORKPLACE", "./local_workplace")
+
 """T2-v1: 从GSE217762真实耐受scRNA构建数据驱动靶态 → OrbitCell逆推v3
 + forward检验: 各细胞因子预测推力 与 Tol−SoC耐受方向 的相关性。
 流程:
@@ -16,8 +24,8 @@ import urllib.request
 import numpy as np
 from scipy import io, stats
 
-DL = r"D:\zai workplace 1\downloads\GSE217762"
-OCX = r"C:\cellgemma_runtime\orbitcell_crossval"
+DL = os.path.join(LOCAL_WORKPLACE, "downloads/GSE217762")
+OCX = os.path.join(LOCAL_RUNTIME, "orbitcell_crossval")
 BASE = "https://api.orbitcell.cn"
 KEY = open(r"orbitcell_key.txt",
            encoding="utf-8").read().strip()
