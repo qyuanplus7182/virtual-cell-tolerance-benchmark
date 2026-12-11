@@ -211,7 +211,8 @@ button from it, and Zenodo reuses it when minting the release DOI. Cite the
 sole human author as **qyuan**, and the evaluated model via the OrbitCell
 BibTeX above.
 
-**DOI (v1.0.0, frozen archive): [10.5281/zenodo.25099178](https://doi.org/10.5281/zenodo.25099178)**
+**DOI (v1.0.1, latest): [10.5281/zenodo.25101717](https://doi.org/10.5281/zenodo.25101717)** ·
+DOI (v1.0.0, frozen archive): [10.5281/zenodo.25099178](https://doi.org/10.5281/zenodo.25099178)
 
 ## License
 
