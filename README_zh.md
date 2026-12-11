@@ -1,6 +1,6 @@
 # 虚拟细胞评测与移植耐受干预筛选
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25099178.svg)](https://doi.org/10.5281/zenodo.25099178)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25101717.svg)](https://doi.org/10.5281/zenodo.25101717)
 
 **为期两天的虚拟细胞 AI 模型系统压力测试——带真值答案库、盲测检验，与一份完整的自我修正史。**
 
