@@ -93,6 +93,17 @@ All source data are public (GEO / Zenodo / GitHub). See
 [docs/DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md) for direct links,
 sizes, and MD5 checksums. `download_data.py` re-fetches everything.
 
+## Data sources and licensing
+
+MIT covers the *code*; datasets carry their own terms. Key points (full
+table and vendor-terms audit in [docs/COMPLIANCE.md](docs/COMPLIANCE.md)):
+the Parse single-cell dictionary is **CC BY-NC 4.0** (non-commercial use,
+cite Oesinghaus et al. 2025, doi:10.64898/2025.12.12.693897); companion
+papers for GSE173879 and GSE47755 carry **CC BY-NC-ND** terms (no derivative
+redistribution of the articles); all other GEO series are open under NCBI
+policy. This project is non-commercial academic research, does not
+redistribute raw data, and cites accession + publication for every dataset.
+
 ## Disclaimer
 
 This work is a **computational hypothesis generator**. Nothing here is medical
