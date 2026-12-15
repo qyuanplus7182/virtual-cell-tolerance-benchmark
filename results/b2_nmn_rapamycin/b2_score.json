@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-16",
+ "backend_note": "正对照零漂移(12-16当日验, IL10/IFNG逐字同)",
+ "smiles_provenance": "NCI CIR, CAS 1094-61-7",
+ "panels": {
+  "Rapamycin": {
+   "NAD_PATH": {
+    "mean": -0.033,
+    "n": 2,
+    "genes": {
+     "NAMPT": -0.018,
+     "CD38": -0.048
+    }
+   },
+   "AUTOPHY": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MTOR_READOUT": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MITO_OX": {
+    "mean": 0.007,
+    "n": 2,
+    "genes": {
+     "HMOX1": -0.02,
+     "SOD2": 0.033
+    }
+   },
+   "ATTACK": {
+    "mean": -0.059,
+    "n": 8,
+    "genes": {
+     "CXCL9": -0.039,
+     "CXCL10": -0.077,
+     "CXCL11": -0.07,
+     "GBP1": 0.068,
+     "ISG15": -0.103,
+     "IFIT1": -0.055,
+     "IFIT3": -0.099,
+     "RSAD2": -0.097
+    }
+   },
+   "INFLAM": {
+    "mean": -0.021,
+    "n": 5,
+    "genes": {
+     "IL1B": -0.039,
+     "IL6": -0.006,
+     "IL1RN": -0.031,
+     "CXCL8": 0.024,
+     "CCL2": -0.052
+    }
+   }
+  },
+  "NMN_1uM": {
+   "NAD_PATH": {
+    "mean": -0.029,
+    "n": 2,
+    "genes": {
+     "NAMPT": -0.031,
+     "CD38": -0.028
+    }
+   },
+   "AUTOPHY": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MTOR_READOUT": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MITO_OX": {
+    "mean": -0.003,
+    "n": 2,
+    "genes": {
+     "HMOX1": -0.007,
+     "SOD2": 0.002
+    }
+   },
+   "ATTACK": {
+    "mean": -0.05,
+    "n": 8,
+    "genes": {
+     "CXCL9": -0.002,
+     "CXCL10": -0.054,
+     "CXCL11": -0.05,
+     "GBP1": -0.082,
+     "ISG15": -0.02,
+     "IFIT1": -0.008,
+     "IFIT3": -0.092,
+     "RSAD2": -0.094
+    }
+   },
+   "INFLAM": {
+    "mean": -0.002,
+    "n": 5,
+    "genes": {
+     "IL1B": -0.039,
+     "IL6": -0.006,
+     "IL1RN": -0.022,
+     "CXCL8": 0.063,
+     "CCL2": -0.008
+    }
+   }
+  },
+  "NMN_500uM": {
+   "NAD_PATH": {
+    "mean": -0.017,
+    "n": 2,
+    "genes": {
+     "NAMPT": -0.023,
+     "CD38": -0.01
+    }
+   },
+   "AUTOPHY": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MTOR_READOUT": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MITO_OX": {
+    "mean": -0.024,
+    "n": 2,
+    "genes": {
+     "HMOX1": -0.025,
+     "SOD2": -0.022
+    }
+   },
+   "ATTACK": {
+    "mean": -0.04,
+    "n": 8,
+    "genes": {
+     "CXCL9": -0.024,
+     "CXCL10": -0.082,
+     "CXCL11": -0.059,
+     "GBP1": -0.105,
+     "ISG15": -0.094,
+     "IFIT1": 0.086,
+     "IFIT3": -0.02,
+     "RSAD2": -0.021
+    }
+   },
+   "INFLAM": {
+    "mean": -0.011,
+    "n": 5,
+    "genes": {
+     "IL1B": -0.039,
+     "IL6": -0.006,
+     "IL1RN": -0.037,
+     "CXCL8": 0.049,
+     "CCL2": -0.024
+    }
+   }
+  },
+  "NMN500_Rapa": {
+   "NAD_PATH": {
+    "mean": -0.082,
+    "n": 2,
+    "genes": {
+     "NAMPT": 0.01,
+     "CD38": -0.174
+    }
+   },
+   "AUTOPHY": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MTOR_READOUT": {
+    "mean": null,
+    "n": 0,
+    "genes": {}
+   },
+   "MITO_OX": {
+    "mean": -0.163,
+    "n": 2,
+    "genes": {
+     "HMOX1": -0.025,
+     "SOD2": -0.3
+    }
+   },
+   "ATTACK": {
+    "mean": -0.249,
+    "n": 8,
+    "genes": {
+     "CXCL9": -0.053,
+     "CXCL10": -0.265,
+     "CXCL11": -0.107,
+     "GBP1": -0.616,
+     "ISG15": -0.21,
+     "IFIT1": 0.303,
+     "IFIT3": -0.59,
+     "RSAD2": -0.452
+    }
+   },
+   "INFLAM": {
+    "mean": -0.059,
+    "n": 5,
+    "genes": {
+     "IL1B": -0.039,
+     "IL6": -0.006,
+     "IL1RN": -0.106,
+     "CXCL8": -0.041,
+     "CCL2": -0.101
+    }
+   }
+  }
+ },
+ "questions": {
+  "B2_0_rapa_anchor": {
+   "autophagy_up": "0/8",
+   "ribo_down": "0/5",
+   "anchor_pass": false,
+   "autophagy_genes": {},
+   "mtor_genes": {}
+  },
+  "B2_1_dose_response": {
+   "n_identical": 831,
+   "n_shared": 1324,
+   "spearman": 0.678
+  },
+  "B2_3_combo": {
+   "combo_vs_rapa_spearman": 0.249,
+   "AUTOPHY_mean_shift": 0,
+   "NAD_PATH_mean_shift": -0.049
+  }
+ }
+}

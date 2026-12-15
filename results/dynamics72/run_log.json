@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-16",
+ "hours": 72.0,
+ "steps": [
+  {
+   "step": "selfrepeat_72h",
+   "n_identical": 1324
+  },
+  {
+   "step": "IL37_IFNG_72h",
+   "n": 1324
+  },
+  {
+   "step": "NMN500_72h",
+   "n": 1324
+  },
+  {
+   "step": "NMN500_Rapa_72h",
+   "n": 1324
+  }
+ ]
+}

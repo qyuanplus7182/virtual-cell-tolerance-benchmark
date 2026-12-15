@@ -1,0 +1,22 @@
+{
+ "_readme": "B1 组成感知复测裁决 · 主会话 2026-12-15 · 数据=b1_scores.json (GSE173879 RAW 6样本逐细胞, 纯分析零API)",
+ "pipeline_validation": {
+  "note": "独立重实现的 bulk 管线精确复现已发布数字: rho_bulk = -0.066/-0.113/-0.086 vs 发布的 -0.066/-0.112/-0.087(第三位小数吻合) → 本脚本结果可直接与原结论对读"
+ },
+ "design": "真值改造 = 同型内 delta(delta_k = nav∩type_k − veh∩type_k, 先验6状态面板argmax分型, 无处理标签泄漏) + veh 比例重加权(组成自由度按构造去除); 对照 = 同管线 bulk 真值",
+ "result": {
+  "nav_pairs_delta_rho": {"OIS_3p_nav": "+0.002", "OIS_5p_nav": "+0.001", "DDIS_nav": "-0.015"},
+  "nav_mean_delta_rho": -0.004,
+  "cross_drug_reference": {"OIS_3p_dq": "-0.002", "OIS_3p_fis": "-0.012"},
+  "composition_shift_observed": "SASP_INFLAM 0.20→0.15(两OIS队列), DDIS CELL_CYCLE 0.15→0.08, DDIS APOPTO_PRIMED 0.11→0.16(反而增多)——组成位移本身温和"
+ },
+ "adjudication": {
+  "verdict": "组成混淆 NOT 充分原因——移除组成自由度后预测仍失败(Δrho≈0), 负结果升级为更强命题: 'senolytic 的胞内转录响应本身未被模型捕获'(rho≈−0.07~−0.11 vs 零)",
+  "narrative_correction": "12-11 裁决把 E2(排斥队列 49% 组成)的组成叙事外推到了 senolytic——B1 证明此外推过度: senolytic 队列组成位移温和且去除后不救预测。'预测对象错位'降级为'未证实', 主结论改为'模型未学到这类药物的胞内响应(BCL2L1 锚反转依旧成立)'",
+  "residual_caveats": "①6状态粗分型仍残留'状态转换'(处理使细胞跨状态)的混合; ②单时间点快照无法配对同一细胞; 更严格去组成需细胞状态模型, 但一阶检验已足够否定'组成主导'解释",
+  "status_of_lessons_doc": "docs/SENOLYTIC_LESSONS.md Lesson 1 需增补此反例: 组成感知真值是必要的良好实践, 但本数据集上它不改变结论——负结果的根因在模型侧而非真值构造侧"
+ },
+ "bonus": {
+  "composition_probe": "DDIS 队列 APOPTO_PRIMED 型比例在 nav 下 0.11→0.16 上升——与'nav 清除凋亡启动细胞'的朴素预期相反(快照残留偏差可能), 仅作观察不下结论"
+ }
+}

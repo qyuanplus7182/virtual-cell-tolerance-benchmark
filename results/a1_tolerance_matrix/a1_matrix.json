@@ -1,0 +1,306 @@
+{
+ "backend": "20261211 (12-15重测逐位零漂移)",
+ "panels": {
+  "IL-10": {
+   "TOL_B": {
+    "mean": -0.032,
+    "n": 4,
+    "genes": {
+     "IRAK3": -0.051,
+     "CYBB": -0.044,
+     "MS4A1": -0.024,
+     "BANK1": -0.007
+    }
+   },
+   "SCAV": {
+    "mean": 0.034,
+    "n": 10,
+    "genes": {
+     "F13A1": 0.131,
+     "CD163": 0.103,
+     "MERTK": 0.004,
+     "MARCO": -0.003,
+     "HMOX1": 0.012,
+     "IL1R2": -0.008,
+     "CR1": 0.07,
+     "AOAH": 0.085,
+     "CD5L": -0.003,
+     "MRC1": -0.05
+    }
+   },
+   "ATTACK": {
+    "mean": -0.247,
+    "n": 9,
+    "genes": {
+     "CXCL9": -0.053,
+     "CXCL10": -0.15,
+     "CXCL11": -0.049,
+     "GBP1": -0.616,
+     "ISG15": -0.156,
+     "IFIT1": -0.202,
+     "IFIT3": -0.485,
+     "RSAD2": -0.414,
+     "HLA-DRA": -0.101
+    }
+   }
+  },
+  "IFN-gamma": {
+   "TOL_B": {
+    "mean": -0.03,
+    "n": 4,
+    "genes": {
+     "IRAK3": -0.063,
+     "CYBB": -0.092,
+     "MS4A1": 0.015,
+     "BANK1": 0.019
+    }
+   },
+   "SCAV": {
+    "mean": -0.055,
+    "n": 10,
+    "genes": {
+     "F13A1": -0.016,
+     "CD163": -0.103,
+     "MERTK": -0.036,
+     "MARCO": -0.003,
+     "HMOX1": -0.01,
+     "IL1R2": -0.008,
+     "CR1": -0.017,
+     "AOAH": -0.155,
+     "CD5L": -0.003,
+     "MRC1": -0.202
+    }
+   },
+   "ATTACK": {
+    "mean": 0.175,
+    "n": 9,
+    "genes": {
+     "CXCL9": 0.178,
+     "CXCL10": 0.125,
+     "CXCL11": 0.099,
+     "GBP1": 0.432,
+     "ISG15": 0.083,
+     "IFIT1": 0.07,
+     "IFIT3": 0.315,
+     "RSAD2": 0.289,
+     "HLA-DRA": -0.015
+    }
+   }
+  },
+  "TGF-beta1": {
+   "TOL_B": {
+    "mean": 0.013,
+    "n": 4,
+    "genes": {
+     "IRAK3": 0.013,
+     "CYBB": 0.024,
+     "MS4A1": 0.004,
+     "BANK1": 0.013
+    }
+   },
+   "SCAV": {
+    "mean": 0.002,
+    "n": 10,
+    "genes": {
+     "F13A1": -0.009,
+     "CD163": 0.004,
+     "MERTK": 0.005,
+     "MARCO": -0.003,
+     "HMOX1": 0.002,
+     "IL1R2": -0.008,
+     "CR1": -0.001,
+     "AOAH": 0.038,
+     "CD5L": -0.003,
+     "MRC1": -0.007
+    }
+   },
+   "ATTACK": {
+    "mean": 0.031,
+    "n": 9,
+    "genes": {
+     "CXCL9": 0.006,
+     "CXCL10": 0.009,
+     "CXCL11": -0.0,
+     "GBP1": 0.042,
+     "ISG15": 0.032,
+     "IFIT1": 0.041,
+     "IFIT3": 0.085,
+     "RSAD2": 0.069,
+     "HLA-DRA": -0.008
+    }
+   }
+  },
+  "TGFB1_IL10": {
+   "TOL_B": {
+    "mean": 0.008,
+    "n": 4,
+    "genes": {
+     "IRAK3": -0.116,
+     "CYBB": -0.03,
+     "MS4A1": 0.03,
+     "BANK1": 0.148
+    }
+   },
+   "SCAV": {
+    "mean": 0.024,
+    "n": 10,
+    "genes": {
+     "F13A1": 0.042,
+     "CD163": 0.004,
+     "MERTK": 0.022,
+     "MARCO": -0.003,
+     "HMOX1": 0.123,
+     "IL1R2": -0.008,
+     "CR1": 0.036,
+     "AOAH": -0.13,
+     "CD5L": -0.003,
+     "MRC1": 0.156
+    }
+   },
+   "ATTACK": {
+    "mean": -0.24,
+    "n": 9,
+    "genes": {
+     "CXCL9": -0.053,
+     "CXCL10": -0.244,
+     "CXCL11": -0.107,
+     "GBP1": -0.616,
+     "ISG15": -0.125,
+     "IFIT1": -0.295,
+     "IFIT3": -0.333,
+     "RSAD2": -0.344,
+     "HLA-DRA": -0.044
+    }
+   }
+  },
+  "TGFB1_IFNG": {
+   "TOL_B": {
+    "mean": -0.037,
+    "n": 4,
+    "genes": {
+     "IRAK3": -0.009,
+     "CYBB": -0.184,
+     "MS4A1": 0.007,
+     "BANK1": 0.039
+    }
+   },
+   "SCAV": {
+    "mean": -0.049,
+    "n": 10,
+    "genes": {
+     "F13A1": -0.016,
+     "CD163": -0.065,
+     "MERTK": -0.036,
+     "MARCO": 0.034,
+     "HMOX1": -0.025,
+     "IL1R2": -0.004,
+     "CR1": 0.017,
+     "AOAH": -0.183,
+     "CD5L": -0.003,
+     "MRC1": -0.21
+    }
+   },
+   "ATTACK": {
+    "mean": 0.418,
+    "n": 9,
+    "genes": {
+     "CXCL9": 0.241,
+     "CXCL10": 0.259,
+     "CXCL11": 0.38,
+     "GBP1": 0.489,
+     "ISG15": 0.315,
+     "IFIT1": 0.441,
+     "IFIT3": 0.865,
+     "RSAD2": 0.689,
+     "HLA-DRA": 0.087
+    }
+   }
+  },
+  "IFNG_IL10": {
+   "TOL_B": {
+    "mean": -0.05,
+    "n": 4,
+    "genes": {
+     "IRAK3": -0.052,
+     "CYBB": -0.106,
+     "MS4A1": -0.034,
+     "BANK1": -0.01
+    }
+   },
+   "SCAV": {
+    "mean": 0.043,
+    "n": 10,
+    "genes": {
+     "F13A1": 0.228,
+     "CD163": 0.112,
+     "MERTK": 0.033,
+     "MARCO": -0.003,
+     "HMOX1": 0.119,
+     "IL1R2": -0.008,
+     "CR1": 0.069,
+     "AOAH": 0.047,
+     "CD5L": -0.003,
+     "MRC1": -0.16
+    }
+   },
+   "ATTACK": {
+    "mean": -0.208,
+    "n": 9,
+    "genes": {
+     "CXCL9": -0.053,
+     "CXCL10": -0.188,
+     "CXCL11": 0.011,
+     "GBP1": -0.616,
+     "ISG15": -0.116,
+     "IFIT1": -0.154,
+     "IFIT3": -0.305,
+     "RSAD2": -0.236,
+     "HLA-DRA": -0.215
+    }
+   }
+  }
+ },
+ "global_spearman": {
+  "TGFB1_IL10~IL-10": 0.402,
+  "TGFB1_IL10~IFN-gamma": -0.096,
+  "TGFB1_IL10~TGF-beta1": 0.072,
+  "TGFB1_IFNG~IL-10": -0.136,
+  "TGFB1_IFNG~IFN-gamma": 0.5,
+  "TGFB1_IFNG~TGF-beta1": 0.067,
+  "IFNG_IL10~IL-10": 0.568,
+  "IFNG_IL10~IFN-gamma": -0.002,
+  "IFNG_IL10~TGF-beta1": -0.004
+ },
+ "questions": {
+  "Q1_TGFB1_IL10": {
+   "combo": "TGFB1_IL10",
+   "vs": "IL-10",
+   "TOL_B_mean_shift": 0.04,
+   "TOL_B_sign_agree_vs_IL10": [
+    0.5,
+    4
+   ],
+   "ATTACK_mean": -0.24
+  },
+  "Q2_TGFB1_IFNG": {
+   "combo": "TGFB1_IFNG",
+   "vs": "IFN-gamma",
+   "ATTACK_mean_shift": 0.243,
+   "ATTACK_sign_agree_vs_IFNG": [
+    0.89,
+    9
+   ],
+   "TOL_B_mean": -0.037
+  },
+  "Q3_IFNG_IL10": {
+   "combo": "IFNG_IL10",
+   "vs": "IL-10",
+   "TOL_B_mean_shift": -0.018,
+   "ATTACK_mean": -0.208,
+   "STAT1": null,
+   "MZB1": null,
+   "CD79A": null,
+   "VPREB3": null
+  }
+ }
+}

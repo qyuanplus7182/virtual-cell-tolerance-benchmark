@@ -1,0 +1,36 @@
+{
+ "_readme": "A1 耐受矩阵裁决 · 主会话 2026-12-15 · 数据=a1_matrix.json(backend-20261211, 12-15重测逐位零漂移)",
+ "platform_limit": {
+  "finding": "OrbitCell 公开API硬上限=每次查询1或2个扰动action",
+  "evidence": "triple_422_evidence.json: HTTP422 'OrbitCell supports 1 or 2 simultaneous perturbation actions per query.'(换序重试同样422)",
+  "consequence": "三联(TGFB1+IL10+IFNG)在当前公开API不可问; 三联问题只能由两两组合拼图近似"
+ },
+ "determinism": {
+  "finding": "12-11→12-15 跨4天全部向量逐位零漂移(1324/1324, max_diff=0.0): 3单因子+3组合全部与存档逐字一致",
+  "note": "远强于 12-10→12-11 的那次漂移(IFIT3 0.588→0.315); 当前backend版本标签'20261211'继续有效, 向量版本干净"
+ },
+ "Q1_TGFB1_IL10": {
+  "question": "耐受+耐受: TGFB1 会不会稀释 IL10 的耐受程序?",
+  "answer": "不会——程序保持, 且B细胞锚BANK1不降反升",
+  "numbers": "全景Spearman(组合~IL10)=+0.402(组合唯一靠拢方向); TOL_B在板4锚: IRAK3 -0.116/CYBB -0.030/MS4A1 +0.030/BANK1 +0.148, 与IL10单独(-0.051/-0.044/-0.024/-0.007)同向; ATTACK=-0.240≈IL10单独的-0.247; TGFB1单独全景~0.07(几乎无独立程序)",
+  "adjudication": "相容性成立: TGFB1共处理不稀释IL10程序, BANK1(B细胞受体基因)+0.148为唯一上移的耐受锚(单基因证据, 不过度声称)"
+ },
+ "Q2_TGFB1_IFNG": {
+  "question": "耐受+攻击: TGFB1 会不会软化 IFNG 攻击?",
+  "answer": "不软化——反而放大: ATTACK轴均值+0.175(IFNG单独)→+0.418(组合), 约2.4倍",
+  "numbers": "IFIT3 0.315→0.865, RSAD2 0.289→0.689, ISG15 0.083→0.315, IFIT1 0.070→0.441, CXCL11 0.099→0.380, CXCL10 0.125→0.259, GBP1 0.432→0.489; 全景(组合~IFNG)=+0.500; TOL_B: CYBB -0.092→-0.184(抑制更深)",
+  "adjudication": "TGFB1在此模型里不是攻击减震器而是ISG/干扰素轴放大器; '耐受预处软化攻击'的候选机制被这个模型否定(候选特异性结论, 非泛化)"
+ },
+ "Q3_IFNG_IL10": {
+  "question": "攻击+耐受: 谁赢? (12-08 CellGemma 曾判'IFNG压制IL10→耐受须攻击前介入')",
+  "answer": "OrbitCell 给出相反答案: IL10 赢——组合全景靠拢IL10(+0.568), IFNG攻击轴整体转负",
+  "numbers": "ATTACK轴(组合)全负: GBP1 -0.616/CXCL10 -0.188/IFIT3 -0.305/RSAD2 -0.236/ISG15 -0.116/IFIT1 -0.154/HLA-DRA -0.215; 全景(组合~IL10)=+0.568, (组合~IFNG)=-0.002; TOL_B在板4锚≈IL10单独逐点持平(IRAK3 -0.052 vs -0.051等)",
+  "adjudication": "关键澄清: 12-08'IFNG压制IL10'是本地CellGemma的判读(该模型已因IL10反相关未过体检而退役); OrbitCell的24h共处理是耐受方胜出——两模型在'共处理谁赢'上分歧, 通过体检的一方说耐受赢",
+  "caveat": "MZB1/CD79A/VPREB3不在top1324响应板内(板覆盖限制), B细胞浆细胞锚层面不可复测; 在板B细胞锚(BANK1/MS4A1)持平IL10"
+ },
+ "bonus": {
+  "IL10_alone_anti_interferon": "IL10单独即压制干扰素轴(ATTACK均值-0.247, GBP1 -0.616, IFIT3 -0.485)——模型把IL10编码为anti-interferonomic",
+  "TGFB1_alone_silent": "TGFB1单独24h三面板全≈0(均值-0.031~+0.031), 只有在组合里才显效(放大攻击)——'沉默单体+组合放大器'行为模式"
+ },
+ "narrative_update": "故事线更新: '耐受须攻击前介入'(CellGemma, 已退役)→ OrbitCell 24h共处理判读=耐受方胜出; TGFB1角色从'耐受辅助'修正为'攻击放大器'(此模型); 三联问题=API硬上限, 不可问"
+}

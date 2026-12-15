@@ -1,0 +1,27 @@
+{
+ "_readme": "B2 NMN×雷帕霉素 裁决 · 主会话 2026-12-16 · 数据=b2_score.json (正对照零漂移, Rapa同刻自重复1324/1324)",
+ "platform_findings": {
+  "panel_scope_limit": "pbmc 预设的 1324 响应板是免疫聚焦的: AUTOPHY 0/8、NAD_PATH 0/10(仅NAMPT/CD38降级后入)、核糖体 0/5 命中 → mTOR/自噬/NAD 代谢生物学问题在此预设下不可问(B2-0 药理锚=不可测, 按板覆盖问题降级, 非锚失败——senolytic BCL2L1 教训原文适用)",
+  "catalog_external_drug_channel": "目录外药物可用 action.smiles 字段直发(NMN 经 NCI CIR, CAS 1094-61-7); 报错信息自带该通道提示"
+ },
+ "B2_0_rapa_anchor": {
+  "result": "不可测(板覆盖)",
+  "detail": "自噬 0/8 命中, 核糖体 0/5 命中——mTOR 药理锚问题超出 pbmc 板范围"
+ },
+ "B2_1_NMN_dose_response": {
+  "result": "存在真实剂量依赖: 1µM vs 500µM spearman=0.678, 37% 基因移动(831/1324 逐位同)——模型经 SMILES 通道对 NMN 表现出剂量一致的行为结构",
+  "nad_path": "NAD_PATH 基因几乎不在板内(仅 NAMPT/CD38), 且方向≈0(NAMPT -0.031/-0.023)——NAD 代谢程序不可问(同板限制)"
+ },
+ "single_drug_signals": {
+  "observation": "两药单独效应都弱(最高 |delta|≈0.17-0.20), 且都是髓系身份基因小位移(LYZ/CTSS/SRGN/CD74/MRC1)——与 TGFB1/IL37 同属'沉默单体'类",
+  "rapa_top": "CTSS -0.17/LYN -0.14/LYZ -0.13/AKAP12 +0.13",
+  "nmn500_top": "LYZ -0.17/CD74 -0.16/TSHZ2 -0.15/AKAP12 +0.15/MRC1 -0.13"
+ },
+ "B2_3_combo": {
+  "headline": "组合显著非加性——唯一强信号",
+  "numbers": "组合~Rapa 全景 spearman 仅 0.249(与两单因子都不同形); 组合 top 位移是全研究最大值: GRB10 +0.74/LYN -0.67/GBP1 -0.62/IFIT3 -0.59/UBE2E2 -0.54——方向=强 anti-interferonomic(与 IL10 的组合角色同向)",
+  "adjudication": "NMN+Rapa 组合在模型里涌现出'压制干扰素轴'的强表型, 任何单药都没有此信号。但必须挂两条警示: ①目录外药物+组合=离分布输入, 大位移可能含模型外推不稳定性 ②无真值对账(无 NMN/Rapa 组合的 PBMC 公开数据集), 本条只能标注'模型预测', 不可当生物学结论"
+ },
+ "cross_theme": "A1/A2/B2 三连的横贯主题: ①组合空间严重非线性——'沉默单体'(TGFB1/IL37/NMN/Rapa 单独都弱)在组合里可以涌现强信号(放大器或新表型) ②pbmc 响应板范围决定可问的问题集(mTOR/自噬/NAD/浆细胞锚都超纲) ③命名与目录缺口(IL-37 连字符/NMN 不在目录)都有旁路(HGNC 式/SMILES), 但旁路=离分布风险",
+ "api_cost_today": "约 11 发(对照2+Rapa2+NMN失败1次422免费+NMN2+组合1+确认0)"
+}

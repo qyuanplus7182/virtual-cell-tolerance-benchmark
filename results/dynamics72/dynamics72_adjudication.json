@@ -1,0 +1,26 @@
+{
+ "_readme": "72h 动力学探针裁决 · 主会话 2026-12-16 · 数据=score.json (predict端点hours=72, senolytic同款口径; 同日正对照零漂移+72h口径自重复1324/1324首次验证)",
+ "P1_IL37_72h": {
+  "question": "IL37 是训练盲区还是慢动力学?",
+  "answer": "盲区实锤——72h 仍≈0(四面板 |均值|≤0.031, max|d|=0.145 vs 24h 的 0.148, spearman(72vs24)=0.809)",
+  "contrast": "同批其他因子在 72h 都有更大位移(IFNG_IL37 组合 max|d|=0.704, NMN_Rapa=1.156), 排除'整体动力学慢'的解释",
+  "adjudication": "IL37 判定为模型编码覆盖外的因子(不幻觉但零迁移), A2 的最简解释升级为可检验后的结论"
+ },
+ "P2_IL37_IFNG_72h": {
+  "answer": "保持 IFNG 主导+IL37 旁观(ATTACK 0.199→0.300, spearman(72vs24)=0.90)——24h 的中性角色不随时间改变"
+ },
+ "P3_NMN500_72h": {
+  "answer": "仍是近沉默单体(ATTACK -0.029, max|d| 0.165→0.211, spearman=0.655)——NMN 的单药弱信号不是时点问题"
+ },
+ "P4_NMN500_Rapa_72h": {
+  "answer": "anti-interferonomic 涌现表型持续且放大——max|d| 0.742→1.156(全研究最大振幅), ATTACK -0.257→-0.264 保持, SCAV 0.046→0.110 上升, spearman(72vs24)=0.911(同表型随时间增强)",
+  "significance": "'24h 偶发'解释被大幅削弱: 该组合表型是稳定的、随时间增强的模型行为",
+  "caveats": "离分布输入(目录外药物SMILES+drug-drug组合)警示不撤销; 仍无真值对账; '模型预测'标签不变"
+ },
+ "methodology_notes": [
+  "predict端点 hours=72 与 senolytic 管线同款(非轨迹端点, 无晚期吸引子伪影问题)",
+  "72h 口径的同刻自重复确定性首次验证通过(1324/1324)",
+  "同日正对照引用 b2_run_score 上午结果(IL10/IFNG 逐字零漂移)——12-11→12-16 连续六天零漂移"
+ ],
+ "api_cost": "5发(自重复2+组合1+NMN 1+组合Rapa 1)"
+}
