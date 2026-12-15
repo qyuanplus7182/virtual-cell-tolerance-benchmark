@@ -20,7 +20,7 @@ evaluation itself** as the experiment:
   predictions against the Parse HumanCytokineDict across 24 cell types.
 - **Blind validation**: the direction-of-tolerance signature built from a US
   cohort was tested against a Korean cohort the model pipelines never saw.
-- **A complete correction history**: five of our own conclusions were falsified
+- **A complete correction history**: six of our own conclusions were falsified
   or revised by stricter checks — each correction is documented below.
 
 > **Standing caveat (pending vendor confirmation)**: the primary predictor
@@ -38,10 +38,11 @@ evaluation itself** as the experiment:
 | 1 | **One model failed a basic sanity check** | CellGemma predicted IL-10 *inverted* vs. ground truth (−0.21); OrbitCell passed (+0.49). CellGemma retired. |
 | 2 | **Tolerance has a cellular recipe** | Tolerant blood = more B/plasma cells + more cytotoxic NK/T cells + fewer alarm-raising monocytes. A "myeloid scavenger program" (core: F13A1/CD163/MERTK/MARCO/EDNRB; 11-gene scoring arm adds HMOX1/IL1R2/CR1/AOAH/CD5L/MRC1) converges across ground truth, clinical literature, and model predictions. |
 | 3 | **Rejection is half a numbers game** | In an 88,940-cell labeled cohort, 49% of the rejection-vs-non-rejection difference is *cell-composition* shift, not within-cell expression (earlier 96%-expression pilot was an artifact of failed monocyte staining). |
-| 4 | **Senolytic prediction fails for a principled reason** | Predictions vs. navitoclax truth: mildly anti-correlated (v2 mapping: −0.066 / −0.112 / −0.087 across the three pairs, n≈2,500). The truth object is mostly a *post-clearance composition shift* — senolytics kill cells, so "who remains" dominates the signal. Perturbation predictors need composition-aware ground truth here. Also: the model predicts anti-apoptotic *compensation* (BCL2L1↑) where truth shows none — systematically, even on healthy baselines. |
-| 5 | **Closed-source cloud backends drift silently** | Same-request repeat is bit-identical (max_diff=0.0), but an unannounced backend update changed main-effect gene amplitudes by ~50% (IFIT3 0.588→0.315) across days. Strong signals survived (IL-10 +0.494→+0.502); weak signals flipped. Version discipline and pre-run positive controls are mandatory. |
+| 4 | **Senolytic prediction fails — and not for the reason we first thought** | Predictions vs. navitoclax truth: mildly anti-correlated (v2 mapping: −0.066 / −0.112 / −0.087 across the three pairs, n≈2,500). A composition-aware re-scoring (within-compartment deltas + vehicle re-weighting) leaves rho unchanged (Δ ≈ −0.004): composition is **not** the sufficient explanation — the model fails to capture the drugs' *within-cell* transcriptional response itself. The BCL2L1 anchor inversion stands. |
+| 5 | **Closed-source cloud backends drift silently** | Same-request repeat is bit-identical (max_diff=0.0), but an unannounced backend update changed main-effect gene amplitudes by ~50% (IFIT3 0.588→0.315) across days. Strong signals survived (IL-10 +0.494→+0.502); weak signals flipped. Version discipline and pre-run positive controls are mandatory. (The next backend stayed bit-identical for six consecutive days, 12-11→12-16.) |
+| 6 | **Combination space is non-linear** | Silent singles can be loud in pairs: TGFB1 alone is null but *amplifies* the IFNG attack 2.4×; IL10 alone suppresses the interferon axis and *wins* the IL10+IFNG co-perturbation; IL37 is a blind spot at 24h *and* 72h; the unseen NMN+rapamycin drug-drug combo (SMILES channel) emerges a strong anti-interferonomic phenotype (max \|Δ\| 1.16 at 72h) with no single-drug counterpart. Triple combos exceed the API (vendor: 1–2 actions per query). See [docs/COMBINATION_EXPERIMENTS.md](docs/COMBINATION_EXPERIMENTS.md). |
 
-## Five self-corrections (all triggered by stricter checks)
+## Six self-corrections (all triggered by stricter checks)
 
 | Was | Became | Trigger |
 |-----|--------|---------|
@@ -50,6 +51,7 @@ evaluation itself** as the experiment:
 | "Contrast-type heterogeneity, axes anti-correlate (−0.421)" | All tolerance axes agree (+0.421) — direction-label bug | platform-mapping acceptance audit |
 | "IL-27 has a ≥120h tolerance window" | Endpoint attractor artifact, retracted | IFNγ positive control |
 | "96% of variance is expression" | 49% composition / 51% expression | clean labeled cohort |
+| "Senolytic truth is dominated by post-clearance composition shift" | Composition shift is mild in these cohorts and removing it does not rescue prediction — the within-cell drug response itself is uncaptured | composition-aware re-scoring (within-compartment deltas + vehicle re-weighting) |
 
 ## Repository layout
 
@@ -72,7 +74,7 @@ evaluation itself** as the experiment:
 │   ├── 04_模型接口/              # OrbitCell API: binary wire upload, trajectory
 │   └── 05_验收与杂项/            # QC + PDF/report generators
 ├── deputy_pipeline/              # batch-execution scripts (collection, scoring, decomposition)
-├── results/                      # curated product JSONs/CSVs (incl. 91 factor vectors)
+├── results/                      # curated product JSONs/CSVs (incl. 91 factor vectors + combination round A1/A2/B1/B2/D72)
 └── reports/                      # full research report + bilingual plain-language explainers
 ```
 

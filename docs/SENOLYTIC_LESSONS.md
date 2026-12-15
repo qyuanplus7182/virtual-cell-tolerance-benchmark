@@ -99,3 +99,23 @@ v1（符号映射丢 47% 行）与 v2（Ensembl 双映射 99.2% 覆盖）同样�
 *Derived from: `results/senolytic/` (scores, truth deltas, composition shift,
 healthy baselines), the E2 decomposition (`results/decomposition_postop.json`),
 and the methodology audit trail in `deputy_pipeline/CHANGES.md`.*
+
+## Addendum (2026-12-16): composition-aware re-scoring did NOT rescue the prediction
+
+Lesson 1 remains the right *practice* — but on this dataset it does not change
+the verdict. Rebuilding the navitoclax truth as within-compartment deltas
+(six a-priori state panels, argmax typing, no treatment-label leakage)
+re-weighted by vehicle proportions leaves every rho unchanged: mean Δ = −0.004
+across the three pairs, while our independent pipeline reproduces the published
+bulk rhos to three decimals. Composition shift in these cohorts is itself mild
+(largest proportional change ≈ 0.05–0.07). The negative result therefore
+upgrades to a stronger claim: the model misses the drugs' *within-cell*
+transcriptional response. The BCL2L1 pharmacological anchor inversion remains
+the model-side fingerprint. Data: `results/senolytic/b1_composition_aware/`
+(README finding #4 and the sixth self-correction).
+
+中文增补（2026-12-16）：Lesson 1 的"组成感知真值"仍是正确的评估实践，但在本
+数据集上不改变结论——同型内 delta + veh 比例重加权后 rho 纹丝不动（三对平均
+Δ≈−0.004；独立管线把已发布数字复现到第三位小数），且这些队列的组成位移本身
+温和。负结果升级为更强命题：模型未学到药物的胞内转录响应；BCL2L1 锚反转仍是
+模型侧指纹。数据见 `results/senolytic/b1_composition_aware/`。
