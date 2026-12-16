@@ -23,13 +23,16 @@ evaluation itself** as the experiment:
 - **A complete correction history**: six of our own conclusions were falsified
   or revised by stricter checks — each correction is documented below.
 
-> **Standing caveat (pending vendor confirmation)**: the primary predictor
-> (OrbitCell) is a closed-source cloud model; whether its training data
-> include the ground-truth datasets scored against here (e.g., the Parse
-> HumanCytokineDict) is **not yet confirmed by its vendor** (query sent).
-> If they do, ground-truth-based scores (e.g., the T1 scorecard) are
+> **Standing caveat (unresolved — vendor did not respond)**: the primary
+> predictor (OrbitCell) is a closed-source cloud model; whether its training
+> data include the ground-truth datasets scored against here (e.g., the Parse
+> HumanCytokineDict) could not be confirmed — query sent 2026-12-12, no
+> response as of 2026-12-16, so it is treated as **unresolved**. Until proven
+> otherwise, ground-truth-based scores (e.g., the T1 scorecard) may be
 > *in-sample memorization checks* rather than independent generalization
-> tests — read them as upper bounds on alignment, not validation.
+> tests — read them as upper bounds on alignment, not validation. Our own
+> mitigation is the cross-cohort blind test (headline #2): the Korean cohort
+> was never seen by the model pipelines.
 
 ## Headline findings
 
