@@ -1,6 +1,6 @@
 # Virtual-Cell Benchmarking & Transplant-Tolerance Intervention Screening
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25101717.svg)](https://doi.org/10.5281/zenodo.25101717)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25246731.svg)](https://doi.org/10.5281/zenodo.25246731)
 
 **A two-day systematic stress test of virtual-cell AI models — with a ground-truth answer key, blind validation, and a complete correction history.**
 
@@ -213,7 +213,8 @@ button from it, and Zenodo reuses it when minting the release DOI. Cite the
 sole human author as **qyuan**, and the evaluated model via the OrbitCell
 BibTeX above.
 
-**DOI (v1.0.1, latest): [10.5281/zenodo.25101717](https://doi.org/10.5281/zenodo.25101717)** ·
+**DOI (v1.1.0, latest): [10.5281/zenodo.25246731](https://doi.org/10.5281/zenodo.25246731)** ·
+DOI (v1.0.1): [10.5281/zenodo.25101717](https://doi.org/10.5281/zenodo.25246731) ·
 DOI (v1.0.0, frozen archive): [10.5281/zenodo.25099178](https://doi.org/10.5281/zenodo.25099178)
 
 ## License

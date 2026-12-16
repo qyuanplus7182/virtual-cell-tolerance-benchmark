@@ -1,6 +1,6 @@
 # 虚拟细胞评测与移植耐受干预筛选
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25101717.svg)](https://doi.org/10.5281/zenodo.25101717)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25246731.svg)](https://doi.org/10.5281/zenodo.25246731)
 
 **为期两天的虚拟细胞 AI 模型系统压力测试——带真值答案库、盲测检验，与一份完整的自我修正史。**
 
@@ -181,7 +181,8 @@ Springer Nature（"人类责任不可转移"）、Science、COPE 立场声明—
 按钮，Zenodo 发 release 时也复用其元数据生成 DOI。引用署名**唯一人类作者
 qyuan**，被评测模型用上方 OrbitCell BibTeX。
 
-**DOI（v1.0.1 最新）：[10.5281/zenodo.25101717](https://doi.org/10.5281/zenodo.25101717)** ·
+**DOI（v1.1.0 最新）：[10.5281/zenodo.25246731](https://doi.org/10.5281/zenodo.25246731)** ·
+DOI（v1.0.1）：[10.5281/zenodo.25101717](https://doi.org/10.5281/zenodo.25101717) ·
 DOI（v1.0.0 冻结存档）：[10.5281/zenodo.25099178](https://doi.org/10.5281/zenodo.25099178)
 
 ## 许可
