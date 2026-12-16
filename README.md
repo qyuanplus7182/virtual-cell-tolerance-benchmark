@@ -155,11 +155,11 @@ result, and takes full responsibility for all content.
 Tools and roles (names, platforms, timeframe; disclosed per Science's
 requirement to name the tool and version):
 
-- **GLM 5.3 Flash** (used 2026-12-10~12):
+- **GLM 5.3 Flash** (used 2026-12-10~16):
   *reasoning and analysis assistance* — experiment-design drafts, metric-
   caliber drafting, report-authoring assistance. All work orders, calibers,
   and adjudications were issued and verified by the human author.
-- **Hy4-Flash** (used 2026-12-10~12): *code and data-
+- **Hy4-Flash** (used 2026-12-10~16): *code and data-
   processing assistance* — data collection, API batch execution, document
   drafting. Executed from written work orders; outputs were returned verbatim
   for verification (registration ledger: `deputy_pipeline/CHANGES.md`; work
