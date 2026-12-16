@@ -59,6 +59,7 @@
 │   ├── METHODS.md                # 完整管线与口径定义+对拍清单
 │   ├── results_master.csv        # 唯一真源：每个数字→产物文件
 │   ├── SENOLYTIC_LESSONS.md      # senolytic 负结果的可迁移评估设计教训
+│   ├── PLATFORM_LIMITS.md       # 平台硬边界（扰动数上限/响应板范围/wire路线）
 │   ├── DATA_AVAILABILITY.md      # 全部原始数据直链+MD5
 │   ├── COMPLIANCE.md             # vendor条款审计+逐数据集许可
 │   ├── 数据许可合规调研.md        # 数据许可调研全文
@@ -71,7 +72,7 @@
 │   ├── 04_模型接口/              # OrbitCell API：二进制 wire 上传、轨迹
 │   └── 05_验收与杂项/            # 质检+报告/PDF 生成器
 ├── deputy_pipeline/              # 批量执行脚本（采集/计分/分解）
-├── results/                      # 策展产物 JSON/CSV（含 91 个因子向量 + 组合实验轮 A1/A2/B1/B2/D72）
+├── results/                      # 策展产物 JSON/CSV（含 91 个因子向量 + 组合实验轮 A1/A2/B1/B2/D72/E1/E2）
 └── reports/                      # 正式研究报告+双语科普版
 ```
 

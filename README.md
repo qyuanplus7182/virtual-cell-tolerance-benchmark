@@ -65,6 +65,7 @@ evaluation itself** as the experiment:
 │   ├── METHODS.md                # full pipeline + caliber definitions + audit checklist
 │   ├── results_master.csv        # single source of truth: every number → product file
 │   ├── SENOLYTIC_LESSONS.md      # transferable evaluation-design lessons (senolytic negative result)
+│   ├── PLATFORM_LIMITS.md       # hard platform boundaries (actions cap / panel scope / wire route)
 │   ├── DATA_AVAILABILITY.md      # all source data, direct links + MD5s
 │   ├── COMPLIANCE.md             # vendor-terms audit + per-dataset licensing
 │   ├── 数据许可合规调研.md        # dataset licensing survey (CN, full source hunt)
@@ -77,7 +78,7 @@ evaluation itself** as the experiment:
 │   ├── 04_模型接口/              # OrbitCell API: binary wire upload, trajectory
 │   └── 05_验收与杂项/            # QC + PDF/report generators
 ├── deputy_pipeline/              # batch-execution scripts (collection, scoring, decomposition)
-├── results/                      # curated product JSONs/CSVs (incl. 91 factor vectors + combination round A1/A2/B1/B2/D72)
+├── results/                      # curated product JSONs/CSVs (incl. 91 factor vectors + combination round A1/A2/B1/B2/D72/E1/E2)
 └── reports/                      # full research report + bilingual plain-language explainers
 ```
 

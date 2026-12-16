@@ -1,0 +1,17 @@
+{
+ "_readme": "E2 Parse原生基线裁决 · 主会话 2026-12-16 · 数据=run_log.json+IL-10.json",
+ "design": "基线=dict logCPM列(Parse自家对照表达量度, 13834基因, 跨cytokine行恒定±0.5log2), log2chip归一化(2^x→CP10k→log1p), wire全板; 正对照定量判据 IFNG≥0.45 且 IL10≥0.35(参考preset 0.594/0.49)",
+ "result": {
+  "IFNG_vs_Parse_consensus": {"spearman": 0.12, "n": 4602, "max_abs": 0.244},
+  "IL10_vs_Parse_consensus": {"spearman": 0.168, "n": 4717, "max_abs": 0.774},
+  "verdict": "VALIDATION_FAIL——正对照双双未过, 被卡问题不发"
+ },
+ "adjudication": {
+  "headline": "wire上传路线对 Parse 真值的弱对齐是**路线级**的, 与基线选择无关: 两条截然不同的基线(pbmc3k hg19 bulk 1.9万映射 / Parse logCPM bulk 1.37万映射)均失败(E1: IL10 0.155; E2: IFNG 0.12/IL10 0.168), 而 preset 模式(内部基线)稳定强对齐(0.49~0.59)",
+  "E1E2_contrast_note": "同一 wire 路线下 IFNG 行为基线敏感(E1 pbmc3k: 教科书级 ISG, IFIT3+0.67; E2 Parse基线: max|d|仅0.244)——wire 输出高度依赖基线且不稳定, 进一步支持'不可靠'",
+  "final_boundary": "板覆盖问题是**硬的认识论边界**: 可靠结论被限定在 preset 模式 1324 基因板内; 自定义基线路线(两次尝试两种基线)不能外推; 除非供应方开放全板 preset 或可靠的自定义基线校准, 否则 Rapa 药理锚/NMN NAD 程序/浆细胞锚问题在本平台不可问",
+  "in_sample_hypothesis_update": "E1 假说(preset 强对齐=部分背答案)未获证实也未证伪——Parse 原生基线不恢复对齐说明对齐不是'基线同源'驱动的, 但 wire 路径本身不可靠使该通道无法检验 in-sample 问题; README 前置声明(未决)仍是最诚实姿态"
+ },
+ "il10_note": "IL10@Parse基线 max|d|=0.774 较大但与共识相关仅 0.168——大位移+低对齐=离分布行为, 不可信",
+ "api_cost": "2发(正对照双发, 判据未过即停)"
+}

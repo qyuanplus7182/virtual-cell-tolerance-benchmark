@@ -1,0 +1,24 @@
+{
+ "_readme": "E1 wire全板模式裁决 · 主会话 2026-12-16 · 数据=score.json+control_ifng.json",
+ "technical_result": {
+  "panel_scope_SOLVED": "wire上传模式(pbmc3k基线2700细胞→19242基因全转录组delta)技术打通: return_full_panel=true+response_format=wire返回二进制zstd wire(非JSON), decode后delta=pred−basal; 7面板基因100%在场; wire模式确定性通过(自重复19242/19242); IFNG定性正对照=教科书级ISG程序(IFIT3+0.67/GBP1+0.61/RSAD2+0.57)"
+ },
+ "positive_control_quantitative_FAIL": {
+  "IL10_vs_Parse_consensus": 0.155,
+  "n_shared": 3818,
+  "reference": "preset模式 IL10 vs Parse +0.49(T1口径), IFNG +0.594",
+  "amplitude_comparison": "wire模式IL10 ATTACK均值-0.067 vs preset模式-0.247(弱3.7倍); IFNG wire反而强(IFIT3+0.67)",
+  "verdict": "wire路线未通过定量正对照——自定义基线(2003年pbmc3k bulk, hg19, 1.9万映射)与OrbitCell内部pbmc预设基线不同, IL10响应被系统性压弱; 其对被卡问题的回答不可靠"
+ },
+ "question_verdicts": {
+  "W2_rapa_anchor": "方向性勉强(自噬6/8弱正, MAP1LC3B+0.07)但幅度仅0.01-0.12且核糖体方向错(2/5, RPS3/RPL13A反而↑)+正对照未过 → 判'不可裁决', 非锚失败",
+  "W1_IL10_plasma": "MZB1/CD79A/VPREB3全≈0(−0.007/+0.005/−0.013)——浆细胞锚在wire模式无信号; 但正对照未过→不可裁决; BANK1+0.033与A1同向(唯一跨模式一致点)",
+  "W3_NMN_NAD": "NAD基因全≈0(NAMPT−0.046/CD38−0.051), max|d|=0.153 → 无NAD程序, 与B2结论一致",
+  "W4_IL37": "max|d|=0.145, 七面板全≈0 → **盲区结论跨模式复现**(pbmc预设与wire全板两模式一致), 这是E1最可靠的发现"
+ },
+ "hypothesis_worth_noting": {
+  "in_sample_support": "preset模式对Parse真值强对齐(+0.49~+0.59)而中性上传基线模式仅0.155——若preset内部基线在训练中见过Parse类响应, 该模式可能部分'背答案'; 仅为假说, 待供应方或独立基线检验; 该假说本身强化README in-sample前置声明的必要性"
+ },
+ "final_verdict": "E1=方法论负结果: 板覆盖问题技术上解决, 但wire全板路线未过定量正对照, 被卡问题(Rapa锚/NMN NAD/浆细胞锚)仍不可靠裁决; 唯一跨模式复现的可靠结论=IL37盲区; 后续若重启需更合适的基线(现代PBMC参考, 如Parse自带healthy供者谱)而非pbmc3k",
+ "api_cost": "9发(探测3+IFNG对照1+IL10含自重复2+Rapa1+NMN1+IL371)"
+}

@@ -88,3 +88,11 @@ self-repeat, 1324/1324):
 ④平台硬限制：API 每查询仅 1–2 个扰动，三联不可问；目录外药物可经 `smiles`
 字段直发。数据在 `results/` 各子目录，逐实验裁决书（*_adjudication.json）
 与数据同放。
+
+## Platform limits (see also)
+
+The two hard platform boundaries established while running this round — the 1–2 action cap and the response-panel scope with the twice-failed custom-baseline route — are documented in [docs/PLATFORM_LIMITS.md](PLATFORM_LIMITS.md). Data: `results/e1_fullpanel/`, `results/e2_parse_baseline/`.
+
+## 平台边界（中文）
+
+本轮实验中确立的两条硬边界（1–2 个扰动上限；响应板范围与两次失败的自定义基线路线）详见 [docs/PLATFORM_LIMITS.md](PLATFORM_LIMITS.md)，数据在 `results/e1_fullpanel/` 与 `results/e2_parse_baseline/`。

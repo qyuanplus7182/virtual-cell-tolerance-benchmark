@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-16",
+ "mode": "wire_fullpanel(Parse logCPM基线,log2chip归一, 13834基因)",
+ "steps": [
+  {
+   "ifng_spearman": 0.12,
+   "il10_spearman": 0.168,
+   "validated": false
+  }
+ ],
+ "verdict": "VALIDATION_FAIL — Parse原生基线下 wire 模式仍弱对齐: wire路线本身是瓶颈(非pbmc3k基线问题); in-sample假说反转"
+}
