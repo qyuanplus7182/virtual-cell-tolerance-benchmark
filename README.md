@@ -67,7 +67,7 @@ evaluation itself** as the experiment:
 │   ├── SENOLYTIC_LESSONS.md      # transferable evaluation-design lessons (senolytic negative result)
 │   ├── PLATFORM_LIMITS.md       # hard platform boundaries (actions cap / panel scope / custom-baseline route)
 │   ├── DATA_AVAILABILITY.md      # all source data, direct links + MD5s
-│   ├── COMPLIANCE.md             # vendor-terms audit + per-dataset licensing
+│   ├── COMPLIANCE.md             # usage statement + per-dataset licensing
 │   ├── 数据许可合规调研.md        # dataset licensing survey (CN, full source hunt)
 │   ├── W5_reannotation_brief.md  # 8-axis × 88-factor re-annotation brief
 │   └── W5_SELFTEST_BLOCK.md      # backend-drift diagnosis (the story)

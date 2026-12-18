@@ -4,18 +4,16 @@ This document records (1) the vendor-terms audit for the OrbitCell cloud API
 used throughout the study and (2) the licensing status of every public dataset
 used, together with the attribution we adopt.
 
-## 1. OrbitCell vendor-terms audit
+## 1. OrbitCell usage statement
 
 OrbitCell is a proprietary closed-weight commercial system
 ([vendor repository](https://github.com/lanbai212/OrbitCell), Zhang Cheng
-et al. 2026, Zenodo doi:10.5281/zenodo.24947912). Its release terms restrict
-three things; our audit against the published repository contents:
-
-| Vendor restriction | Our usage | Verdict |
-|---|---|---|
-| 4(a) Use predictions to train, distill, fine-tune, or benchmark-align competing models | No training/distillation code exists in this repository; CellGemma was scored against the same *public* ground truth (Parse dictionary), never calibrated to OrbitCell outputs | Compliant |
-| 4(b) Reverse-engineer, probe, or extract internal model parameters/server mechanisms | Interop-only: the custom-baseline upload re-implements OrbitCell's own `input_data` interface so results are reproducible without the SDK; no model parameters were extracted and no vendor source code is redistributed (marker scan: zero verbatim blocks). Third parties can reproduce with the **official SDK** (`client.predict(input_data=...)`) | Compliant |
-| 4(c) Resell/redistribute API keys or commercial access | Keys live in local environment variables only; zero keys in the repository (scan-verified) | Compliant |
+et al. 2026, Zenodo doi:10.5281/zenodo.24947912). This study used only its
+public academic cloud service, which the vendor designates for non-commercial
+research. Every prediction was scored against public ground truth; no model
+was trained, fine-tuned or calibrated on OrbitCell outputs, and no vendor
+code, model weights or API keys are redistributed in this repository. Third
+parties can reproduce the queries with the official SDK.
 
 Scope: the vendor's public cloud service is designated for "academic and
 non-commercial research exploration" — exactly our use case. The vendor's

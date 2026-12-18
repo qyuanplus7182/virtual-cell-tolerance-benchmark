@@ -61,7 +61,7 @@
 │   ├── SENOLYTIC_LESSONS.md      # senolytic 负结果的可迁移评估设计教训
 │   ├── PLATFORM_LIMITS.md       # 平台硬边界（扰动数上限/响应板范围/自定义基线路线）
 │   ├── DATA_AVAILABILITY.md      # 全部原始数据直链+MD5
-│   ├── COMPLIANCE.md             # vendor条款审计+逐数据集许可
+│   ├── COMPLIANCE.md             # 使用声明+逐数据集许可
 │   ├── 数据许可合规调研.md        # 数据许可调研全文
 │   ├── W5_reannotation_brief.md  # 8轴×88因子重注简报
 │   └── W5_SELFTEST_BLOCK.md      # 后端漂移诊断报告
