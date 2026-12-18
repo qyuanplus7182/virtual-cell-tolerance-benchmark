@@ -183,7 +183,7 @@ Springer Nature（"人类责任不可转移"）、Science、COPE 立场声明—
 按钮，Zenodo 发 release 时也复用其元数据生成 DOI。引用署名**唯一人类作者
 qyuan**，被评测模型用上方 OrbitCell BibTeX。
 
-**DOI（v1.2.0 最新）：[10.5281/zenodo.25296641](https://doi.org/10.5281/zenodo.25296641)** ·
+**DOI（v1.2.0）：[10.5281/zenodo.25296641](https://doi.org/10.5281/zenodo.25296641)** ·
 DOI（v1.1.0）：[10.5281/zenodo.25246731](https://doi.org/10.5281/zenodo.25246731) ·
 DOI（v1.0.1）：[10.5281/zenodo.25101717](https://doi.org/10.5281/zenodo.25101717) ·
 DOI（v1.0.0 冻结存档）：[10.5281/zenodo.25099178](https://doi.org/10.5281/zenodo.25099178)
