@@ -59,7 +59,7 @@ def traj_forecast(hours, actions, preset="pbmc", watch_genes=None,
         payload["preset_name"] = str(preset)
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
 
-    order = list(keys)[-2:]  # 只用 key2/3(key1 日配额已死)
+    order = list(keys)[-2:]  # 取可用的密钥
     last = None
     for att, key in enumerate(order * 2):
         req = urllib.request.Request(
