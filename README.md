@@ -65,7 +65,7 @@ evaluation itself** as the experiment:
 │   ├── METHODS.md                # full pipeline + caliber definitions + audit checklist
 │   ├── results_master.csv        # single source of truth: every number → product file
 │   ├── SENOLYTIC_LESSONS.md      # transferable evaluation-design lessons (senolytic negative result)
-│   ├── PLATFORM_LIMITS.md       # hard platform boundaries (actions cap / panel scope / wire route)
+│   ├── PLATFORM_LIMITS.md       # hard platform boundaries (actions cap / panel scope / custom-baseline route)
 │   ├── DATA_AVAILABILITY.md      # all source data, direct links + MD5s
 │   ├── COMPLIANCE.md             # vendor-terms audit + per-dataset licensing
 │   ├── 数据许可合规调研.md        # dataset licensing survey (CN, full source hunt)
@@ -75,7 +75,7 @@ evaluation itself** as the experiment:
 │   ├── 01_真值与打分/            # ground-truth construction & scoring
 │   ├── 02_盲测管线/              # blind-screen pipeline (87+1 cytokines)
 │   ├── 03_逆推与靶态/            # reverse-engineering / target states
-│   ├── 04_模型接口/              # OrbitCell API: binary wire upload, trajectory
+│   ├── 04_模型接口/              # OrbitCell API: client wrapper, trajectory
 │   └── 05_验收与杂项/            # QC + PDF/report generators
 ├── deputy_pipeline/              # batch-execution scripts (collection, scoring, decomposition)
 ├── results/                      # curated product JSONs/CSVs (incl. 91 factor vectors + combination round A1/A2/B1/B2/D72/E1/E2)
@@ -89,7 +89,7 @@ evaluation itself** as the experiment:
 ```bash
 # Python 3.14 required (uses stdlib compression.zstd)
 pip install -r requirements.txt   # numpy / scipy / pandas / anndata / h5py / reportlab / pypdf
-export ORBITCELL_KEYS="key1,key2"   # never commit real keys
+export ORBITCELL_KEYS="your-key"   # never commit real keys
 python deputy_pipeline/download_data.py  # fetch all public source data (see docs/DATA_AVAILABILITY.md)
 ```
 
@@ -188,9 +188,9 @@ All virtual-cell predictions in this study were produced by **OrbitCell**
 its public academic API (Lightweight Edition, `api.orbitcell.cn`,
 backend-20261210/1211). We comply with the vendor's usage terms: no model was
 trained, distilled, or benchmark-aligned using OrbitCell outputs — every
-prediction was scored against public ground truth; custom baselines use
-OrbitCell's own `input_data` upload interface (official SDK, or the
-equivalent raw-HTTP implementation in `scripts/04_模型接口/oc_wire_upload.py`).
+prediction was scored against public ground truth; custom baselines are submitted
+through the service's own baseline-upload option
+(`scripts/04_模型接口/oc_wire_upload.py`; third parties can use the official SDK).
 
 If you use OrbitCell, cite the vendor's technical report:
 

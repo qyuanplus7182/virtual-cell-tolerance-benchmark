@@ -59,7 +59,7 @@
 │   ├── METHODS.md                # 完整管线与口径定义+对拍清单
 │   ├── results_master.csv        # 唯一真源：每个数字→产物文件
 │   ├── SENOLYTIC_LESSONS.md      # senolytic 负结果的可迁移评估设计教训
-│   ├── PLATFORM_LIMITS.md       # 平台硬边界（扰动数上限/响应板范围/wire路线）
+│   ├── PLATFORM_LIMITS.md       # 平台硬边界（扰动数上限/响应板范围/自定义基线路线）
 │   ├── DATA_AVAILABILITY.md      # 全部原始数据直链+MD5
 │   ├── COMPLIANCE.md             # vendor条款审计+逐数据集许可
 │   ├── 数据许可合规调研.md        # 数据许可调研全文
@@ -69,7 +69,7 @@
 │   ├── 01_真值与打分/            # 真值构建与计分
 │   ├── 02_盲测管线/              # 87+1 细胞因子盲筛
 │   ├── 03_逆推与靶态/            # 反推引擎/靶态构建
-│   ├── 04_模型接口/              # OrbitCell API：二进制 wire 上传、轨迹
+│   ├── 04_模型接口/              # OrbitCell API：接口封装、轨迹
 │   └── 05_验收与杂项/            # 质检+报告/PDF 生成器
 ├── deputy_pipeline/              # 批量执行脚本（采集/计分/分解）
 ├── results/                      # 策展产物 JSON/CSV（含 91 个因子向量 + 组合实验轮 A1/A2/B1/B2/D72/E1/E2）
@@ -81,7 +81,7 @@
 ```bash
 # 需要 Python 3.14（标准库 compression.zstd）
 pip install -r requirements.txt   # numpy / scipy / pandas / anndata / h5py / reportlab / pypdf
-set ORBITCELL_KEYS=key1,key2      # 永不提交真实 key
+set ORBITCELL_KEYS=your-key      # 永不提交真实 key
 python deputy_pipeline/download_data.py  # 拉取全部公开原始数据（见 docs/DATA_AVAILABILITY.md）
 ```
 
@@ -157,9 +157,8 @@ Springer Nature（"人类责任不可转移"）、Science、COPE 立场声明—
 一个专有闭源模型，经其公开学术 API 使用（Lightweight Edition，
 `api.orbitcell.cn`，backend-20261210/1211）。我们遵守供应方使用条款：
 **未使用 OrbitCell 输出训练、蒸馏或基准对齐任何模型**——每一条预测都对
-公开真值打分；自定义基线使用 OrbitCell 自身的 `input_data` 上传接口
-（官方 SDK，或 `scripts/04_模型接口/oc_wire_upload.py` 中的等价裸 HTTP
-实现）。
+公开真值打分；自定义基线经服务自带的基线上传选项提交
+（`scripts/04_模型接口/oc_wire_upload.py`；第三方可直接用官方 SDK）。
 
 如使用 OrbitCell，请引用供应方技术报告：
 

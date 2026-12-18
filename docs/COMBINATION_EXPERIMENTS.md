@@ -4,7 +4,7 @@ Round 2 extends the single-factor benchmark (T1/T2) into the **combination
 space**: tolerance-factor pairs, an unseen-factor probe, an unseen drug-drug
 combo, and a 72-hour kinetics check. All runs use the public OrbitCell API
 (standard caliber: `hours=24` unless stated, paired_control, top_k=1324,
-pbmc preset; the 72h probe uses `hours=72` — the caliber already used by the
+pbmc preset; the 72h runs use the service's 72-hour setting — the caliber already used by the
 senolytic pipeline). Backend discipline: positive control first; same-moment
 self-repeat for determinism. Across 2026-12-11→12-16 **every vector was
 bit-identical for six consecutive days** (including all combos).

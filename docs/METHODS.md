@@ -150,38 +150,26 @@
 
 ## ③ 管线工具
 
-### 3.1 oc_wire_upload 双映射
-- 词表：`orbitcell_crossval\vocab_mrna.json`（zstd 压缩，magic `28 b5 2f fd`）。
-- `load_vocab_full()` 返回 `(sym2i, ens2i, count)`；ENS 键去版本号
-  （`ENSG00000123456.5 → ENSG00000123456`）。
-- `map_features(names, sym2i, ens2i)`：ENS 前缀走 ens 词表，其余走符号词表
-  （大小写不敏感）；同 idx 多列由调用方对值取均值；返回 `(fids, agg, stats)`。
+### 3.1 特征映射
+- 基线表达列经官方接口的基因词表映射到模型输入（基因符号或 Ensembl ID，
+  大小写不敏感）；同一模型输入位对应多列时取均值。
 - 覆盖度教训：旧符号列基线表达覆盖 54.9%/90.9%，v2 Ensembl-ID 列
   88.7%/99.2%（`results\senolytic\v2\coverage_stats.json`）。
 
 ### 3.2 oc_trajectory（时序预测）
-- 端点 `POST /v1/trajectory/forecast`，preset 模式纯 JSON：
-  `{hours, time_steps:2, top_k_dynamic:15, return_full_panel:true,
-   response_format:"wire", compact_wire:true, actions, preset_name:"pbmc"}`。
-- hours 范围 0–240；wire → `decode_matrix_wire` → matrix[n_tp, n_genes]；
-  delta = 各时点行 − 0h 行（`<local-runtime>\oc_trajectory.py`）。
+- 时序响应经官方接口的 pbmc 预设取得；delta = 各时点行 − 0h 行
+  （`<local-runtime>\oc_trajectory.py`）。
 - IL-27 三发 + IFNG 正对照：`results\il27_trajectory\*.json`，9 时点×1324 基因。
 
-### 3.3 三 key 轮换
-- key 文件 `<local-runtime>\orbitcell_keys.txt`（3 把，脚本自读，
-  明文不进任何交付物）。key1 日配额已烧尽，现用 key2/key3。
-- `oc_trajectory.traj_forecast` 用 `list(keys)[-2:]` 取末两把；
-  `predict_upload` 用 `random.shuffle(order)` 后 `order*2` 两圈。
-- 限流按 key 不按 IP；429 时 sleep 90s（trajectory）/ 90s 或 600s（predict）。
+### 3.3 访问密钥
+- API 密钥由维护者本地环境变量提供，明文不进入任何交付物；
+  遇限流按服务端提示等待后重试。
 
-### 3.4 normalize 三档 + log2chip
-- `normalize_matrix(rows, symbols, mode)`（`oc_wire_upload.py:206-229`）：
-  - `none`：输入已是目标尺度（如造好的 log1p-CP10k 基线）不处理。
-  - `cp10k`：先用**全部输入基因**做 CP10k 行归一 → log1p → 再切到映射列。
-  - `log2chip`：先 `2^x` 反变换回线性强度，再走 cp10k。
-  - `jensen`：CP10k → NB-Jensen 解析校正 `E[log1p(CP10k_sc)]`
-    （`nb_jensen_expected_log1p`，s_quantum=4.5, r_disp=1.2）。
-  - 非法档抛 `ValueError("normalize 仅支持 none/cp10k/log2chip/jensen")`。
+### 3.4 输入尺度归一
+- 输入基线统一归一到 log1p-CP10k 尺度（`normalize_matrix`）。
+- 来自芯片线性强度的基线先反变换回线性尺度，再做同一归一（log2chip）。
+- 稀疏单细胞计数输入另做 Jensen 解析校正（jensen），校正稀疏计数
+  取对数的系统性偏差。
 
 ---
 
@@ -222,7 +210,7 @@
 | 两水平分解 | `decompose_gse224445.py:153-163`; `decompose_gse276742.py` | 96%(坑)/49.0%/11.2% |
 | 双映射 | `oc_wire_upload.py:87-99`; `v2\coverage_stats.json` | 54.9%→88.7%(行), 90.9%→99.2%(表达) |
 | trajectory | `oc_trajectory.py`; `il27_trajectory\*.json` | 9tp×1324 基因, 4 发全成 |
-| 三 key 轮换 | `oc_trajectory.py:55`; `oc_wire_upload.py:266-269` | key1 死, key2/3 |
+| 密钥 | 本地环境变量 | 明文不入库 |
 | normalize | `oc_wire_upload.py:206-229` | none/cp10k/log2chip/jensen |
 | 确定性 | `score_il27_trajectory.py` | max_abs_diff=0.0, pooled rho=1.0 |
 | W4b 健康基线 | `navitoclax_healthy_baseline.py`; `healthy\healthy_report.json` | BCL2L1 +0.180, BCL2 +0.068 |

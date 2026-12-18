@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "mode": "wire_fullpanel(Parse logCPM基线,log2chip归一, 13834基因)",
+ "mode": "custom_baseline(Parse logCPM基线, 13834基因)",
  "steps": [
   {
    "ifng_spearman": 0.12,

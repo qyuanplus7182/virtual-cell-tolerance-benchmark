@@ -6,7 +6,7 @@ the results as the positive findings. 中文对照见文末。
 
 ## Limit 1 — at most 2 perturbation actions per query
 
-`POST /v1/perturbation/predict` accepts 1 or 2 `actions`. Three-factor
+The service accepts 1 or 2 `actions` per query. Three-factor
 questions (e.g., TGFB1+IL10+IFNG) are rejected by the API (re-confirmed
 with reordered actions).
 
@@ -15,11 +15,10 @@ answers its questions through the three pairs, not the triple.
 
 ## Limit 2 — the response panel bounds the askable questions
 
-Each preset returns a fixed response panel. Measured via `GET /v1/presets`:
+The service offers five presets with fixed response panels:
 `jurkat`/`k562`/`hepg2`/`rpe1` = 2000 genes, `pbmc` = **1324** genes. In
-preset mode the panel is a hard cap: `top_k` above 1324 still returns 1324
-(probed at 5000/50000), and `return_full_panel=true` returns only a ~40-gene
-summary.
+preset mode the panel is a hard cap; the full-panel option returns only a
+~40-gene summary.
 
 The pbmc panel is immune-focused. Measured hit rates (B2, `results/b2_nmn_rapamycin/`):
 autophagy **0/8**, ribosomal **0/5**, NAD-pathway 0/10, plasma-cell anchors
@@ -31,8 +30,8 @@ autophagy **0/8**, ribosomal **0/5**, NAD-pathway 0/10, plasma-cell anchors
 
 ## Limit 3 (tested twice) — custom-baseline (wire) predictions are not reliable
 
-The wire-upload route (custom baseline via `matrix_wire`, full-transcriptome
-deltas) *can* return ~19k-gene predictions, but it fails quantitative positive
+The custom-baseline upload route *can* return predictions beyond the preset
+panel, but it fails quantitative positive
 controls with **two independent baselines**:
 
 | Baseline | IFN-γ vs Parse consensus | IL-10 vs Parse consensus | Preset reference |
@@ -58,8 +57,8 @@ so everything published in the preset panel is on solid ground.
 **边界一：每次查询最多 2 个扰动**。三因子问题会被 API 拒绝，
 多因子协同只能两两探查（A1 矩阵因此以三对组合作答）。
 
-**边界二：响应板决定可问的问题**。pbmc 预设硬上限 1324 基因（top_k 调到 5 万
-仍封顶；return_full_panel 只回 ~40 基因汇总）；面板免疫聚焦——自噬 0/8、
+**边界二：响应板决定可问的问题**。pbmc 预设硬上限 1324 基因（全板选项仅回
+约 40 基因汇总）；面板免疫聚焦——自噬 0/8、
 核糖体 0/5、NAD 通路 0/10、浆细胞锚缺席 → 雷帕霉素药理锚"不可测"（如实区分
 于"失败"），NAD/代谢与浆细胞问题超纲。
 
