@@ -14,13 +14,13 @@ keywords:
   - LLM-assisted research
 license: MIT
 type: software
-version: v1.2.0
-date-released: "2026-12-16"
+version: v1.2.1
+date-released: "2026-12-19"
 identifiers:
   - identifier: 10.5281/zenodo.25296641
     type: doi
     url: https://doi.org/10.5281/zenodo.25296641
-    description: Zenodo-frozen archive of release v1.2.0 (latest).
+    description: Zenodo-frozen archive of release v1.2.0.
   - identifier: 10.5281/zenodo.25246731
     type: doi
     url: https://doi.org/10.5281/zenodo.25246731
