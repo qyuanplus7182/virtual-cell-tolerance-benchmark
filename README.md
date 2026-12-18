@@ -142,6 +142,21 @@ contact the author **promptly**: open an issue in this repository or reach
 **@qyuanplus7182** on GitHub. Verified concerns will be addressed and, where
 necessary, content removed or replaced without delay.
 
+**Please contact the author before taking any action.** If you believe your
+rights are affected, raise it with the author (**@qyuanplus7182**) first. Taking
+action against the author without prior notice would be neither appropriate nor
+reasonable, and the author asks to be given the chance to respond and correct.
+
+**Earlier versions are superseded.** Some wording in the release notes and
+archived copies of earlier versions (v1.0.0 – v1.2.0) has since been revised.
+Those archives were not republished; they are superseded, and the current
+`main` branch is the sole authoritative version. Statements, wording and
+material found only in superseded versions are the author's past editorial
+choices made in the course of research — they do not represent the author's
+current intent, are not intended to guide anyone's conduct, and carry no intent
+to infringe anyone's rights. Should anything in them nevertheless be of concern,
+please notify the author as described above and it will be handled promptly.
+
 ## Declaration of generative AI and AI-assisted technologies
 
 Following journal-policy norms — ICMJE ("Chatbots…should not be listed as
