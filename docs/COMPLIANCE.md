@@ -1,7 +1,7 @@
 # Compliance statement
 
-This document records (1) the vendor-terms audit for the OrbitCell cloud API
-used throughout the study and (2) the licensing status of every public dataset
+This document records (1) how the OrbitCell cloud API used throughout the
+study was accessed and (2) the licensing status of every public dataset
 used, together with the attribution we adopt.
 
 ## 1. OrbitCell usage statement

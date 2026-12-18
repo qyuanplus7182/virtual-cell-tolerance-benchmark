@@ -120,7 +120,7 @@ sizes, and MD5 checksums. `download_data.py` re-fetches everything.
 ## Data sources and licensing
 
 MIT covers the *code*; datasets carry their own terms. Key points (full
-table and vendor-terms audit in [docs/COMPLIANCE.md](docs/COMPLIANCE.md)):
+table and usage statement in [docs/COMPLIANCE.md](docs/COMPLIANCE.md)):
 the Parse single-cell dictionary is **CC BY-NC 4.0** (non-commercial use,
 cite Oesinghaus et al. 2025, doi:10.64898/2025.12.12.693897); companion
 papers for GSE173879 and GSE47755 carry **CC BY-NC-ND** terms (no derivative
