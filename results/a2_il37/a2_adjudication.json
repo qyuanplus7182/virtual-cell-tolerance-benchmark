@@ -1,7 +1,7 @@
 {
  "_readme": "A2 IL37 盲区探针裁决 · 主会话 2026-12-15 · 数据=a2_score.json (backend-20261211, 当日正对照全绿见 a1 run_log)",
  "naming_discovery": {
-  "finding": "目录/API 不认 'IL-37'(422 Unknown human gene symbol)，认 HGNC 无连字符写法 'IL37'——命名风格与 IL-10/IL-27(连字符式)不一致",
+  "finding": "目录/API 不认 'IL-37'(HTTP 422，该写法未收录)，认 HGNC 无连字符写法 'IL37'——命名风格与 IL-10/IL-27(连字符式)不一致",
   "consequence": "后续查目录/发组合一律用 HGNC 符号式试探"
  },
  "A2_1_IL37_alone": {

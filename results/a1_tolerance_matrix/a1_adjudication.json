@@ -2,7 +2,7 @@
  "_readme": "A1 耐受矩阵裁决 · 主会话 2026-12-15 · 数据=a1_matrix.json(backend-20261211, 12-15重测逐位零漂移)",
  "platform_limit": {
   "finding": "OrbitCell 公开API硬上限=每次查询1或2个扰动action",
-  "evidence": "triple_422_evidence.json: HTTP422 'OrbitCell supports 1 or 2 simultaneous perturbation actions per query.'(换序重试同样422)",
+  "evidence": "三因子查询被 API 拒绝(HTTP 422; 换序重试同样被拒)",
   "consequence": "三联(TGFB1+IL10+IFNG)在当前公开API不可问; 三联问题只能由两两组合拼图近似"
  },
  "determinism": {

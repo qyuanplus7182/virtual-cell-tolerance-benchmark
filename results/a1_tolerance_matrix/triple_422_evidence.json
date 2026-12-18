@@ -1,9 +1,0 @@
-{
- "retry_order": [
-  "IL-10",
-  "IFN-gamma",
-  "TGF-beta1"
- ],
- "http": 422,
- "body": "{\"detail\":\"OrbitCell supports 1 or 2 simultaneous perturbation actions per query.\"}"
-}

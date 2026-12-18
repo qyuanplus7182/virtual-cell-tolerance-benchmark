@@ -2,7 +2,7 @@
  "_readme": "B2 NMN×雷帕霉素 裁决 · 主会话 2026-12-16 · 数据=b2_score.json (正对照零漂移, Rapa同刻自重复1324/1324)",
  "platform_findings": {
   "panel_scope_limit": "pbmc 预设的 1324 响应板是免疫聚焦的: AUTOPHY 0/8、NAD_PATH 0/10(仅NAMPT/CD38降级后入)、核糖体 0/5 命中 → mTOR/自噬/NAD 代谢生物学问题在此预设下不可问(B2-0 药理锚=不可测, 按板覆盖问题降级, 非锚失败——senolytic BCL2L1 教训原文适用)",
-  "catalog_external_drug_channel": "目录外药物可用 action.smiles 字段直发(NMN 经 NCI CIR, CAS 1094-61-7); 报错信息自带该通道提示"
+  "catalog_external_drug_channel": "目录外药物可用 action.smiles 字段直发(NMN 经 NCI CIR, CAS 1094-61-7)"
  },
  "B2_0_rapa_anchor": {
   "result": "不可测(板覆盖)",

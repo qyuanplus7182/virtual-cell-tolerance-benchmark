@@ -2,7 +2,7 @@
  "IL-37": {
   "ok": false,
   "http": 422,
-  "body": "{\"detail\":\"Unknown human gene symbol or Ensembl ID: 'IL-37'.\"}"
+  "body": "[removed]"
  },
  "IL37": {
   "ok": true,

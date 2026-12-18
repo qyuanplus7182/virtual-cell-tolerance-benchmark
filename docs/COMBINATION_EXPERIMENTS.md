@@ -22,8 +22,7 @@ near-null alone but several become strong only in combination.
 | IFNG+IL10 (attack+tol): who wins? | **IL10 wins** (global ~IL10 = +0.568; the interferon axis goes negative, GBP1 −0.616) — the opposite of the retired local CellGemma's verdict |
 
 Data: `results/a1_tolerance_matrix/`. Platform limit discovered: the API
-accepts **1–2 perturbation actions per query** (vendor error message archived
-in `results/a1_tolerance_matrix/triple_422_evidence.json`) — the triple
+accepts **1–2 perturbation actions per query** — the triple
 question is unaskable on the public API.
 
 ## A2 — IL37 blind-spot probe

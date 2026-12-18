@@ -7,10 +7,8 @@ the results as the positive findings. 中文对照见文末。
 ## Limit 1 — at most 2 perturbation actions per query
 
 `POST /v1/perturbation/predict` accepts 1 or 2 `actions`. Three-factor
-questions (e.g., TGFB1+IL10+IFNG) return HTTP 422 with the vendor message
-*"OrbitCell supports 1 or 2 simultaneous perturbation actions per query."*
-(re-confirmed with reordered actions). Evidence:
-`results/a1_tolerance_matrix/triple_422_evidence.json`.
+questions (e.g., TGFB1+IL10+IFNG) are rejected by the API (re-confirmed
+with reordered actions).
 
 Consequence: multi-factor synergy can only be probed pairwise; the A1 matrix
 answers its questions through the three pairs, not the triple.
@@ -57,7 +55,7 @@ so everything published in the preset panel is on solid ground.
 
 ## 平台已知边界（中文对照）
 
-**边界一：每次查询最多 2 个扰动**。三因子问题返回 422（供应方原话存证），
+**边界一：每次查询最多 2 个扰动**。三因子问题会被 API 拒绝，
 多因子协同只能两两探查（A1 矩阵因此以三对组合作答）。
 
 **边界二：响应板决定可问的问题**。pbmc 预设硬上限 1324 基因（top_k 调到 5 万
