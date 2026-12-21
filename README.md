@@ -119,7 +119,7 @@ sizes, and MD5 checksums. `download_data.py` re-fetches everything.
 
 ## Data sources and licensing
 
-MIT covers the *code*; datasets carry their own terms. Key points (full
+MITNC-1.0 covers the *code*; datasets carry their own terms. Key points (full
 table and usage statement in [docs/COMPLIANCE.md](docs/COMPLIANCE.md)):
 the Parse single-cell dictionary is **CC BY-NC 4.0** (non-commercial use,
 cite Oesinghaus et al. 2025, doi:10.64898/2025.12.12.693897); companion
@@ -241,4 +241,5 @@ DOI (v1.0.0, frozen archive): [10.5281/zenodo.25099178](https://doi.org/10.5281/
 ## License
 
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 (MIT-style permissive terms, excluding Anthropic) — see [LICENSE](LICENSE).
+License of record before 2026-12-21 was MIT; Zenodo archives through v1.2.1 remain MIT as frozen.

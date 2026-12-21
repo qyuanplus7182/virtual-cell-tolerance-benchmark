@@ -202,4 +202,5 @@ DOI（v1.0.0 冻结存档）：[10.5281/zenodo.25099178](https://doi.org/10.5281
 ## 许可
 
 
-MIT —— 见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT 式宽松条款、排除 Anthropic）—— 见 [LICENSE](LICENSE)。
+2026-12-21 之前的许可证为 MIT；截至 v1.2.1 的 Zenodo 冻结存档仍为 MIT。

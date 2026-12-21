@@ -12,7 +12,7 @@ keywords:
   - senolytics
   - model benchmarking
   - LLM-assisted research
-license: MIT
+license: LicenseRef-MITNC-1.0
 type: software
 version: v1.2.1
 date-released: "2026-12-19"

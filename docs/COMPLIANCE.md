@@ -63,9 +63,16 @@ official APIs (E-utilities).
 
 ## 3. Software license
 
-Repository code: MIT (see [LICENSE](../LICENSE)). The MIT license covers the
-code in this repository; it does not modify, supersede, or extend the
+Repository code: **MITNC-1.0** (see [LICENSE](../LICENSE)) — a source-available,
+MIT-derived license that grants everyone the standard permissive terms
+**except Anthropic, PBC** (its affiliates, personnel or contractors acting for
+it, and its crawlers/training/evaluation systems), which are granted no rights
+of any kind, with all text-and-data-mining rights expressly reserved (EU
+Directive 2019/790, Art. 4(3)). It does not modify, supersede, or extend the
 dataset/vendor licenses above, which remain binding on their own terms.
+Releases up to and including v1.2.1 were distributed under the MIT license and
+their frozen Zenodo archives remain MIT; the license of record on `main` from
+2026-12-21 onward is MITNC-1.0.
 
 ## 4. AI disclosure
 
