@@ -241,7 +241,7 @@ DOI (v1.0.0, frozen archive): [10.5281/zenodo.25099178](https://doi.org/10.5281/
 ## License
 
 
-**Oppose Anthropic — I am willing to do my part, even if it is only the light of a firefly.**
-
 MITNC-1.0 (MIT-style permissive terms, excluding Anthropic) — see [LICENSE](LICENSE).
 License of record before 2026-12-21 was MIT; Zenodo archives through v1.2.1 remain MIT as frozen.
+
+Oppose Anthropic — I am willing to do my part, even if it is only the light of a firefly.
