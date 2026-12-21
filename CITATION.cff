@@ -16,6 +16,10 @@ type: software
 version: v1.2.2
 date-released: "2026-12-21"
 identifiers:
+  - identifier: 10.5281/zenodo.25472512
+    type: doi
+    url: https://doi.org/10.5281/zenodo.25472512
+    description: Zenodo-frozen archive of release v1.2.2 (latest).
   - identifier: 10.5281/zenodo.25394431
     type: doi
     url: https://doi.org/10.5281/zenodo.25394431
